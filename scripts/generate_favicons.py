@@ -1,10 +1,16 @@
-"""Generate square favicon assets from the existing devotional artwork.
+"""Generate the site's square favicon set from the shared Kali artwork.
 
 Run from the repository root:  python scripts/generate_favicons.py
 
-The site's old icons pointed at a 1920x1080 landscape background, which Google
-and browsers squash into an unreadable blur. These crops keep the deity from
-the original artwork (no image generation) and output the sizes the site needs.
+The master image comes from the sister site (kakar_adi_kali_sahasranama), so
+both sites share one favicon. It replaces the old icons, which were a wide
+landscape background cropped to a square: at 16-32px the deity read as a dark
+pink smudge and Google Search showed a blank/broken site icon.
+
+The master is 512x512 and already cropped tight on the face, so every size is a
+direct high-quality downscale. Output sizes follow Google's favicon guidance
+(square PNGs at multiples of 48px) while keeping the legacy 16/32 entries that
+browsers request.
 """
 
 from pathlib import Path
@@ -12,40 +18,39 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE = ROOT / "kalabhairava-bg-desktop.webp"
+SOURCE = ROOT / "assets" / "favicon-kalabhairava-512.png"
 OUT = ROOT / "public"
 
-# Square crop centred on the deity, keeping the halo and upper torso. Using
-# the same crop at every size keeps the icon consistent and, at 16px, retains
-# enough structure (arms/halo) to avoid looking like a colour blob.
-DEITY_CROP = (700, 60, 1220, 580)
+# Sizes written as standalone PNG files (browsers + Google Search).
+PNG_SIZES = {
+    "favicon-16.png": 16,
+    "favicon-32.png": 32,
+    "favicon-48.png": 48,
+    "favicon-96.png": 96,
+    "favicon-192.png": 192,
+    "favicon-512.png": 512,
+    "apple-touch-icon.png": 180,
+}
+
+# Entries embedded in favicon.ico (legacy browsers and feed readers). No 256px
+# entry: it would bloat the file past 200 KB for no visible benefit, since the
+# PNG set above already covers large sizes.
+ICO_SIZES = [(16, 16), (24, 24), (32, 32), (48, 48), (64, 64)]
 
 
-def crop(image: Image.Image, box: tuple[int, int, int, int], size: int) -> Image.Image:
-    return image.crop(box).resize((size, size), Image.LANCZOS)
+def resized(master: Image.Image, size: int) -> Image.Image:
+    return master.resize((size, size), Image.LANCZOS)
 
 
 def main() -> None:
-    image = Image.open(SOURCE).convert("RGB")
+    master = Image.open(SOURCE).convert("RGBA")
 
-    # Classic multi-resolution favicon (browsers and Google request this by default).
-    image.crop(DEITY_CROP).save(
-        OUT / "favicon.ico",
-        format="ICO",
-        sizes=[(16, 16), (32, 32), (48, 48)],
-    )
+    for filename, size in PNG_SIZES.items():
+        resized(master, size).save(OUT / filename, format="PNG", optimize=True)
 
-    # Modern PNG icons + Apple touch icon.
-    for filename, size in [
-        ("favicon-32.png", 32),
-        ("favicon-192.png", 192),
-        ("favicon-512.png", 512),
-        ("apple-touch-icon.png", 180),
-    ]:
-        crop(image, DEITY_CROP, size).save(OUT / filename, format="PNG", optimize=True)
+    master.save(OUT / "favicon.ico", format="ICO", sizes=ICO_SIZES)
 
-    for name in ["favicon.ico", "favicon-32.png", "favicon-192.png",
-                 "favicon-512.png", "apple-touch-icon.png"]:
+    for name in ["favicon.ico", *PNG_SIZES]:
         print(f"wrote public/{name}")
 
 
