@@ -35,7 +35,6 @@
   var findCount = document.getElementById("findCount");
   var listCount = document.getElementById("listCount");
   var mcount = document.getElementById("mcount");
-  var mNone = document.getElementById("mNone");
   var footPage = document.getElementById("footPage");
   var headSet = document.getElementById("headSet");
   var headRange = document.getElementById("headRange");
@@ -52,6 +51,9 @@
   var current = 0;
   var searchMode = false;
   var loading = false;
+  var fullSearchRows = null;
+  var fullSearchPromise = null;
+  var fullSearchFailed = false;
   var reduceMotion =
     window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -75,6 +77,73 @@
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase();
+  }
+
+  var MAX_RESULTS = 100;
+  var STOP_WORDS = {
+    a: 1,
+    an: 1,
+    and: 1,
+    are: 1,
+    as: 1,
+    at: 1,
+    by: 1,
+    for: 1,
+    from: 1,
+    his: 1,
+    in: 1,
+    is: 1,
+    it: 1,
+    of: 1,
+    on: 1,
+    one: 1,
+    or: 1,
+    that: 1,
+    the: 1,
+    this: 1,
+    to: 1,
+    who: 1,
+    with: 1,
+  };
+
+  // Light suffix stripping so "destroyer", "destroys", "destroying" all match.
+  function stemToken(token) {
+    var t = token;
+    for (var pass = 0; pass < 2; pass++) {
+      var before = t;
+      if (t.length > 5 && t.slice(-3) === "ies") {
+        t = t.slice(0, -3) + "y";
+      } else if (t.length > 5 && t.slice(-3) === "ing") {
+        var ing = t.slice(0, -3);
+        if (ing.length >= 4) t = ing;
+      } else if (t.length > 4 && t.slice(-2) === "ed") {
+        var ed = t.slice(0, -2);
+        if (ed.length >= 4) t = ed;
+      } else if (t.length > 3 && t.slice(-1) === "s" && !/(ss|us|is)$/.test(t)) {
+        t = t.slice(0, -1);
+      }
+      if (t.length > 5 && t.slice(-4) === "ness") {
+        var ness = t.slice(0, -4);
+        if (ness.length >= 4) t = ness;
+      } else if (t.length > 5 && t.slice(-4) === "ment") {
+        var ment = t.slice(0, -4);
+        if (ment.length >= 4) t = ment;
+      } else if (t.length > 5 && t.slice(-3) === "ion") {
+        var ion = t.slice(0, -3);
+        if (ion.length >= 4) t = ion;
+      } else if (t.length > 5 && t.slice(-2) === "er") {
+        var er = t.slice(0, -2);
+        if (er.length >= 4) t = er;
+      } else if (t.length > 5 && t.slice(-2) === "or") {
+        var or = t.slice(0, -2);
+        if (or.length >= 4) t = or;
+      } else if (t.length > 5 && t.slice(-2) === "ly") {
+        var ly = t.slice(0, -2);
+        if (ly.length >= 4) t = ly;
+      }
+      if (t === before) break;
+    }
+    return t;
   }
 
   function cleanLine(line) {
@@ -313,16 +382,8 @@
       fragmentMobile.appendChild(mli);
     });
 
-    var none = document.createElement("li");
-    none.className = "none";
-    none.id = "mNone";
-    none.textContent = "No name in the book matches that search.";
-    fragmentMobile.appendChild(none);
-
     tocEl.appendChild(fragmentToc);
     mlistEl.appendChild(fragmentMobile);
-
-    mNone = none;
 
     if (listCount) listCount.textContent = entries.length + " names";
     if (mcount) mcount.textContent = entries.length + " names";
@@ -361,8 +422,9 @@
     }
   }
 
-  // The embedded index carries all 1,000 names with their one-line meanings,
-  // so search does not need the network or the heavy elaboration chunks.
+  // The embedded index covers every name and its one-line meaning immediately;
+  // the elaboration chunks are fetched lazily so search can span the full notes
+  // without slowing the initial page load.
   function indexEntry(row) {
     return {
       n: Number(row[0]),
@@ -376,28 +438,231 @@
     };
   }
 
-  function indexSearchText(row) {
-    return norm(row[1] + " " + row[2] + " " + row[3] + " " + row[4] + " " + row[5]);
+  function buildSearchRow(row, elab, position) {
+    return {
+      position: position,
+      row: row,
+      nameText: norm(row[1] + " " + row[2] + " " + row[3] + " " + row[4]),
+      lineText: norm(row[5]),
+      elabText: norm(elab || ""),
+      elabRaw: elab || "",
+    };
   }
 
-  function globalMatches(query) {
-    var needle = norm(query.trim());
-    var matches = [];
-    if (!needle) return matches;
-    for (var i = 0; i < index.length; i++) {
-      if (indexSearchText(index[i]).indexOf(needle) !== -1) {
-        matches.push({ position: i, entry: indexEntry(index[i]) });
-      }
+  var compactSearchRows = index.map(function (row, position) {
+    return buildSearchRow(row, "", position);
+  });
+
+  function parseQuery(query) {
+    var trimmed = String(query || "").trim();
+    var numericMatch = /^#?(\d{1,4})$/.exec(trimmed);
+    var normalized = norm(trimmed);
+    var rawTokens = normalized
+      .split(/[^a-z0-9\u0900-\u097f]+/)
+      .filter(Boolean);
+    var contentTokens = rawTokens.filter(function (token) {
+      return !STOP_WORDS[token];
+    });
+    var sourceTokens = contentTokens.length ? contentTokens : rawTokens;
+    var seen = {};
+    var tokens = [];
+    sourceTokens.forEach(function (token) {
+      if (seen[token]) return;
+      seen[token] = true;
+      var stem = stemToken(token);
+      tokens.push({
+        raw: token,
+        stem: stem.length >= 3 && stem !== token ? stem : null,
+      });
+    });
+    return {
+      normalized: normalized.replace(/\s+/g, " "),
+      numeric: numericMatch ? Number(numericMatch[1]) : null,
+      tokens: tokens,
+    };
+  }
+
+  function boundaryMatches(text, token) {
+    var start = 0;
+    var len = token.length;
+    while (true) {
+      var idx = text.indexOf(token, start);
+      if (idx === -1) return false;
+      var before = idx === 0 ? "" : text.charAt(idx - 1);
+      var after = idx + len >= text.length ? "" : text.charAt(idx + len);
+      if (!/[a-z0-9]/.test(before) && !/[a-z0-9]/.test(after)) return true;
+      start = idx + 1;
     }
+  }
+
+  function tokenMatches(text, token) {
+    if (!text) return false;
+    if (/^[a-z0-9]+$/.test(token.raw) && token.raw.length <= 3) {
+      return boundaryMatches(text, token.raw);
+    }
+    if (text.indexOf(token.raw) !== -1) return true;
+    return token.stem !== null && text.indexOf(token.stem) !== -1;
+  }
+
+  function countTokenMatches(text, parsed) {
+    var count = 0;
+    for (var i = 0; i < parsed.tokens.length; i++) {
+      if (tokenMatches(text, parsed.tokens[i])) count++;
+    }
+    return count;
+  }
+
+  function findMatches(rows, parsed) {
+    var matches = [];
+    if (parsed.numeric !== null) {
+      for (var n = 0; n < rows.length; n++) {
+        if (Number(rows[n].row[0]) === parsed.numeric) {
+          matches.push({ position: rows[n].position, score: 100, searchRow: rows[n] });
+        }
+      }
+      return matches;
+    }
+    if (!parsed.tokens.length) return matches;
+
+    for (var i = 0; i < rows.length; i++) {
+      var item = rows[i];
+      var score = 0;
+      var all = true;
+      for (var j = 0; j < parsed.tokens.length; j++) {
+        var token = parsed.tokens[j];
+        var inName = tokenMatches(item.nameText, token);
+        var inLine = !inName && tokenMatches(item.lineText, token);
+        var inElab = !inName && !inLine && tokenMatches(item.elabText, token);
+        if (!inName && !inLine && !inElab) {
+          all = false;
+          break;
+        }
+        if (inName) score += 6;
+        else if (inLine) score += 2;
+        else score += 1;
+      }
+      if (!all) continue;
+      if (
+        parsed.normalized &&
+        (norm(item.row[1]) === parsed.normalized ||
+          norm(item.row[2]) === parsed.normalized ||
+          norm(item.row[3]) === parsed.normalized ||
+          norm(item.row[4]) === parsed.normalized)
+      ) {
+        score += 20;
+      }
+      matches.push({ position: item.position, score: score, searchRow: item });
+    }
+
+    matches.sort(function (a, b) {
+      return b.score - a.score || a.position - b.position;
+    });
     return matches;
   }
 
-  function resultItem(entry, position, mobile) {
+  function loadFullSearch() {
+    if (fullSearchRows) return Promise.resolve(fullSearchRows);
+    if (fullSearchFailed) return Promise.reject(new Error("Search unavailable"));
+    if (fullSearchPromise) return fullSearchPromise;
+
+    var requests = [];
+    for (var c = 1; c <= CHUNK_COUNT; c++) {
+      requests.push(
+        fetch(chunkUrl(c), { credentials: "same-origin" }).then(function (response) {
+          if (!response.ok) throw new Error("HTTP " + response.status);
+          return response.json();
+        }),
+      );
+    }
+
+    fullSearchPromise = Promise.all(requests)
+      .then(function (chunks) {
+        var byIndex = new Map();
+        chunks.forEach(function (list) {
+          list.forEach(function (entry) {
+            byIndex.set(Number(entry.index), entry);
+          });
+        });
+        fullSearchRows = index.map(function (row, position) {
+          var full = byIndex.get(Number(row[0]));
+          var elab =
+            full && typeof full.english_elaboration === "string"
+              ? full.english_elaboration
+              : "";
+          return buildSearchRow(row, elab, position);
+        });
+        return fullSearchRows;
+      })
+      .catch(function (error) {
+        fullSearchFailed = true;
+        fullSearchPromise = null;
+        throw error;
+      });
+    return fullSearchPromise;
+  }
+
+  function sentenceSnippet(sentence, parsed, maxLength) {
+    var words = sentence.replace(/\s+/g, " ").trim().split(" ");
+    if (!words.length) return "";
+    var hit = -1;
+    for (var i = 0; i < words.length && hit === -1; i++) {
+      var word = norm(words[i]);
+      for (var j = 0; j < parsed.tokens.length; j++) {
+        if (tokenMatches(word, parsed.tokens[j])) {
+          hit = i;
+          break;
+        }
+      }
+    }
+    if (hit === -1) hit = 0;
+    var start = Math.max(0, hit - 5);
+    var end = Math.min(words.length, hit + 10);
+    var text = words.slice(start, end).join(" ");
+    while (text.length > maxLength && end - start > 1) {
+      if (hit - start >= end - hit - 1) start += 1;
+      else end -= 1;
+      text = words.slice(start, end).join(" ");
+    }
+    if (text.length > maxLength) text = text.slice(0, maxLength - 1) + "…";
+    if (start > 0) text = "…" + text;
+    if (end < words.length) text = text + "…";
+    return text;
+  }
+
+  function pickSnippet(match, parsed) {
+    var row = match.searchRow.row;
+    var line = row[5] || "";
+    if (parsed.numeric !== null) return line;
+    var lineScore = countTokenMatches(match.searchRow.lineText, parsed);
+    if (lineScore === parsed.tokens.length) return line;
+    var bestSnippet = "";
+    var bestScore = lineScore;
+    var elab = match.searchRow.elabRaw;
+    if (elab) {
+      var paragraphs = elab.split(/\n+/);
+      for (var p = 0; p < paragraphs.length; p++) {
+        var sentences = paragraphs[p].match(/[^.!?]+[.!?]?/g) || [paragraphs[p]];
+        for (var s = 0; s < sentences.length; s++) {
+          var sentence = sentences[s].trim();
+          if (!sentence) continue;
+          var score = countTokenMatches(norm(sentence), parsed);
+          if (score > bestScore) {
+            bestScore = score;
+            bestSnippet = sentenceSnippet(sentence, parsed, 150);
+            if (bestScore === parsed.tokens.length) return bestSnippet;
+          }
+        }
+      }
+    }
+    return bestSnippet || line;
+  }
+
+  function resultItem(match, parsed, mobile) {
+    var entry = indexEntry(match.searchRow.row);
     var li = document.createElement("li");
-    li.setAttribute("data-search", entrySearch(entry));
     var button = document.createElement("button");
     button.type = "button";
-    button.setAttribute("data-pos", String(position));
+    button.setAttribute("data-pos", String(match.position));
     if (mobile) button.setAttribute("aria-label", "Name " + entry.n + ": " + entry.c);
     button.appendChild(el("span", "n", pad(entry.n)));
     var names = el("span");
@@ -405,32 +670,53 @@
     word.setAttribute("lang", "sa");
     names.appendChild(word);
     names.appendChild(el("span", "i", entry.i));
+    var snippet = pickSnippet(match, parsed);
+    if (snippet) names.appendChild(el("span", "m", snippet));
     button.appendChild(names);
     li.appendChild(button);
     return li;
   }
 
-  function renderResults(matches, query) {
+  function renderResults(matches, query, parsed, pending) {
     searchMode = true;
     tocEl.textContent = "";
     mlistEl.textContent = "";
 
+    var visible = matches.slice(0, MAX_RESULTS);
     var fragmentToc = document.createDocumentFragment();
     var fragmentMobile = document.createDocumentFragment();
-    matches.forEach(function (match) {
-      fragmentToc.appendChild(resultItem(match.entry, match.position, false));
-      fragmentMobile.appendChild(resultItem(match.entry, match.position, true));
+    visible.forEach(function (match) {
+      fragmentToc.appendChild(resultItem(match, parsed, false));
+      fragmentMobile.appendChild(resultItem(match, parsed, true));
     });
 
-    var none = document.createElement("li");
-    none.className = "none";
-    none.id = "mNone";
-    none.textContent = "No name in the book matches that search.";
-    fragmentMobile.appendChild(none);
+    var message = "";
+    if (pending && matches.length === 0) {
+      message = "Searching all meanings…";
+    } else if (matches.length === 0) {
+      message = "No name in the book matches that search.";
+    } else if (matches.length > MAX_RESULTS) {
+      message =
+        "Showing the first " +
+        MAX_RESULTS +
+        " of " +
+        matches.length.toLocaleString("en-US") +
+        " matches. Keep typing to narrow.";
+    }
+    if (message) {
+      var tocNote = document.createElement("li");
+      tocNote.className = "none on";
+      tocNote.textContent = message;
+      var mobileNote = document.createElement("li");
+      mobileNote.className = "none on";
+      mobileNote.id = "mNone";
+      mobileNote.textContent = message;
+      fragmentToc.appendChild(tocNote);
+      fragmentMobile.appendChild(mobileNote);
+    }
+
     tocEl.appendChild(fragmentToc);
     mlistEl.appendChild(fragmentMobile);
-    mNone = none;
-    mNone.classList.toggle("on", matches.length === 0);
 
     var count = query ? matches.length + "/" + TOTAL : matches.length + " names";
     if (findCount) findCount.textContent = count;
@@ -443,6 +729,12 @@
     updateAriaCurrent();
   }
 
+  function currentQueryValue() {
+    if (qInput) return qInput.value;
+    if (mqInput) return mqInput.value;
+    return "";
+  }
+
   function applySearch(source) {
     var input = source === "mobile" ? mqInput : qInput;
     var other = source === "mobile" ? qInput : mqInput;
@@ -453,7 +745,23 @@
       if (searchMode) renderLists(setCache.get(setIndex) || []);
       return;
     }
-    renderResults(globalMatches(query), query);
+    var parsed = parseQuery(query);
+    var rows = fullSearchRows || compactSearchRows;
+    var matches = findMatches(rows, parsed);
+    var pending = parsed.numeric === null && !fullSearchRows && !fullSearchFailed;
+    renderResults(matches, query, parsed, pending);
+    if (!pending) return;
+    loadFullSearch()
+      .then(function () {
+        if (norm(currentQueryValue().trim()) === norm(query.trim())) {
+          applySearch(qInput ? "desktop" : "mobile");
+        }
+      })
+      .catch(function () {
+        if (norm(currentQueryValue().trim()) === norm(query.trim())) {
+          applySearch(qInput ? "desktop" : "mobile");
+        }
+      });
   }
 
   function openPosition(position, scroll) {
@@ -576,30 +884,32 @@
   var requestedQuery = params.get("q");
 
   if (requestedQuery) {
-    var needle = norm(requestedQuery.trim());
-    var position = -1;
-    if (needle) {
-      for (var i = 0; i < index.length; i++) {
-        var row = index[i];
-        if (norm(row[1] + " " + row[2] + " " + row[3] + " " + row[4] + " " + row[5]).indexOf(needle) !== -1) {
-          position = i;
-          break;
-        }
+    var parsedRequested = parseQuery(requestedQuery);
+    var openRequested = function () {
+      var matches = findMatches(fullSearchRows || compactSearchRows, parsedRequested);
+      if (!matches.length && !fullSearchRows && !fullSearchFailed) {
+        loadFullSearch().then(openRequested).catch(openRequested);
+        return;
       }
-    }
-    if (position === -1) {
-      setStatus("No name in the book matches “" + requestedQuery.trim() + "”.");
-    } else {
+      if (!matches.length) {
+        setStatus("No name in the book matches “" + requestedQuery.trim() + "”.");
+        return;
+      }
+      var position = matches[0].position;
       var targetSet = Math.floor(position / SET_SIZE);
       var local = position % SET_SIZE;
-      var after = targetSet === 0 ? Promise.resolve(true) : goSet(targetSet, { updateUrl: false });
+      var after =
+        targetSet === 0
+          ? Promise.resolve(true)
+          : goSet(targetSet, { updateUrl: false });
       after.then(function () {
         selectName(local, false);
         if (qInput) qInput.value = requestedQuery;
         if (mqInput) mqInput.value = requestedQuery;
         applySearch("desktop");
       });
-    }
+    };
+    openRequested();
   } else if (requestedSet >= 2 && requestedSet <= TOTAL_SETS) {
     goSet(requestedSet - 1, { updateUrl: false });
   }

@@ -45,7 +45,7 @@ public/
   pothi-reader.css                   reader components
   theme-kalabhairava.css             day + night tokens (the only brand file)
   pothi-theme.js                     night control
-  pothi-reader.js                    set paging + in-set search
+  pothi-reader.js                    set paging + full-book search (lazy elaboration index)
   data_manifest.json + data_chunk_*.json   reader payloads (1,000 entries)
   sw.js                              self-destruct shim for the old offline worker
   version.json                       version + build date rendered into footers

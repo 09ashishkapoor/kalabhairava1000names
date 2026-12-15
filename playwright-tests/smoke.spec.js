@@ -20,13 +20,33 @@ test("the reader pages to the next set and back", async ({ page }) => {
 	await expect(page.locator("#headSet")).toHaveText("01");
 });
 
-test("the reader search is accent-insensitive and set-scoped", async ({ page }) => {
+test("the reader search spans all 1,000 names, tokenizes, and is accent-insensitive", async ({ page }) => {
 	await gotoHome(page);
+	await page.locator("#q").fill("destroyer of fear");
+	await expect(page.locator("#toc button[data-pos] .i").first()).toHaveText("Bhairavāya");
+	await expect(page.locator("#toc button[data-pos] .m").first()).toContainText(/fear/i);
+	await expect(page.locator("#findCount")).not.toHaveText("0/1000");
+
+	await page.locator("#q").fill("sivaya");
+	await expect(page.locator("#toc button[data-pos] .i").first()).toContainText("Śivāya");
+
 	await page.locator("#q").fill("bhairava");
-	await expect(page.locator("#toc li:not(.is-hidden)")).toHaveCount(1);
-	await expect(page.locator("#toc li:not(.is-hidden) .i")).toHaveText("Bhairavāya");
-	await page.locator("#q").fill("no-such-name");
-	await expect(page.locator("#findCount")).toHaveText("0/11");
+	await expect(page.locator("#findCount")).not.toHaveText("4/1000");
+
+	await page.locator("#q").fill("zzzznotaname");
+	await expect(page.locator("#findCount")).toHaveText("0/1000");
+	await expect(page.locator("#toc .none.on")).toHaveText(
+		"No name in the book matches that search.",
+	);
+});
+
+test("clicking a search result opens that name in the reader", async ({ page }) => {
+	await gotoHome(page);
+	await page.locator("#q").fill("fear");
+	await expect(page.locator("#toc button[data-pos]").first()).toBeVisible();
+	const iast = await page.locator("#toc button[data-pos] .i").first().textContent();
+	await page.locator("#toc button[data-pos]").first().click();
+	await expect(page.locator(".reader .leaf-right .page-iast")).toHaveText(iast);
 });
 
 test("a name page renders Devanagari, IAST, the spelling table and the pager", async ({ page }) => {
