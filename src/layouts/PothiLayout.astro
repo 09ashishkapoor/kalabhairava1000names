@@ -124,7 +124,7 @@ const footerPages = [
 
 		<link rel="stylesheet" href="/pothi-system.css" />
 		<link rel="stylesheet" href="/theme-kalabhairava.css" />
-		{reader && <link rel="stylesheet" href="/pothi-reader.css" />}
+		{reader && <link rel="stylesheet" href={`/pothi-reader.css?v=${siteVersion}`} />}
 
 		<script is:inline>
 			(function () {
@@ -228,5 +228,6 @@ const footerPages = [
 		</footer>
 
 		<script src="/pothi-theme.js" defer></script>
+		{reader && <script src={`/pothi-reader.js?v=${siteVersion}`} defer></script>}
 	</body>
 </html>
