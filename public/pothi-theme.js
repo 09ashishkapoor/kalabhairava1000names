@@ -4,8 +4,12 @@
 
    <button class="theme" type="button" data-theme-toggle aria-pressed="false"
            aria-label="Switch to night reading">
-     <span class="sw" aria-hidden="true"></span><span class="lbl">Night</span>
+     <svg class="ico moon" ...></svg><svg class="ico sun" ...></svg>
+     <span class="lbl">Night</span>
    </button>
+
+   The icon shows the mode the button switches to: moon by day, sun by night.
+   CSS picks it from data-theme, so it is right before this file loads.
 
    The pre-paint script that applies the stored choice lives inline in <head>
    (see the templates); this file only handles the interaction.

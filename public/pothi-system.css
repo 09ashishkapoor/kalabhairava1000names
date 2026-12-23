@@ -111,12 +111,19 @@ a { color: inherit; }
   letter-spacing: .14em; color: var(--ash); cursor: pointer;
 }
 .theme:hover, .theme:focus-visible { color: var(--ink); }
-.theme .sw { width: 10px; height: 10px; border-radius: 50%; border: 1px solid currentColor; display: inline-block; }
-.theme[aria-pressed="true"] .sw { background: currentColor; }
-.theme[aria-pressed="true"] { color: var(--gold); }
+.theme .ico {
+  flex: none; width: 17px; height: 17px;
+  fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+}
+/* the icon is the mode you switch to: moon by day, sun by night */
+.theme .sun { display: none; }
+:root[data-theme="night"] .theme .sun { display: block; }
+:root[data-theme="night"] .theme .moon { display: none; }
+:root[data-theme="night"] .theme { color: var(--gold); }
+:root[data-theme="night"] .theme:hover, :root[data-theme="night"] .theme:focus-visible { color: var(--ink); }
 @media (max-width: 700px) {
   .bar { position: relative; }
-  .theme { position: absolute; right: 18px; top: 8px; margin: 0; border-left: 0; padding-left: 0; min-height: 38px; }
+  .theme { position: absolute; right: 18px; top: 4px; margin: 0; border-left: 0; padding-left: 0; min-height: 44px; }
 }
 
 /* ---------- fore-edge: eleven ranges as the book's edge ---------- */
@@ -151,7 +158,7 @@ a { color: inherit; }
 h1.dev-title {
   font-family: var(--dev); font-weight: 400;
   font-size: clamp(54px, 9vw, 118px); line-height: 1.14;
-  margin: 0 0 6px; color: var(--ink);
+  margin: .16em 0 6px; color: var(--ink); /* clears the vowel signs above the headline */
 }
 .iast-title {
   font-family: var(--serif); font-style: italic;
@@ -206,7 +213,7 @@ h3.dev-sec { font-family: var(--serif); font-weight: 600; font-size: 19px; margi
 /* ---------- folio ---------- */
 .sheet { position: relative; }
 .folio {
-  position: absolute; right: 0; top: -6px;
+  position: absolute; right: clamp(18px, 3vw, 34px); top: 24px;
   font-family: var(--serif); font-size: 46px; font-weight: 300;
   line-height: .8; color: var(--cinnabar); font-variant-numeric: lining-nums;
 }
@@ -276,8 +283,9 @@ footer.colophon .fine { font-size: 12px; color: var(--ash); font-style: italic; 
 }
 @media (max-width: 700px) {
   body { font-size: 17.5px; }
-  .bar { padding: 12px 18px 6px; flex-wrap: wrap; row-gap: 0; }
-  .bar nav { width: 100%; justify-content: flex-end; gap: 18px; font-size: 12px; border-top: 1px solid var(--rule-soft); margin-top: 4px; }
+  .bar { padding: 4px 18px 6px; flex-wrap: wrap; row-gap: 0; }
+  .brand { min-height: 44px; align-items: center; }
+  .bar nav { width: 100%; justify-content: flex-end; gap: 18px; font-size: 12.5px; border-top: 1px solid var(--rule-soft); margin-top: 0; }
   .bar nav a { display: inline-flex; align-items: center; min-height: 38px; }
   .brand .dev { font-size: 15px; white-space: nowrap; }
   .brand .lat { display: none; }
@@ -401,7 +409,6 @@ footer.colophon .fine { font-size: 12px; color: var(--ash); font-style: italic; 
 
 /* 44px controls on phones (the accessibility floor) */
 @media (max-width: 700px) {
-  .theme { min-height: 44px; }
   .bar nav a { min-height: 44px; }
   .rtabs a { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
   .mlist button { min-height: 44px; }

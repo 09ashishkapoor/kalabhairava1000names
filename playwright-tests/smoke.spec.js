@@ -70,10 +70,20 @@ test("a range page lists one hundred names in two columns with range tabs", asyn
 	await expect(page.locator(".nrow#name-1")).toBeVisible();
 });
 
+test("words stay separated from inline emphasis and links", async ({ page }) => {
+	await gotoHome(page);
+	await expect(page.locator(".cover .lede")).toContainText("explanations for chanting");
+	await expect(page.locator("#about")).toContainText("Read the sources and editorial notes");
+});
+
 test("the night control persists the reader's choice", async ({ page }) => {
 	await gotoHome(page);
 	await expect(page.locator("html")).not.toHaveAttribute("data-theme", "night");
+	await expect(page.locator(".theme .moon")).toBeVisible();
+	await expect(page.locator(".theme .sun")).toBeHidden();
 	await page.locator("[data-theme-toggle]").click();
+	await expect(page.locator(".theme .sun")).toBeVisible();
+	await expect(page.locator(".theme .moon")).toBeHidden();
 	await expect(page.locator("html")).toHaveAttribute("data-theme", "night");
 	await expect(page.locator("[data-theme-toggle]")).toHaveAttribute("aria-pressed", "true");
 	await page.reload({ waitUntil: "load" });

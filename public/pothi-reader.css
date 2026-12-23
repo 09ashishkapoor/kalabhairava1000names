@@ -30,23 +30,7 @@
   .u:hover,.u:focus-visible{border-color:var(--cinnabar);color:var(--cinnabar)}
   :focus-visible{outline:2px solid var(--cinnabar);outline-offset:3px}
 
-  /* running head */
-  .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;
-       padding:16px var(--edge);border-bottom:1px solid var(--rule);position:relative;z-index:5}
-  .brand{display:flex;align-items:baseline;gap:12px;text-decoration:none}
-  .brand .dev{font-family:var(--dev);font-size:19px;line-height:1}
-  .brand .lat{font-family:var(--serif);font-size:13px;font-variant:all-small-caps;letter-spacing:.12em;color:var(--ash)}
-  .bar nav{display:flex;gap:24px;font-family:var(--serif);font-size:14px;font-variant:all-small-caps;letter-spacing:.1em;color:var(--ash)}
-  .bar nav a{text-decoration:none;padding-bottom:2px;border-bottom:1px solid transparent}
-  .bar nav a:hover,.bar nav a:focus-visible{color:var(--ink);border-color:var(--cinnabar)}
-  .theme{display:inline-flex;align-items:center;gap:7px;background:none;border:0;border-left:1px solid var(--rule-soft);
-         margin-left:4px;padding:0 0 0 16px;min-height:36px;font-family:var(--serif);font-size:12.5px;
-         font-variant:all-small-caps;letter-spacing:.14em;color:var(--ash);cursor:pointer}
-  .theme:hover,.theme:focus-visible{color:var(--ink)}
-  .theme .sw{width:10px;height:10px;border-radius:50%;border:1px solid currentColor;display:inline-block}
-  .theme[aria-pressed="true"] .sw{background:currentColor}
-  .theme[aria-pressed="true"]{color:var(--gold)}
-  @media (max-width:640px){.theme{position:absolute;right:16px;top:6px;margin:0;border-left:0;padding-left:0;min-height:44px}}
+  /* the running head and night control live in pothi-system.css */
 
   /* cover */
   .cover{display:grid;grid-template-columns:.9fr 1.1fr;min-height:calc(100vh - 59px);position:relative}
@@ -230,12 +214,6 @@
   @media (max-width:640px){
     body{font-size:17.5px}
     .page-elab::first-letter,.essay-body p:first-child::first-letter{font-size:1em;float:none;padding:0;color:inherit;font-family:inherit}
-    .bar{padding:12px 18px}
-    .brand .dev{font-size:16px}
-    .brand .lat{display:none}
-    .bar nav{gap:16px;font-size:12.5px}
-    .bar nav a{display:inline-flex;align-items:center;min-height:44px}
-    .brand .dev{font-size:15px;white-space:nowrap}
     .cover-copy .kicker{letter-spacing:.09em;font-size:13.5px}
     .turn button{min-height:44px}
     .cover-copy{padding:26px 20px 30px}
