@@ -32,7 +32,9 @@ export function getStaticPaths() {
 }
 
 const { page, occurrences, previousPage, nextPage, totalNames } = Astro.props;
-const { siteUrl, ranges } = getStaticNamesData();
+const { siteUrl, ranges, namePages } = getStaticNamesData();
+const sharesSpelling =
+	namePages.filter((other) => other.spelling_common === page.spelling_common).length > 1;
 
 const canonical = `${siteUrl}/names/${page.slug}/`;
 const primaryOccurrence = occurrences[0];
@@ -50,11 +52,13 @@ const secondaries = page.variants.filter(
 );
 const alsoSpelled = Array.from(new Set(secondaries)).slice(0, 4);
 
-const siteTitleWithSource = `${page.spelling_common} (${page.spelling_site}) — Meaning in the 1000 Names of Kalabhairava`;
-const title =
-	siteTitleWithSource.length <= 120
-		? siteTitleWithSource
-		: `${page.spelling_common} — Meaning in the 1000 Names of Kalabhairava`;
+// Search results cut titles at about 60 characters.
+// A few different names share a common spelling; the position tells them apart.
+const titleName = sharesSpelling
+	? `${page.spelling_common} (Name ${page.primaryNumber})`
+	: page.spelling_common;
+const fullTitle = `${titleName} Meaning | 1000 Names of Kalabhairava`;
+const title = fullTitle.length <= 60 ? fullTitle : `${titleName} Meaning | Kalabhairava`;
 
 function truncate(text, maxLength = 158) {
 	if (text.length <= maxLength) {
@@ -124,7 +128,8 @@ const pageSchema = {
 		{
 			"@type": "Article",
 			"@id": `${canonical}#article`,
-			headline: `${page.spelling_common} — Meaning in the 1000 Names of Kalabhairava`,
+			headline: `${page.spelling_common}: Meaning in the 1000 Names of Kalabhairava`,
+			image: `${siteUrl}/og-image.jpg`,
 			description,
 			url: canonical,
 			inLanguage: "en",
@@ -171,8 +176,10 @@ const occurrencesWithBlocks = occurrences.map((occurrence) => ({
 	</nav>
 
 	<p class="kicker">Sahasranama {kickerLabel} of the 1,000 names</p>
-	<h1 class="dev-title" lang="sa">{page.devanagari}</h1>
-	<p class="iast-title">{page.iast}</p>
+	<h1 class="paired">
+		<span class="dev-title" lang="sa">{page.devanagari}</span>
+		<span class="iast-title">{page.iast}</span>
+	</h1>
 	<p class="common-title">Also written {page.spelling_common}</p>
 
 	<div class="sheet" style="margin-top:clamp(22px,3vw,36px)">
@@ -188,9 +195,8 @@ const occurrencesWithBlocks = occurrences.map((occurrence) => ({
 							.english_one_line}
 					</p>
 					<p class="panel-note">
-						Sanskrit names travel into English in several romanizations. This page keeps the
-						common spelling, the IAST form, and the source transliteration together so the
-						same name is discoverable under each spelling readers use.
+						Sanskrit names are written in English in several ways. The common spelling, the IAST
+						form and the source transliteration are listed here together.
 					</p>
 				</div>
 				<dl class="spellings">
@@ -221,7 +227,7 @@ const occurrencesWithBlocks = occurrences.map((occurrence) => ({
 							Position {occurrence.number} · {occurrence.entry.english_name}
 						</h3>
 					)}
-					<p class="meaning-line">Meaning — {occurrence.entry.english_one_line}</p>
+					<p class="meaning-line">Meaning: {occurrence.entry.english_one_line}</p>
 					<div class="prose">
 						{occurrence.blocks.map((block) =>
 							block.type === "h3" ? (

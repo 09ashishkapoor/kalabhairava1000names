@@ -95,28 +95,36 @@ a { color: inherit; }
 .brand { display: flex; align-items: baseline; gap: 12px; text-decoration: none; }
 .brand .dev { font-family: var(--dev); font-size: 19px; line-height: 1; }
 .brand .lat {
-  font-family: var(--serif); font-size: 13px; font-variant: all-small-caps;
+  font-family: var(--serif); font-size: 16px; font-variant: all-small-caps;
   letter-spacing: .12em; color: var(--ash);
 }
-.bar nav { display: flex; gap: 24px; font-size: 14px; font-variant: all-small-caps; letter-spacing: .1em; color: var(--ash); }
+.bar nav { display: flex; gap: 24px; font-size: 16px; font-variant: all-small-caps; letter-spacing: .1em; color: var(--ash); }
 .bar nav a { text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; }
 .bar nav a:hover, .bar nav a:focus-visible { color: var(--ink); border-color: var(--cinnabar); }
+.bar nav a[aria-current="page"] { color: var(--ink); border-color: var(--cinnabar); }
 
 /* ---------- night-reading control ---------- */
 .theme {
   display: inline-flex; align-items: center; gap: 7px;
   background: none; border: 0; border-left: 1px solid var(--rule-soft);
   margin-left: 4px; padding: 0 0 0 16px; min-height: 36px;
-  font-family: var(--serif); font-size: 12.5px; font-variant: all-small-caps;
+  font-family: var(--serif); font-size: 15px; font-variant: all-small-caps;
   letter-spacing: .14em; color: var(--ash); cursor: pointer;
 }
 .theme:hover, .theme:focus-visible { color: var(--ink); }
-.theme .sw { width: 10px; height: 10px; border-radius: 50%; border: 1px solid currentColor; display: inline-block; }
-.theme[aria-pressed="true"] .sw { background: currentColor; }
-.theme[aria-pressed="true"] { color: var(--gold); }
+.theme .ico {
+  flex: none; width: 17px; height: 17px;
+  fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+}
+/* the icon is the mode you switch to: moon by day, sun by night */
+.theme .sun { display: none; }
+:root[data-theme="night"] .theme .sun { display: block; }
+:root[data-theme="night"] .theme .moon { display: none; }
+:root[data-theme="night"] .theme { color: var(--gold); }
+:root[data-theme="night"] .theme:hover, :root[data-theme="night"] .theme:focus-visible { color: var(--ink); }
 @media (max-width: 700px) {
   .bar { position: relative; }
-  .theme { position: absolute; right: 18px; top: 8px; margin: 0; border-left: 0; padding-left: 0; min-height: 38px; }
+  .theme { position: absolute; right: 18px; top: 4px; margin: 0; border-left: 0; padding-left: 0; min-height: 44px; }
 }
 
 /* ---------- fore-edge: eleven ranges as the book's edge ---------- */
@@ -134,7 +142,7 @@ a { color: inherit; }
 .narrow { max-width: 1080px; margin: 0 auto; }
 
 /* ---------- breadcrumb + kicker ---------- */
-.crumbs { font-size: 12.5px; font-variant: all-small-caps; letter-spacing: .13em; color: var(--ash); padding: 18px 0 0; }
+.crumbs { font-size: 15px; font-variant: all-small-caps; letter-spacing: .13em; color: var(--ash); padding: 18px 0 0; }
 .crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
 .crumbs li + li::before { content: "›"; color: var(--rule-dark); margin-right: 8px; }
 .crumbs a { text-decoration: none; }
@@ -143,15 +151,15 @@ a { color: inherit; }
 
 .kicker {
   margin: 26px 0 10px;
-  font-family: var(--serif); font-size: 13px; font-variant: all-small-caps;
+  font-family: var(--serif); font-size: 16px; font-variant: all-small-caps;
   letter-spacing: .17em; color: var(--cinnabar);
 }
 
 /* ---------- titles ---------- */
-h1.dev-title {
+.dev-title {
   font-family: var(--dev); font-weight: 400;
   font-size: clamp(54px, 9vw, 118px); line-height: 1.14;
-  margin: 0 0 6px; color: var(--ink);
+  margin: .16em 0 6px; color: var(--ink); /* clears the vowel signs above the headline */
 }
 .iast-title {
   font-family: var(--serif); font-style: italic;
@@ -206,7 +214,7 @@ h3.dev-sec { font-family: var(--serif); font-weight: 600; font-size: 19px; margi
 /* ---------- folio ---------- */
 .sheet { position: relative; }
 .folio {
-  position: absolute; right: 0; top: -6px;
+  position: absolute; right: clamp(18px, 3vw, 34px); top: 24px;
   font-family: var(--serif); font-size: 46px; font-weight: 300;
   line-height: .8; color: var(--cinnabar); font-variant-numeric: lining-nums;
 }
@@ -215,7 +223,7 @@ h3.dev-sec { font-family: var(--serif); font-weight: 600; font-size: 19px; margi
 .pager { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 .pager a { display: block; padding: 20px 22px; text-decoration: none; }
 .pager a + a { border-left: 1px solid var(--rule); text-align: right; }
-.pager .lab { display: block; font-family: var(--serif); font-size: 12px; font-variant: all-small-caps; letter-spacing: .14em; color: var(--ash); margin-bottom: 4px; }
+.pager .lab { display: block; font-family: var(--serif); font-size: 15px; font-variant: all-small-caps; letter-spacing: .14em; color: var(--ash); margin-bottom: 4px; }
 .pager .dev { font-family: var(--dev); font-size: 30px; line-height: 1.35; }
 .pager .iast { display: block; font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--ash); margin-top: 2px; }
 .pager a:hover .dev, .pager a:focus-visible .dev { color: var(--cinnabar); }
@@ -225,14 +233,15 @@ h3.dev-sec { font-family: var(--serif); font-weight: 600; font-size: 19px; margi
 .tl { display: flex; align-items: baseline; gap: 8px; text-decoration: none; padding: 10px 0; border-bottom: 1px solid var(--rule-soft); }
 .tl .t { font-size: 17px; color: var(--ink); white-space: nowrap; }
 .tl .d { flex: 1; height: 2px; align-self: center; transform: translateY(-2px); background-image: radial-gradient(circle, var(--rule-dark) .9px, transparent 1px); background-size: 6px 2px; background-repeat: repeat-x; }
-.tl .p { font-family: var(--serif); font-size: 12.5px; font-variant: all-small-caps; letter-spacing: .1em; color: var(--ash); white-space: nowrap; }
+.tl .p { font-family: var(--serif); font-size: 15px; font-variant: all-small-caps; letter-spacing: .1em; color: var(--ash); white-space: nowrap; }
 .tl:hover .t, .tl:focus-visible .t { color: var(--cinnabar); }
 
 /* ---------- range tabs ---------- */
+.common-title + .rtabs { margin-top: 18px; }
 .rtabs { display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 .rtabs a {
   flex: 1 1 auto; text-align: center; padding: 10px 6px; text-decoration: none;
-  font-family: var(--serif); font-size: 13px; letter-spacing: .04em; color: var(--ash);
+  font-family: var(--serif); font-size: 14px; letter-spacing: .04em; color: var(--ash);
   border-left: 1px solid var(--rule-soft);
 }
 .rtabs a:first-child { border-left: 0; }
@@ -246,10 +255,10 @@ h3.dev-sec { font-family: var(--serif); font-weight: 600; font-size: 19px; margi
   padding: 12px 0 11px; border-bottom: 1px solid rgba(120, 95, 55, .18);
   break-inside: avoid; text-decoration: none;
 }
-.nrow .no { font-family: var(--serif); font-size: 12px; color: var(--gold); font-variant-numeric: tabular-nums; padding-top: 5px; }
+.nrow .no { font-family: var(--serif); font-size: 14px; color: var(--gold); font-variant-numeric: tabular-nums; padding-top: 5px; }
 .nrow .dev { font-family: var(--dev); font-size: 20px; line-height: 1.45; color: var(--ink); }
-.nrow .iast { display: block; font-family: var(--serif); font-style: italic; font-size: 13px; color: var(--cinnabar); margin-top: -1px; }
-.nrow .one { display: block; font-family: var(--serif); font-size: 14px; line-height: 1.5; color: var(--ink-2); margin-top: 3px; }
+.nrow .iast { display: block; font-family: var(--serif); font-style: italic; font-size: 14px; color: var(--cinnabar); margin-top: -1px; }
+.nrow .one { display: block; font-family: var(--serif); font-size: 15px; line-height: 1.5; color: var(--ink-2); margin-top: 3px; }
 .nrow:hover { background: var(--hover); }
 .nrow:hover .dev { color: var(--cinnabar); }
 
@@ -263,10 +272,10 @@ footer.colophon {
 footer.colophon .om { font-family: var(--dev); font-size: 22px; color: var(--cinnabar); margin-bottom: 10px; }
 footer.colophon .ded { font-size: 15.5px; color: var(--ink-2); margin: 0 0 12px; }
 footer.colophon .mantra { font-family: var(--dev); font-size: 15px; line-height: 1.9; color: var(--ink); margin: 0 0 18px; }
-footer.colophon .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; font-size: 13px; font-variant: all-small-caps; letter-spacing: .1em; color: var(--ash); margin-bottom: 14px; }
+footer.colophon .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; font-size: 16px; font-variant: all-small-caps; letter-spacing: .1em; color: var(--ash); margin-bottom: 14px; }
 footer.colophon .links a { text-decoration: none; border-bottom: 1px solid transparent; }
 footer.colophon .links a:hover { color: var(--ink); border-color: var(--cinnabar); }
-footer.colophon .fine { font-size: 12px; color: var(--ash); font-style: italic; }
+footer.colophon .fine { font-size: 14px; color: var(--ash); font-style: italic; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 1080px) {
@@ -276,13 +285,14 @@ footer.colophon .fine { font-size: 12px; color: var(--ash); font-style: italic; 
 }
 @media (max-width: 700px) {
   body { font-size: 17.5px; }
-  .bar { padding: 12px 18px 6px; flex-wrap: wrap; row-gap: 0; }
-  .bar nav { width: 100%; justify-content: flex-end; gap: 18px; font-size: 12px; border-top: 1px solid var(--rule-soft); margin-top: 4px; }
+  .bar { padding: 4px 18px 6px; flex-wrap: wrap; row-gap: 0; }
+  .brand { min-height: 44px; align-items: center; }
+  .bar nav { width: 100%; justify-content: flex-end; gap: 18px; font-size: 14px; border-top: 1px solid var(--rule-soft); margin-top: 0; }
   .bar nav a { display: inline-flex; align-items: center; min-height: 38px; }
   .brand .dev { font-size: 15px; white-space: nowrap; }
   .brand .lat { display: none; }
   .rtabs { display: grid; grid-template-columns: repeat(4, 1fr); overflow: visible; }
-  .rtabs a { min-width: 0; border-left: 0; border-top: 1px solid var(--rule-soft); font-size: 12px; padding: 10px 4px; }
+  .rtabs a { min-width: 0; border-left: 0; border-top: 1px solid var(--rule-soft); font-size: 14px; padding: 10px 4px; }
   .rtabs a:nth-child(-n+4) { border-top: 0; }
   .crumbs { padding-top: 14px; }
   .kicker { margin-top: 20px; }
@@ -317,7 +327,11 @@ footer.colophon .fine { font-size: 12px; color: var(--ash); font-style: italic; 
    Same tokens, same rules, same measure. No new colour enters here.
    ========================================================================== */
 
-.page h1:not(.dev-title):not(.num-title) {
+/* a Sanskrit title and its romanized form share one heading */
+h1.paired { font: inherit; margin: 0; }
+h1.paired > span { display: block; }
+
+.page h1:not(.dev-title):not(.num-title):not(.paired) {
   font-family: var(--serif);
   font-weight: 600;
   font-size: clamp(34px, 4.4vw, 54px);
@@ -365,7 +379,7 @@ footer.colophon .fine { font-size: 12px; color: var(--ash); font-style: italic; 
 .note-disclosure { margin: 26px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); column-span: all; }
 .note-disclosure summary {
   cursor: pointer; list-style: none;
-  font-family: var(--serif); font-size: 13px; font-variant: all-small-caps;
+  font-family: var(--serif); font-size: 16px; font-variant: all-small-caps;
   letter-spacing: .14em; color: var(--cinnabar); min-height: 44px;
   display: inline-flex; align-items: center;
 }
@@ -387,13 +401,13 @@ footer.colophon .fine { font-size: 12px; color: var(--ash); font-style: italic; 
 
 .reader-status {
   min-height: 1.5em; margin: 12px 0 0; text-align: center;
-  font-size: 14px; color: var(--ash);
+  font-size: 15px; color: var(--ash);
 }
 .reader-status:empty { min-height: 0; margin: 0; }
 .reader-status button {
   min-height: 44px; margin-left: 10px; padding: 6px 14px;
   background: none; border: 1px solid var(--rule-dark); color: var(--ink);
-  font-family: var(--serif); font-size: 14px; cursor: pointer;
+  font-family: var(--serif); font-size: 15px; cursor: pointer;
 }
 .reader-status button:hover, .reader-status button:focus-visible {
   border-color: var(--cinnabar); color: var(--cinnabar);
@@ -401,7 +415,6 @@ footer.colophon .fine { font-size: 12px; color: var(--ash); font-style: italic; 
 
 /* 44px controls on phones (the accessibility floor) */
 @media (max-width: 700px) {
-  .theme { min-height: 44px; }
   .bar nav a { min-height: 44px; }
   .rtabs a { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
   .mlist button { min-height: 44px; }

@@ -1,7 +1,7 @@
 ---
 import PothiLayout from "../../layouts/PothiLayout.astro";
 import { getStaticNamesData } from "../../lib/staticNames.js";
-import { toDevanagariRange } from "../../lib/pothi.js";
+import { shortMeaning, toDevanagariRange } from "../../lib/pothi.js";
 
 export function getStaticPaths() {
 	const { ranges } = getStaticNamesData();
@@ -75,8 +75,8 @@ const itemListSchema = {
 			itemListElement: range.entries.map((entry, index) => ({
 				"@type": "ListItem",
 				position: index + 1,
-				url: `${range.canonical}#name-${entry.index}`,
-				name: entry.english_name,
+				url: `https://bhairavakalikenamosthute.com/names/${entry.page_slug}/`,
+				name: entry.spelling_common,
 				description: entry.english_one_line,
 			})),
 		},
@@ -100,8 +100,10 @@ const itemListSchema = {
 	</nav>
 
 	<p class="kicker">Range {range.rangeNumber} of {range.totalRanges} · {range.count} of the {totalCount} names</p>
-	<h1 class="num-title" lang="sa">{devRange}</h1>
-	<p class="iast-title">Names {range.displayLabel}</p>
+	<h1 class="paired">
+		<span class="num-title" lang="sa">{devRange}</span>
+		<span class="iast-title">Kalabhairava names {range.displayLabel}</span>
+	</h1>
 	<p class="common-title">{first.spelling_common} → {last.spelling_common}</p>
 
 	<nav class="rtabs" aria-label="Name ranges">
@@ -119,7 +121,7 @@ const itemListSchema = {
 
 	<div class="sechead" style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:22px 0 6px;flex-wrap:wrap">
 		<h2 class="sec" style="border:0;margin:0;flex:1"><span class="n">पाठ</span>Names {range.displayLabel}</h2>
-		<span class="meta" style="font-family:var(--serif);font-size:12.5px;font-variant:all-small-caps;letter-spacing:.12em;color:var(--ash)">Devanagari · IAST · meaning</span>
+		<span class="meta" style="font-family:var(--serif);font-size:15px;font-variant:all-small-caps;letter-spacing:.12em;color:var(--ash)">Devanagari · IAST · meaning</span>
 	</div>
 
 	<div class="index-cols" id="idx">
@@ -130,7 +132,7 @@ const itemListSchema = {
 					<span>
 						<span class="dev" lang="sa">{entry.devanagari}</span>
 						<span class="iast">{entry.iast}</span>
-						<span class="one">{entry.english_one_line}</span>
+						<span class="one">{shortMeaning(entry.english_one_line)}</span>
 					</span>
 				</a>
 			))
@@ -213,15 +215,14 @@ const itemListSchema = {
 		<h2 class="sec" id="note"><span class="n">स्रोत</span>About these pages</h2>
 		<div class="prose">
 			<p style="font-size:16px;margin:0 0 10px">
-				This page is a static collection of Kalabhairava names {range.displayLabel} with English
-				meanings. It begins with <strong>{range.firstName.english}</strong> and ends with
-				<strong>{range.lastName.english}</strong>, giving search engines and readers a
-				crawlable reference for this part of the Sahasranama without JavaScript.
+				This page lists Kalabhairava names {range.displayLabel} with English meanings. It begins
+				with <strong>{first.spelling_common}</strong> and ends with
+				<strong>{last.spelling_common}</strong>.
 			</p>
 			<p style="font-size:16px;margin:0 0 10px">
 				This section covers names <strong>{range.start}</strong> through <strong
 					>{range.end}</strong
-				> from the full set of <strong>{totalCount}</strong> names. Each name below links to
+				> from the full set of <strong>{totalCount}</strong> names. Each name above links to
 				its own reference page with Devanagari, transliteration, alternate spellings, and the
 				full meaning.
 			</p>

@@ -377,7 +377,7 @@ function main() {
 		rows[213],
 		rows[499],
 		rows[899],
-		rows[1071],
+		rows[999],
 	]) {
 		console.log(
 			`  ${row.number}\t${row.spelling_site}\t->\t${row.spelling_common}\t|\t${row.iast}\t|\t${row.devanagari}\t|\t${row.variants.join(" ; ")}`,

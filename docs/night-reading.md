@@ -40,14 +40,15 @@ Two rules learned from the review of the current site:
 Images are **dimmed, not inverted**: the frontispiece drops to 60% brightness so the statue reads like a
 print under a lamp. Inverting photographs is where most dark themes become horror posters.
 
-## The control: small, textual, in the running head
+## The control: a sun or moon with a label, in the running head
 
 ```
-◯ NIGHT        (day)          ● DAY        (night)
+☾ NIGHT        (day)          ☀ DAY        (night)
 ```
 
-- A single button at the right end of the running head: hollow circle + "Night" in small caps; filled
-  circle + "Day" when active. No sun/moon icons (they read as a settings app), no three-state menu
+- A single button at the right end of the running head: moon + "Night" by day, sun + "Day" by night.
+  The icon and the label both name the mode the button switches to.
+  The icons are thin line drawings in the text colour, so they sit with the type. No three-state menu
   (auto/day/night is a preference users rarely change twice), no floating pill over the content.
 - **Default follows the system** (`prefers-color-scheme`), so most people never touch it.
 - **An explicit choice is remembered** (`localStorage`, key `pothi-theme`) and survives navigation.

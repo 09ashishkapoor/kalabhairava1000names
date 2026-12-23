@@ -1,4 +1,5 @@
 ---
+import { shortMeaning } from '../../lib/pothi.js';
 import PothiLayout from '../../layouts/PothiLayout.astro';
 import { getStaticNamesData, getNameMapping } from '../../lib/staticNames.js';
 
@@ -7,9 +8,9 @@ const mapping = getNameMapping();
 const names108 = mapping.rows.filter((row) => row.number <= 108);
 
 const canonical = `${siteUrl}/108-names-of-kalabhairava/`;
-const title = '108 Names of Kalabhairava with Meanings (English List) | Kalabhairava 1000 Names';
+const title = '108 Names of Kalabhairava with Meanings in English';
 const description =
-	'Read 108 names of Kalabhairava with English meanings, Devanagari, and transliteration — a compact devotional set drawn from the 1,000-name Kalabhairava Sahasranama.';
+	'Read 108 names of Kalabhairava with English meanings, Devanagari, and transliteration, a compact set drawn from the 1,000-name Sahasranama.';
 
 const faqs = [
 	{
@@ -158,7 +159,7 @@ const schema = {
 					<span>
 						<span class="dev" lang="sa">{row.devanagari}</span>
 						<span class="iast">{row.iast}</span>
-						<span class="one">{row.meaning}</span>
+						<span class="one">{shortMeaning(row.meaning)}</span>
 					</span>
 				</a>
 			))}

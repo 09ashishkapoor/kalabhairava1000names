@@ -43,12 +43,8 @@ Nothing here requires touching the Astro code.
 
 ## 4. Analytics
 
-- The homepage uses GA4 property **`G-7MXEHWVXYL`** (the property the old
-  Kalabhairava site used). The copied template originally pointed at the Makali
-  property; it has been corrected, but confirm the property is the one you want.
-- Static reference pages do not load Analytics.
-- No consent banner is configured; if you need one for your jurisdiction, add it
-  before enabling ads or embedding third-party media.
+- The site loads no analytics.
+  Google Analytics was removed on 2026-12-23; Google Search Console is the only source of traffic data.
 
 ## 5. Archive.org editions
 
@@ -90,5 +86,4 @@ If an identifier changes, update `archiveEnglish`, `archiveHindi` and
 - [x] Production deploy verified with the post-deploy checklist in
       [`DEPLOYMENT.md`](DEPLOYMENT.md).
 - [ ] Sitemap submitted in GSC and Bing.
-- [ ] GA property confirmed.
 - [ ] Owner approved the spelling overrides / pending Devanagari follow-up.

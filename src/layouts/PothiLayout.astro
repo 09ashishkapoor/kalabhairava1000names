@@ -97,14 +97,14 @@ const footerPages = [
 		<meta property="og:image:type" content="image/jpeg" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
-		<meta property="og:image:alt" content="Kalabhairava — devotional artwork" />
+		<meta property="og:image:alt" content="Maa Kali, devotional artwork" />
 		<meta property="og:site_name" content={siteName} />
 		<meta property="og:locale" content={ogLocale} />
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:title" content={title} />
 		{description && <meta name="twitter:description" content={description} />}
 		<meta name="twitter:image" content={ogImage} />
-		<meta name="twitter:image:alt" content="Kalabhairava — devotional artwork" />
+		<meta name="twitter:image:alt" content="Maa Kali, devotional artwork" />
 
 		<link rel="icon" href="/favicon.ico" sizes="any" />
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
@@ -122,8 +122,8 @@ const footerPages = [
 			rel="stylesheet"
 		/>
 
-		<link rel="stylesheet" href="/pothi-system.css" />
-		<link rel="stylesheet" href="/theme-kalabhairava.css" />
+		<link rel="stylesheet" href={`/pothi-system.css?v=${siteVersion}`} />
+		<link rel="stylesheet" href={`/theme-kalabhairava.css?v=${siteVersion}`} />
 		{reader && <link rel="stylesheet" href={`/pothi-reader.css?v=${siteVersion}`} />}
 
 		<script is:inline>
@@ -186,7 +186,15 @@ const footerPages = [
 				aria-pressed="false"
 				aria-label="Switch to night reading"
 			>
-				<span class="sw" aria-hidden="true"></span><span class="lbl">Night</span>
+				<svg class="ico moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"
+					><path d="M20.5 14.2A8.8 8.8 0 0 1 9.8 3.5a8.8 8.8 0 1 0 10.7 10.7Z"></path></svg
+				>
+				<svg class="ico sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"
+					><circle cx="12" cy="12" r="4.2"></circle><path
+						d="M12 2.2v2.6M12 19.2v2.6M2.2 12h2.6M19.2 12h2.6M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M5.1 18.9l1.8-1.8M17.1 6.9l1.8-1.8"
+					></path></svg
+				>
+				<span class="lbl">Night</span>
 			</button>
 		</header>
 
@@ -227,7 +235,7 @@ const footerPages = [
 			</p>
 		</footer>
 
-		<script src="/pothi-theme.js" defer></script>
+		<script src={`/pothi-theme.js?v=${siteVersion}`} defer></script>
 		{reader && <script src={`/pothi-reader.js?v=${siteVersion}`} defer></script>}
 	</body>
 </html>
