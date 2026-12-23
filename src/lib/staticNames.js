@@ -87,7 +87,7 @@ function buildRangeMetadata(entries, rangeNumber, totalRanges) {
 		label: `${start}-${end}`,
 		displayLabel: `${start}–${end}`,
 		title: `Kalabhairava Names ${start}-${end} | 1000 Names of Kalabhairava`,
-		description: `Read Kalabhairava Sahasranama names ${start}-${end}, from ${first.english_name} to ${last.english_name}, with English meanings and elaborations.`,
+		description: `Read Kalabhairava Sahasranama names ${start}-${end}, from ${first.spelling_common} to ${last.spelling_common}, with Devanagari, transliteration and English meanings.`,
 		heading: `Kalabhairava Names ${start}-${end}`,
 		firstName: {
 			index: first.index,
@@ -184,9 +184,9 @@ export function getStaticNamesData() {
 		hub: {
 			path: "/names/",
 			canonical: `${SITE_URL}/names/`,
-			title: "Kalabhairava 1000 Names by Range | 1000 Names of Kalabhairava",
+			title: "Kalabhairava Names List: All 1000 Names by Range",
 			description:
-				"Browse all 1000 Kalabhairava names in crawlable static ranges with direct links to each English name and meaning.",
+				"Browse all 1000 names of Kalabhairava in ten ranges of one hundred, each with Devanagari, transliteration and its English meaning.",
 		},
 		ranges: rangesWithMetadata,
 	};

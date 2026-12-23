@@ -1,8 +1,7 @@
 // Generates public/sitemap.xml, including one URL per generated name page.
 // Run manually or via `npm run build` (prebuild hook).
 //
-// Keep the legacy static entries byte-identical to the previous sitemap so the
-// existing structure tests keep validating dates/priorities.
+// Output is deterministic, so a build does not dirty the working tree.
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -11,24 +10,26 @@ const ROOT = process.cwd();
 const SITE_URL = "https://bhairavakalikenamosthute.com";
 const MANIFEST_PATH = join(ROOT, "public", "data_manifest.json");
 const MAPPING_PATH = join(ROOT, "src", "data", "name-mapping.json");
+// The date the page content last really changed. Bump it by hand when it does:
+// search engines stop trusting lastmod when every build claims every page is new.
+const CONTENT_UPDATED = "2026-12-23";
 const SITEMAP_PATH = join(ROOT, "public", "sitemap.xml");
 
 function staticEntries() {
 	const manifest = JSON.parse(readFileSync(MANIFEST_PATH, "utf8"));
 	const total = Number(manifest.total);
 
-	const today = new Date().toISOString().slice(0, 10);
 	const entries = [
-		{ loc: `${SITE_URL}/`, lastmod: today, changefreq: "weekly", priority: "1.0" },
-		{ loc: `${SITE_URL}/names/`, lastmod: "2026-04-26", changefreq: "weekly", priority: "0.9" },
-		{ loc: `${SITE_URL}/sources/`, lastmod: "2026-04-30", changefreq: "monthly", priority: "0.7" },
+		{ loc: `${SITE_URL}/`, lastmod: CONTENT_UPDATED, changefreq: "weekly", priority: "1.0" },
+		{ loc: `${SITE_URL}/names/`, lastmod: CONTENT_UPDATED, changefreq: "weekly", priority: "0.9" },
+		{ loc: `${SITE_URL}/sources/`, lastmod: CONTENT_UPDATED, changefreq: "monthly", priority: "0.7" },
 	];
 
 	for (let start = 1; start <= total; start += 100) {
 		const end = Math.min(start + 99, total);
 		entries.push({
 			loc: `${SITE_URL}/names/${start}-${end}/`,
-			lastmod: "2026-04-26",
+			lastmod: CONTENT_UPDATED,
 			changefreq: "weekly",
 			priority: "0.8",
 		});
@@ -48,7 +49,7 @@ function staticEntries() {
 	for (const path of landingPages) {
 		entries.push({
 			loc: `${SITE_URL}${path}`,
-			lastmod: new Date().toISOString().slice(0, 10),
+			lastmod: CONTENT_UPDATED,
 			changefreq: "monthly",
 			priority: "0.9",
 		});
@@ -59,11 +60,10 @@ function staticEntries() {
 
 function nameEntries() {
 	const mapping = JSON.parse(readFileSync(MAPPING_PATH, "utf8"));
-	const lastmod = new Date().toISOString().slice(0, 10);
 
 	return mapping.pageGroups.map((group) => ({
 		loc: `${SITE_URL}/names/${group.slug}/`,
-		lastmod,
+		lastmod: CONTENT_UPDATED,
 		changefreq: "monthly",
 		priority: "0.6",
 	}));

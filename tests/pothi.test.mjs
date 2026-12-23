@@ -5,6 +5,7 @@ import { getStaticNamesData, getPothiIndex } from "../src/lib/staticNames.js";
 import {
 	SET_SIZE,
 	parseElaboration,
+	shortMeaning,
 	toDevanagariNumber,
 	toDevanagariRange,
 	withDropCap,
@@ -51,7 +52,7 @@ test("the first name is भैरवाय / Bhairavāya", () => {
 	assert.equal(first.devanagari, "भैरवाय");
 	assert.equal(first.iast, "Bhairavāya");
 	assert.equal(first.spelling_common, "Bhairavaya");
-	assert.equal(first.english_one_line, "Salutations To The one who is terrifying and destroys fear.");
+	assert.equal(first.english_one_line, "Salutations to the one who is terrifying and destroys fear.");
 });
 
 test("elaboration parsing keeps the words and marks the section headings", () => {
@@ -65,6 +66,15 @@ test("elaboration parsing keeps the words and marks the section headings", () =>
 	assert.ok(!blocks.some((block) => block.text === "-"), "trailing dash artifact removed");
 	const words = blocks.map((block) => block.text).join(" ");
 	assert.ok(words.includes('"frightful," "terrible," or "formidable."'));
+});
+
+test("every one-line meaning opens the same way and has no replacement damage", () => {
+	for (const entry of data.entries) {
+		const line = entry.english_one_line;
+		assert.match(line, /^Salutations to \S/, `name ${entry.index}`);
+		assert.doesNotMatch(line, /Salutations To|\s{2,}|\b(an who|the the|to to)\b/, `name ${entry.index}`);
+	}
+	assert.equal(shortMeaning(data.entries[0].english_one_line), "The one who is terrifying and destroys fear.");
 });
 
 test("the drop cap lands on the first paragraph only", () => {

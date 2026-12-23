@@ -42,6 +42,10 @@
   var statusEl = document.getElementById("readerStatus");
   var prevBtn = document.getElementById("prev");
   var nextBtn = document.getElementById("next");
+  var prevNameBtn = document.getElementById("prevName");
+  var nextNameBtn = document.getElementById("nextName");
+  var resumeEl = document.getElementById("resume");
+  var PLACE_KEY = "pothi-place";
   var fore = document.getElementById("fore") || document.querySelector(".fore");
 
   var setCache = new Map();
@@ -285,6 +289,31 @@
     if (!prevBtn || !nextBtn) return;
     prevBtn.disabled = loading || setIndex <= 0;
     nextBtn.disabled = loading || setIndex >= TOTAL_SETS - 1;
+    updateNameTurn();
+  }
+
+  function updateNameTurn() {
+    if (!prevNameBtn || !nextNameBtn) return;
+    var position = setIndex * SET_SIZE + current;
+    // Not disabled while a set loads: that would drop keyboard focus.
+    prevNameBtn.disabled = position <= 0;
+    nextNameBtn.disabled = position >= TOTAL - 1;
+  }
+
+  // The reader's place is a zero-based position, kept in this browser only.
+  function savePlace() {
+    try {
+      localStorage.setItem(PLACE_KEY, String(setIndex * SET_SIZE + current));
+    } catch (error) {}
+  }
+
+  function readPlace() {
+    try {
+      var place = parseInt(localStorage.getItem(PLACE_KEY), 10);
+      return place > 0 && place < TOTAL ? place : 0;
+    } catch (error) {
+      return 0;
+    }
   }
 
   function setStatus(message, onRetry) {
@@ -335,6 +364,8 @@
 
     if (footPage) footPage.textContent = String(current + 1);
     updateAriaCurrent();
+    updateNameTurn();
+    savePlace();
   }
 
   function renderLists(entries) {
@@ -773,8 +804,11 @@
       targetSet === setIndex
         ? Promise.resolve(renderLists(setCache.get(setIndex) || []))
         : goSet(targetSet);
-    after.then(function () {
+    return after.then(function (moved) {
+      // goSet resolves false when the set did not load; stay on the open name.
+      if (moved === false) return false;
       selectName(local, scroll);
+      return true;
     });
   }
 
@@ -849,6 +883,31 @@
     });
   }
 
+  // Name by name, across set boundaries, for reading or chanting in order.
+  function turnName(step) {
+    var target = setIndex * SET_SIZE + current + step;
+    if (loading || target < 0 || target >= TOTAL) return;
+    openPosition(target, false).then(function (moved) {
+      if (!moved) return;
+      if (pageEl.getBoundingClientRect().top < 0) {
+        pageEl.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+      }
+    });
+  }
+  if (prevNameBtn) prevNameBtn.addEventListener("click", function () { turnName(-1); });
+  if (nextNameBtn) nextNameBtn.addEventListener("click", function () { turnName(1); });
+
+  // Read before anything below renders a page and overwrites it.
+  var savedPlace = readPlace();
+  if (resumeEl && savedPlace) {
+    document.getElementById("resumeNo").textContent = pad(savedPlace + 1);
+    document.getElementById("resumeName").textContent = index[savedPlace][2];
+    resumeEl.hidden = false;
+    resumeEl.addEventListener("click", function () {
+      openPosition(savedPlace, false);
+    });
+  }
+
   tocEl.addEventListener("click", function (event) {
     var button =
       event.target.closest && event.target.closest("button[data-i], button[data-pos]");
@@ -902,7 +961,8 @@
         targetSet === 0
           ? Promise.resolve(true)
           : goSet(targetSet, { updateUrl: false });
-      after.then(function () {
+      after.then(function (moved) {
+        if (moved === false) return;
         selectName(local, false);
         if (qInput) qInput.value = requestedQuery;
         if (mqInput) mqInput.value = requestedQuery;

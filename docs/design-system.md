@@ -36,7 +36,7 @@ typography:
     display: "clamp(54px, 9vw, 118px)"
     section: "clamp(21px, 2.2vw, 27px)"
     body: "19px / 18px mobile"
-    caption: "12.5–14px, small caps"
+    caption: "15-16px, small caps"
 rounded: 0
 spacing: "8pt; margins are the composition, minimum 20% of the page"
 ---

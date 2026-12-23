@@ -21,6 +21,15 @@ export function folio(value) {
 	return String(value).padStart(2, "0");
 }
 
+/**
+ * List form of a one-line meaning: every line opens with "Salutations to ",
+ * which buries the meaning when a hundred of them are stacked.
+ */
+export function shortMeaning(value) {
+	const text = String(value ?? "").replace(/^Salutations to /, "");
+	return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
 function cleanLine(line) {
 	return line
 		.replace(/\r/g, "")

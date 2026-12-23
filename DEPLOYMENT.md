@@ -52,7 +52,7 @@ Astro site will not be served.
 - [ ] `/1000-names-of-kalabhairava/`, `/kalabhairava-sahasranama-lyrics/`,
       `/kalabhairava-sahasranama-benefits/` load.
 - [ ] `/kalabhairava-sahasranama-pdf/` loads and
-      `/downloads/kalabhairava-sahasranama-names.pdf` returns the 66-page,
+      `/downloads/kalabhairava-sahasranama-names.pdf` returns the 65-page,
       ~2.4 MB PDF.
 - [ ] `/pdf/` and `/info.html` return 301 to the new pages; `www` redirects to
       the apex domain.

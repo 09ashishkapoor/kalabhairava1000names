@@ -58,7 +58,7 @@ seo/
   build-name-mapping.mjs             Devanagari → common spelling, overrides, QA
   build-data-chunks.mjs              manifest + reader chunks
   build-sitemap.mjs                  sitemap (prebuild step, 946 URLs)
-  build-print-pdf.mjs                Chrome-headless printable PDF (66 pages)
+  build-print-pdf.mjs                Chrome-headless printable PDF (65 pages)
   extract-legacy-devanagari.mjs      one-off recovery from commit b9adb4e
   lib/transliterate.mjs              Devanagari → IAST → readable English
   data/name-overrides.json           reviewed spelling corrections

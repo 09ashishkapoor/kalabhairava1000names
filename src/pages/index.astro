@@ -19,9 +19,9 @@ const first = firstSet.entries[0];
 const firstBlocks = parseElaboration(first.english_elaboration);
 const canonical = "https://bhairavakalikenamosthute.com/";
 const title =
-	"Bhairava Kalike Namosthute — Kalabhairava 1000 Names with Meanings";
+	"Bhairava Kalike Namosthute | 1000 Names of Kalabhairava";
 const description =
-	"Bhairava Kalike Namosthute — Kalabhairava 1000 Names with English meanings, Devanagari, and a free PDF. A searchable Sahasranama index.";
+	"Read the Kalabhairava Sahasranama: all 1000 names of Kalabhairava with English meanings, Devanagari, transliteration, search and a free PDF.";
 
 function searchText(entry) {
 	return `${entry.devanagari} ${entry.iast} ${entry.spelling_common} ${entry.spelling_site} ${entry.english_one_line}`
@@ -59,7 +59,7 @@ const homeSchemas = [
 		name: "Kalabhairava 1000 Names - Complete Sahasranama",
 		alternateName: ["Kālābhairava Sahasrānāma", "Bhairava Kalike Namosthute"],
 		description:
-			"Complete Kalabhairava 1000 Names (Sahasranama) with detailed meanings in English. Discover all 1000+ sacred names of Kalabhairava with translations, elaborations, and devotional context. Searchable and reference-ready for chanting, study, or spiritual practice.",
+			"Complete Kalabhairava 1000 Names (Sahasranama) with detailed meanings in English. Discover all 1000 sacred names of Kalabhairava with translations, elaborations, and devotional context. Searchable and reference-ready for chanting, study, or spiritual practice.",
 		url: "https://bhairavakalikenamosthute.com/",
 		hasPart: {
 			"@type": "CollectionPage",
@@ -78,7 +78,7 @@ const homeSchemas = [
 			"@type": "CollectionPage",
 			"@id": "https://bhairavakalikenamosthute.com/#collection",
 			name: "Kalabhairava 1000 Names Collection",
-			description: "Complete collection of 1000+ names of Kalabhairava with meanings",
+			description: "Complete collection of 1000 names of Kalabhairava with meanings",
 		},
 		publisher: {
 			"@type": "Person",
@@ -126,13 +126,13 @@ const homeSchemas = [
 		"@id": "https://bhairavakalikenamosthute.com/#collection",
 		name: "Kalabhairava 1000 Names Collection",
 		description:
-			"Complete collection of 1000+ sacred names of Kalabhairava with English translations and elaborations",
+			"Complete collection of 1000 sacred names of Kalabhairava with English translations and elaborations",
 		url: "https://bhairavakalikenamosthute.com/",
 		isPartOf: { "@id": "https://bhairavakalikenamosthute.com/#website" },
 		mainEntity: {
 			"@type": "ItemList",
 			name: "Kalabhairava Sahasranama Names",
-			description: "List of 1000+ names of Kalabhairava",
+			description: "List of 1000 names of Kalabhairava",
 			numberOfItems: 1000,
 		},
 	},
@@ -163,7 +163,7 @@ const homeSchemas = [
 				name: "Where can I find Kalabhairava 1000 names with meanings?",
 				acceptedAnswer: {
 					"@type": "Answer",
-					text: "You can read the interactive homepage reader or use the static names reference hub at https://bhairavakalikenamosthute.com/names/, which links to crawlable range pages for the full collection.",
+					text: "You can read the interactive homepage reader or use the static names reference hub at https://bhairavakalikenamosthute.com/names/, which links to range pages for the full collection.",
 				},
 			},
 			{
@@ -254,8 +254,10 @@ const homeSchemas = [
 		</div>
 		<div class="cover-copy">
 			<p class="kicker">1,000 names · Kalabhairava Sahasranama</p>
-			<h1 lang="sa"><span class="lt">कालभैरव</span><span class="lt">सहस्रनाम</span></h1>
-			<p class="lat-title">Kālabhairava Sahasranāma</p>
+			<h1>
+				<span class="lt" lang="sa">कालभैरव</span> <span class="lt" lang="sa">सहस्रनाम</span>
+				<span class="lat-title">Kālabhairava Sahasranāma</span>
+			</h1>
 			<p class="kicker">Bhairava Kalike Namosthute · through Bhairava we attain Maa Kali</p>
 			<div class="colophon">
 				<div><b>{totalCount.toLocaleString("en-US")}</b>names</div>
@@ -268,6 +270,9 @@ const homeSchemas = [
 				<em>chanting, study, and spiritual reflection</em>.
 			</p>
 			<a class="open" href="#read">Open the book <span class="ar" aria-hidden="true">→</span></a>
+			<a class="resume" id="resume" href="#read" hidden>
+				Continue from name <b id="resumeNo"></b> <span id="resumeName"></span>
+			</a>
 			<p class="small">
 				The first set of eleven is ready, with Devanagari, IAST and the meaning. Every
 				name links to its own page.
@@ -357,7 +362,8 @@ const homeSchemas = [
 				</div>
 			</div>
 
-			<div class="leaf-right" id="page" aria-live="polite">
+			<div class="leaf-right">
+			<div class="page-body" id="page" aria-live="polite">
 				<div class="page-eyebrow">
 					<span>Name {folio(first.index)} of {totalCount.toLocaleString("en-US")}</span>
 					<span>अर्थ · meaning</span>
@@ -377,6 +383,11 @@ const homeSchemas = [
 					>
 					<span class="folio">{folio(first.index)}</span>
 				</div>
+			</div>
+			<nav class="name-turn" aria-label="Previous and next name">
+				<button id="prevName" type="button" disabled>← previous name</button>
+				<button id="nextName" type="button">next name →</button>
+			</nav>
 			</div>
 		</div>
 
@@ -438,7 +449,7 @@ const homeSchemas = [
 							<p>
 								You can read the interactive homepage reader or use the
 								<a class="u" href="/names/">static names reference hub</a>, which links
-								to crawlable range pages for the full collection.
+								to range pages for the full collection.
 							</p>
 						</article>
 						<article class="faq-item">
