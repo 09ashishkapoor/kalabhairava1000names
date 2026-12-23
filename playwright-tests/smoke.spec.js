@@ -135,6 +135,17 @@ test("unknown URLs return a real 404", async ({ page }) => {
 	expect(response.status()).toBe(404);
 });
 
+test("no page loads analytics", async ({ page }) => {
+	const trackers = [];
+	page.on("request", (request) => {
+		if (/googletagmanager|google-analytics/.test(request.url())) trackers.push(request.url());
+	});
+	for (const path of ["/", "/names/bhairavaya/"]) {
+		await page.goto(path, { waitUntil: "networkidle" });
+	}
+	expect(trackers).toEqual([]);
+});
+
 test("there are no failed same-origin requests on a page", async ({ page }) => {
 	const failed = [];
 	page.on("requestfailed", (request) => {

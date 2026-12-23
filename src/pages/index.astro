@@ -95,7 +95,7 @@ const homeSchemas = [
 			url: "https://bhairavakalikenamosthute.com/og-image.jpg",
 			width: 1200,
 			height: 630,
-			caption: "Kalabhairava — devotional artwork",
+			caption: "Maa Kali, devotional artwork",
 		},
 	},
 	{
@@ -209,48 +209,20 @@ const homeSchemas = [
 			as="image"
 			fetchpriority="high"
 		/>
-
-		<!-- Google tag, deferred exactly as before the redesign. -->
-		<script is:inline>
-			window.dataLayer = window.dataLayer || [];
-			function gtag() {
-				dataLayer.push(arguments);
-			}
-			gtag("consent", "default", { analytics_storage: "granted" });
-		</script>
-		<script is:inline>
-			if (document.readyState === "loading") {
-				document.addEventListener("DOMContentLoaded", function () {
-					loadGoogleAnalytics();
-				});
-			} else {
-				loadGoogleAnalytics();
-			}
-
-			function loadGoogleAnalytics() {
-				const script = document.createElement("script");
-				script.async = true;
-				script.src = "https://www.googletagmanager.com/gtag/js?id=G-7MXEHWVXYL";
-				document.head.appendChild(script);
-				script.onload = function () {
-					gtag("config", "G-7MXEHWVXYL", { send_page_view: true });
-				};
-			}
-		</script>
 	</Fragment>
 
 	<section class="cover">
 		<div class="frontis">
 			<img
 				src="/kalabhairava-bg-desktop.webp"
-				alt="Sri Kalabhairava"
+				alt="Maa Kali"
 				width="1920"
 				height="1080"
 				loading="eager"
 				fetchpriority="high"
 				decoding="async"
 			/>
-			<span class="plate">Frontispiece · Sri Kalabhairava</span>
+			<span class="plate">Frontispiece · Maa Kali</span>
 		</div>
 		<div class="cover-copy">
 			<p class="kicker">1,000 names · Kalabhairava Sahasranama</p>
