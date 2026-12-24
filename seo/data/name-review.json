@@ -1,0 +1,32 @@
+{
+ "about": "Names where the Devanagari and the source spelling differ and the text does not settle which is right. tests/pothi.test.mjs fails for any other difference. Remove a row once it is decided.",
+ "accepted": {
+  "155": "The Devanagari is the regular form; the source spelling has one long vowel too many.",
+  "218": "The Devanagari and the commentary agree.",
+  "323": "The commentary gives निर्वाहण; the source spelling lacks one long vowel.",
+  "514": "The Devanagari and the commentary agree.",
+  "871": "The Devanagari and the commentary agree."
+ },
+ "undecided": {
+  "79": "क्षमाया is not a dative ending. The source spelling gives क्षामाय; the meaning (patient) points to क्षमाय.",
+  "81": "Source spelling gives क्षेत्रधराय; the Devanagari and the commentary give क्षेत्रधाराय.",
+  "145": "कालं means time. The one-line meaning (sweet sound) points to कलं; the commentary discusses both.",
+  "185": "The meaning (resides within the heart) and the source spelling give चित्तेशयाय; the commentary explains चित्तेशाय (lord of the heart).",
+  "251": "Source spelling gives अर्धकराय; the commentary uses both अर्धकराय and अर्धकाराय.",
+  "274": "Current त्रिरवचः. The commentary reads त्रिवर्चः; the meaning (three utterances) points to त्रिवचः.",
+  "289": "The meaning (difficult to know) and the commentary support दुर्ज्ञेयाय as shown; the English Durneyaya would then become Durjneyaya.",
+  "334": "Source spelling gives नग्नव्रतधराय; the commentary reads धार.",
+  "353": "The source spelling and the meaning (mountains) give नगरेतसे; the commentary explains नागर.",
+  "374": "The meaning (praised in ancient times) supports पुरास्तुताय as shown; the source spelling and the commentary give पुरात्सूताय.",
+  "403": "प्रत्यायाचिरशे is not a clear word. The commentary reads प्रत्ययाचिर्षे.",
+  "563": "The meaning (pervaded by multiplicity) and the source spelling give बहुमयाय; the commentary explains बहुमायाय.",
+  "630": "विश्वस्मै is the grammatical dative; the source spelling and the commentary give विश्वाय.",
+  "659": "The meaning (master of illusion) supports मायाय as shown; the source spelling gives मयाय.",
+  "825": "The meaning (weapon) and the commentary support अस्त्राय as shown; the source spelling lacks the t.",
+  "833": "The meaning (all-seeing) supports सर्वदृशे as shown; the source spelling has dh.",
+  "845": "शास्रनेतृाय is malformed. The meaning mentions both scriptures (शास्त्रनेत्राय) and a thousand (सहस्रनेत्राय).",
+  "897": "ईतिषे is not a clear word. The source spelling gives ईतये; the commentary explains इष्टये.",
+  "937": "The source spelling gives शुद्धये; the Devanagari and the commentary give शुद्धाय.",
+  "964": "अष्टसिद्धये is the regular dative; the source spelling and the commentary have Ashtasiddhiye."
+ }
+}

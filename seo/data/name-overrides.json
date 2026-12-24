@@ -1,71 +1,160 @@
 {
  "15": {
   "spelling_common": "Bhirave",
-  "note": "Site spelling takes precedence: BHIIRAVE -> Bhirave (legacy Devanagari read as Bhirove)."
+  "note": "Devanagari corrected from भीरोवे to match the site spelling BHIIRAVE.",
+  "devanagari": "भीरवे"
  },
  "18": {
   "spelling_common": "Vibhutidaya",
-  "note": "Site spelling takes precedence: VIBHUUTIDAAYA -> Vibhutidaya (legacy Devanagari read as Vibhutidayaya)."
+  "note": "Devanagari corrected from विभूतिदायाय to match the site spelling VIBHUUTIDAAYA.",
+  "devanagari": "विभूतिदाय"
+ },
+ "28": {
+  "devanagari": "रथिने",
+  "note": "Devanagari corrected from रथिणे to match the site spelling RATHINE."
  },
  "35": {
   "spelling_common": "Bhringiritine",
-  "note": "Site spelling takes precedence: BHRINGGIRITINE -> Bhringiritine (legacy Devanagari read as Bhringagiritine)."
+  "note": "Devanagari corrected from भृंगगिरिटीने to match the site spelling BHRINGGIRITINE.",
+  "devanagari": "भृङ्गिरिटिने"
+ },
+ "43": {
+  "devanagari": "भूतिमते",
+  "note": "Devanagari corrected from भूतिमाते to match the site spelling BHUUTIMATE."
  },
  "47": {
   "spelling_common": "Vishvagarbhaya",
-  "note": "Site spelling takes precedence: VISHVAGARBHAAYA -> Vishvagarbhaya (legacy Devanagari read as Vishvagarbhyaya)."
+  "note": "Devanagari corrected from विश्वगर्भ्याय to match the site spelling VISHVAGARBHAAYA.",
+  "devanagari": "विश्वगर्भाय"
+ },
+ "49": {
+  "devanagari": "अभुवे",
+  "note": "Devanagari corrected from अभूवे to match the site spelling ABHUVE."
+ },
+ "60": {
+  "devanagari": "भूतिमते",
+  "note": "Devanagari corrected from भूतिमाते to match the site spelling BHUUTIMATE."
+ },
+ "71": {
+  "devanagari": "क्षोभणाय",
+  "note": "Devanagari corrected from क्षोभनाय to match the site spelling KSHOBHANAAYA."
  },
  "75": {
   "spelling_common": "Namanaya",
-  "note": "Site spelling takes precedence: NAMANAAYA -> Namanaya (legacy Devanagari read as Namanyaya)."
+  "note": "Devanagari corrected from नमन्याय to match the site spelling NAMANAAYA.",
+  "devanagari": "नमनाय"
+ },
+ "76": {
+  "devanagari": "वशिने",
+  "note": "Devanagari corrected from वशीने to match the site spelling VASHINE."
+ },
+ "82": {
+  "devanagari": "क्षराय",
+  "note": "Devanagari corrected from क्षाराय to match the site spelling KSHARAAYA."
+ },
+ "85": {
+  "devanagari": "कलाकाष्ठायै",
+  "note": "Devanagari corrected from कालाकाष्ठयै to match the site spelling KALAAKAASHTHAAYAI."
+ },
+ "96": {
+  "devanagari": "कामशासनाय",
+  "note": "Devanagari corrected from कामाशासनाय to match the site spelling KAAMASHAASANAAYA."
  },
  "100": {
   "spelling_common": "Kapaye",
-  "note": "Site spelling takes precedence: KAPAYE -> Kapaye (legacy Devanagari read as Kapae)."
+  "note": "Devanagari corrected from कपाए to match the site spelling KAPAYE.",
+  "devanagari": "कपये"
  },
  "108": {
   "spelling_common": "Kalpadaye",
-  "note": "Site spelling takes precedence: KALPAADAYE -> Kalpadaye (legacy Devanagari read as Kalpadye)."
+  "note": "Devanagari corrected from कल्पाद्ये to match the site spelling KALPAADAYE.",
+  "devanagari": "कल्पादये"
+ },
+ "110": {
+  "devanagari": "कमण्डलुधराय",
+  "note": "Devanagari corrected from कमण्डलुधाराय to match the site spelling KAMANDALUDHARAAYA."
  },
  "113": {
   "spelling_common": "Akalmashaya",
-  "note": "Site spelling takes precedence: AKALMASHAAYA -> Akalmashaya (legacy Devanagari read as Akalamashaya)."
+  "note": "Devanagari corrected from अकलमषाय to match the site spelling AKALMASHAAYA.",
+  "devanagari": "अकल्मषाय"
+ },
+ "114": {
+  "devanagari": "करणाय",
+  "note": "Devanagari corrected from कारणाय to match the site spelling KARANAAYA."
  },
  "123": {
   "spelling_common": "Kaushikaya",
-  "note": "Site spelling takes precedence: KAUSHIKAAYA -> Kaushikaya (legacy Devanagari read as Kaushika)."
+  "note": "Devanagari corrected from कौशिका to match the site spelling KAUSHIKAAYA.",
+  "devanagari": "कौशिकाय"
  },
  "137": {
   "spelling_common": "Kalajnanine",
-  "note": "Site spelling takes precedence: KAALAJNAANINE -> Kalajnanine (legacy Devanagari read as Kalajnanaya)."
+  "note": "Devanagari corrected from कालज्ञानाय to match the site spelling KAALAJNAANINE.",
+  "devanagari": "कालज्ञानिने"
+ },
+ "141": {
+  "devanagari": "कवचिने",
+  "note": "Devanagari corrected from कवचीने to match the site spelling KAVACINE."
  },
  "143": {
   "spelling_common": "Karyakovidavikramaya",
-  "note": "Site spelling takes precedence: KAARYAKOVIDAVIKRAMAAYA -> Karyakovidavikramaya (legacy Devanagari read as Karyakovidvikramaya)."
+  "note": "Devanagari corrected from कार्यकोविद्विक्रमाय to match the site spelling KAARYAKOVIDAVIKRAMAAYA.",
+  "devanagari": "कार्यकोविदविक्रमाय"
  },
  "154": {
   "spelling_common": "Goptre",
-  "note": "Site spelling takes precedence: GOPTRE -> Goptre (legacy Devanagari read as Goptri)."
+  "note": "Devanagari corrected from गोप्तृ to match the site spelling GOPTRE.",
+  "devanagari": "गोप्त्रे"
  },
  "176": {
   "spelling_common": "Gaganalayaya",
-  "note": "Site spelling takes precedence: GAGANAALAYAAYA -> Gaganalayaya (legacy Devanagari read as Gaganalayeya)."
+  "note": "Devanagari corrected from गगनालयेय to match the site spelling GAGANAALAYAAYA.",
+  "devanagari": "गगनालयाय"
+ },
+ "209": {
+  "devanagari": "जितकालाय",
+  "note": "Devanagari corrected from जितकालय to match the site spelling JITAKAALAAYA."
  },
  "216": {
   "spelling_common": "Janajanmadaye",
-  "note": "Site spelling takes precedence: JANAJANMAADAYE -> Janajanmadaye (legacy Devanagari read as Janajanmadye)."
+  "note": "Devanagari corrected from जनजन्माद्ये to match the site spelling JANAJANMAADAYE.",
+  "devanagari": "जनजन्मादये"
+ },
+ "217": {
+  "devanagari": "अर्जुनाय",
+  "note": "Devanagari corrected from अर्जुनय to match the site spelling ARJUNAAYA."
  },
  "225": {
   "spelling_common": "Janeshvaraya",
-  "note": "Site spelling takes precedence: JANESHVARAAYA -> Janeshvaraya (legacy Devanagari read as Janeshvara Aya)."
+  "note": "Devanagari corrected from जनेश्वर आय to match the site spelling JANESHVARAAYA.",
+  "devanagari": "जनेश्वराय"
+ },
+ "227": {
+  "devanagari": "तार्क्ष्याय",
+  "note": "Devanagari corrected from तार्क्ष्यय to match the site spelling TAARKSHYAAYA."
+ },
+ "229": {
+  "devanagari": "तन्तुवर्धनाय",
+  "note": "Devanagari corrected from तन्तुवर्धनय to match the site spelling TANTUVARDHANAAYA."
+ },
+ "234": {
+  "devanagari": "स्वात्मनिसंस्थिताय",
+  "note": "Devanagari corrected from स्वात्मानिसंस्थिताय to match the site spelling SVAATMANISAMSTHITAAYA."
  },
  "240": {
   "spelling_common": "Uttamangaya",
-  "note": "Site spelling takes precedence: UTTAMAANGGAAYA -> Uttamangaya (legacy Devanagari read as Uttarangaya)."
+  "note": "Devanagari corrected from उत्तरांगाय to match the site spelling UTTAMAANGGAAYA.",
+  "devanagari": "उत्तमाङ्गाय"
+ },
+ "252": {
+  "devanagari": "तिग्माय",
+  "note": "Devanagari corrected from तीग्माय to match the site spelling TIGMAAYA."
  },
  "259": {
   "spelling_common": "Atmayogashayaya",
-  "note": "Site spelling takes precedence: AATMAYOGASHAYAAYA -> Atmayogashayaya (legacy Devanagari read as Atmayogashaya)."
+  "note": "Devanagari corrected from आत्मयोगशाय to match the site spelling AATMAYOGASHAYAAYA.",
+  "devanagari": "आत्मयोगशयाय"
  },
  "274": {
   "spelling_common": "Trirvachah Sthaya",
@@ -73,19 +162,46 @@
  },
  "279": {
   "spelling_common": "Dussahodayaya",
-  "note": "Site spelling takes precedence: DUSSAHODAYAAYA -> Dussahodayaya (legacy Devanagari read as Dussahadayaya)."
+  "note": "Devanagari corrected from दुस्सहॊदयाय to match the site spelling DUSSAHODAYAAYA.",
+  "devanagari": "दुस्सहोदयाय"
  },
  "289": {
   "spelling_common": "Durneyaya",
   "note": "Site spelling takes precedence: DURNEYAAYA -> Durneyaya (legacy Devanagari read as Durjneyaya)."
  },
+ "303": {
+  "devanagari": "दुर्निक्ताय",
+  "note": "Devanagari corrected from दुर्नीक्ताय to match the site spelling DURNIKTAAYA."
+ },
+ "304": {
+  "devanagari": "दुर्भगोदयाय",
+  "note": "Devanagari corrected from दुर्भागोदयाय to match the site spelling DURBHAGODAYAAYA."
+ },
  "323": {
   "spelling_common": "Vyayanirvahanaya",
-  "note": "Site spelling takes precedence: VYAYANIRVAHANAAYA -> Vyayanirvahanaya (legacy Devanagari read as Vyayananirvahanaya)."
+  "note": "Devanagari corrected from व्ययननिर्वाहणाय to match the site spelling VYAYANIRVAHANAAYA.",
+  "devanagari": "व्ययनिर्वाहणाय"
  },
  "342": {
   "spelling_common": "Nirdhyatavyaya",
-  "note": "Site spelling takes precedence: NIRDHYAATAVYAAYA -> Nirdhyatavyaya (legacy Devanagari read as Nirdhyayaya)."
+  "note": "Devanagari corrected from निर्ध्यायाय to match the site spelling NIRDHYAATAVYAAYA.",
+  "devanagari": "निर्ध्यातव्याय"
+ },
+ "352": {
+  "devanagari": "नैककर्मकृते",
+  "note": "Devanagari corrected from नैकाकर्मकृते to match the site spelling NAIKAKARMAKRITE."
+ },
+ "355": {
+  "devanagari": "नन्दिने",
+  "note": "Devanagari corrected from नन्दीने to match the site spelling NANDINE."
+ },
+ "358": {
+  "devanagari": "विरागिणे",
+  "note": "Devanagari corrected from विरागीने to match the site spelling VIRAAGINE."
+ },
+ "361": {
+  "devanagari": "गौरीवराङ्गनाय",
+  "note": "Devanagari corrected from गौरीवरंगणाय to match the site spelling GAURIIVARAANGGANAAYA."
  },
  "374": {
   "spelling_common": "Puratsutaya",
@@ -95,33 +211,60 @@
   "spelling_common": "Panchavimshatitatvasthaya",
   "note": "Site spelling takes precedence: PANCAVIMSHATITATVASTHAAYA -> Panchavimshatitatvasthaya (legacy Devanagari read as Panchavinshatitattvasthaya)."
  },
+ "394": {
+  "devanagari": "प्रांशवे",
+  "note": "Devanagari corrected from प्राम्शवे to match the site spelling PRAAMSHAVE.",
+  "spelling_common": "Pramshave"
+ },
+ "402": {
+  "devanagari": "पापारये",
+  "note": "Devanagari corrected from पापाराये to match the site spelling PAAPAARAYE."
+ },
  "403": {
   "spelling_common": "Pratyayachirshe",
   "note": "Site spelling takes precedence: PRATYAYAACIRSHE -> Pratyayachirshe (legacy Devanagari read as Pratyayachirashe)."
  },
  "404": {
   "spelling_common": "Apam Nidhaye",
-  "note": "Site spelling takes precedence: APAAM NIDHAYE -> Apam Nidhaye (legacy Devanagari read as Apama Nidhaye)."
+  "note": "Devanagari corrected from अपाम निधये to match the site spelling APAAM NIDHAYE.",
+  "devanagari": "अपां निधये"
  },
  "408": {
   "spelling_common": "Puruhutaya",
-  "note": "Site spelling takes precedence: PURUHUUTAAYA -> Puruhutaya (legacy Devanagari read as Purushutaya)."
+  "note": "Devanagari corrected from पुरुषूताय to match the site spelling PURUHUUTAAYA.",
+  "devanagari": "पुरुहूताय"
  },
  "409": {
   "spelling_common": "Purushtutaya",
-  "note": "Site spelling takes precedence: PURUSHTUTAAYA -> Purushtutaya (legacy Devanagari read as Purushastutaya)."
+  "note": "Devanagari corrected from पुरुषस्तुताय to match the site spelling PURUSHTUTAAYA.",
+  "devanagari": "पुरुष्टुताय"
+ },
+ "410": {
+  "devanagari": "पद्माकराय",
+  "note": "Devanagari corrected from पद्माकराया to match the site spelling PADMAAKARAAYA."
+ },
+ "426": {
+  "devanagari": "परगुणाय",
+  "note": "Devanagari corrected from परगुणाया to match the site spelling PARAGUNAAYA."
  },
  "433": {
   "spelling_common": "Pitre",
-  "note": "Site spelling takes precedence: PITRE -> Pitre (legacy Devanagari read as Pitrai)."
+  "note": "Devanagari corrected from पित्रै to match the site spelling PITRE.",
+  "devanagari": "पित्रे"
  },
  "458": {
   "spelling_common": "Mahaushadhaya",
-  "note": "Site spelling takes precedence: MAHAUSHADHAAYA -> Mahaushadhaya (legacy Devanagari read as Mahaaushadhaya)."
+  "note": "Devanagari corrected from महाऔषधाय to match the site spelling MAHAUSHADHAAYA.",
+  "devanagari": "महौषधाय"
  },
  "462": {
   "spelling_common": "Mahalayaya",
-  "note": "Site spelling takes precedence: MAHAALAYAAYA -> Mahalayaya (legacy Devanagari read as Mahalaya)."
+  "note": "Devanagari corrected from महालय to match the site spelling MAHAALAYAAYA.",
+  "devanagari": "महालयाय"
+ },
+ "465": {
+  "devanagari": "महानीतये",
+  "note": "Devanagari corrected from महानितये to match the site spelling MAHAANIITAYE."
  },
  "472": {
   "spelling_common": "Amritamshave",
@@ -129,115 +272,246 @@
  },
  "486": {
   "spelling_common": "Mataye",
-  "note": "Site spelling takes precedence: MATAYE -> Mataye (legacy Devanagari read as Mataya)."
+  "note": "Devanagari corrected from मताय to match the site spelling MATAYE.",
+  "devanagari": "मतये"
  },
  "497": {
   "spelling_common": "Mataye",
-  "note": "Site spelling takes precedence: MATAYE -> Mataye (legacy Devanagari read as Mataya)."
+  "note": "Devanagari corrected from मताय to match the site spelling MATAYE.",
+  "devanagari": "मतये"
+ },
+ "511": {
+  "devanagari": "मातामहाय",
+  "note": "Devanagari corrected from मातामहाया to match the site spelling MAATAAMAHAAYA."
+ },
+ "520": {
+  "devanagari": "मनोमयाय",
+  "note": "Devanagari corrected from मनोमायाय to match the site spelling MANOMAYAAYA."
+ },
+ "524": {
+  "devanagari": "मनवे",
+  "note": "Devanagari corrected from मानवे to match the site spelling MANAVE."
+ },
+ "544": {
+  "devanagari": "महेष्वासाय",
+  "note": "Devanagari corrected from महेश्वसाय to match the site spelling MAHESHVAASAAYA."
  },
  "546": {
   "spelling_common": "Mahacharaya",
-  "note": "Site spelling takes precedence: MAHAACAARAAYA -> Mahacharaya (legacy Devanagari read as Mahacharyaya)."
+  "note": "Devanagari corrected from महाचार्याय to match the site spelling MAHAACAARAAYA.",
+  "devanagari": "महाचाराय"
  },
  "551": {
   "spelling_common": "Maghavatpriyaya",
-  "note": "Site spelling takes precedence: MAGHAVATPRIYAAYA -> Maghavatpriyaya (legacy Devanagari read as Maghavatapriyaya)."
+  "note": "Devanagari corrected from मघवतप्रियाय to match the site spelling MAGHAVATPRIYAAYA.",
+  "devanagari": "मघवत्प्रियाय"
+ },
+ "560": {
+  "devanagari": "ब्रह्मण्याय",
+  "note": "Devanagari corrected from ब्रह्मन्याय to match the site spelling BRAHMANYAAYA."
+ },
+ "562": {
+  "devanagari": "बहुरूपाय",
+  "note": "Devanagari corrected from बहुरूपाया to match the site spelling BAHURUUPAAYA."
  },
  "594": {
   "spelling_common": "Raudrarshaye",
-  "note": "Site spelling takes precedence: RAUDRARSHAYE -> Raudrarshaye (legacy Devanagari read as Raudrarishaye)."
+  "note": "Devanagari corrected from रौद्रऋषये to match the site spelling RAUDRARSHAYE.",
+  "devanagari": "रौद्रर्षये"
  },
  "596": {
   "spelling_common": "Ratiratnaya",
-  "note": "Site spelling takes precedence: RATIRATNAAYA -> Ratiratnaya (legacy Devanagari read as Rati Ratnaya)."
+  "note": "Devanagari corrected from रति रत्नाय to match the site spelling RATIRATNAAYA.",
+  "devanagari": "रतिरत्नाय"
+ },
+ "606": {
+  "devanagari": "लालिताय",
+  "note": "Devanagari corrected from ललिताय to match the site spelling LAALITAAYA."
  },
  "609": {
   "spelling_common": "Vandyaya",
-  "note": "Site spelling takes precedence: VANDYAAYA -> Vandyaya (legacy Devanagari read as Vanyaya)."
+  "note": "Devanagari corrected from वन्याय to match the site spelling VANDYAAYA.",
+  "devanagari": "वन्द्याय"
+ },
+ "611": {
+  "devanagari": "विश्वस्मै",
+  "note": "Devanagari corrected from विश्वास्मै to match the site spelling VISHVASMAI."
  },
  "620": {
   "spelling_common": "Vishvarupaya",
-  "note": "Site spelling takes precedence: VISHVARUUPAAYA -> Vishvarupaya (legacy Devanagari read as Vishva Rupaya)."
+  "note": "Devanagari corrected from विश्व रूपाय to match the site spelling VISHVARUUPAAYA.",
+  "devanagari": "विश्वरूपाय"
  },
  "630": {
   "spelling_common": "Vishvaya",
   "note": "Site spelling takes precedence: VISHVAAYA -> Vishvaya (legacy Devanagari read as Vishvasmai)."
  },
+ "633": {
+  "devanagari": "पुंसे",
+  "note": "Devanagari corrected from पुम्से to match the site spelling PUMSE."
+ },
  "636": {
   "spelling_common": "Vangmayaikanidhaye",
-  "note": "Site spelling takes precedence: VAANGMAYAIKANIDHAYE -> Vangmayaikanidhaye (legacy Devanagari read as Vangmayikanidhaye)."
+  "note": "Devanagari corrected from वांग्मयीकनिधये to match the site spelling VAANGMAYAIKANIDHAYE.",
+  "devanagari": "वाङ्मयैकनिधये"
+ },
+ "645": {
+  "devanagari": "वसवे",
+  "note": "Devanagari corrected from वासवे to match the site spelling VASAVE."
  },
  "650": {
   "spelling_common": "Vimochakaya",
-  "note": "Site spelling takes precedence: VIMOCAKAAYA -> Vimochakaya (legacy Devanagari read as Vimokaya)."
+  "note": "Devanagari corrected from विमोकाय to match the site spelling VIMOCAKAAYA.",
+  "devanagari": "विमोचकाय"
  },
  "652": {
   "spelling_common": "Vishishtaya",
-  "note": "Site spelling takes precedence: VISHISHTAAYA -> Vishishtaya (legacy Devanagari read as Vishishthaya)."
+  "note": "Devanagari corrected from विशिष्ठाय to match the site spelling VISHISHTAAYA.",
+  "devanagari": "विशिष्टाय"
  },
  "656": {
   "spelling_common": "Vadine",
-  "note": "Site spelling takes precedence: VAADINE -> Vadine (legacy Devanagari read as Vadina)."
+  "note": "Devanagari corrected from वादिन to match the site spelling VAADINE.",
+  "devanagari": "वादिने"
  },
  "669": {
   "spelling_common": "Valakhilyaya",
-  "note": "Site spelling takes precedence: VAALAKHILYAAYA -> Valakhilyaya (legacy Devanagari read as Valakhilya)."
+  "note": "Devanagari corrected from वालखिल्य to match the site spelling VAALAKHILYAAYA.",
+  "devanagari": "वालखिल्याय"
+ },
+ "673": {
+  "devanagari": "वसवे",
+  "note": "Devanagari corrected from वासवे to match the site spelling VASAVE."
  },
  "678": {
   "spelling_common": "Vashine",
-  "note": "Site spelling takes precedence: VASHINE -> Vashine (legacy Devanagari read as Vashina)."
+  "note": "Devanagari corrected from वशिन to match the site spelling VASHINE.",
+  "devanagari": "वशिने"
+ },
+ "691": {
+  "devanagari": "विश्वसहाय",
+  "note": "Devanagari corrected from विश्वसाहाय to match the site spelling VISHVASAHAAYA."
  },
  "695": {
   "spelling_common": "Vajrarupaya",
-  "note": "Site spelling takes precedence: VAJRARUUPAAYA -> Vajrarupaya (legacy Devanagari read as Vajararupaya)."
+  "note": "Devanagari corrected from वजररूपाय to match the site spelling VAJRARUUPAAYA.",
+  "devanagari": "वज्ररूपाय"
  },
  "719": {
   "spelling_common": "Vrishavarddhanaya",
   "note": "Site spelling takes precedence: VRISHAVARDDHANAAYA -> Vrishavarddhanaya (legacy Devanagari read as Vrishavardhanaya)."
  },
+ "723": {
+  "devanagari": "वितमसे",
+  "note": "Devanagari corrected from वितामसे to match the site spelling VITAMASE."
+ },
  "726": {
   "spelling_common": "Vishvarupaya",
-  "note": "Site spelling takes precedence: VISHVARUUPAAYA -> Vishvarupaya (legacy Devanagari read as Vishva Rupaya)."
+  "note": "Devanagari corrected from विश्व रूपाय to match the site spelling VISHVARUUPAAYA.",
+  "devanagari": "विश्वरूपाय"
  },
  "747": {
   "spelling_common": "Rashaye",
-  "note": "Site spelling takes precedence: RAASHAYE -> Rashaye (legacy Devanagari read as Rashibhyo)."
+  "note": "Devanagari corrected from राशिभ्यो to match the site spelling RAASHAYE.",
+  "devanagari": "राशये"
+ },
+ "751": {
+  "devanagari": "ईशाननिलयाय",
+  "note": "Devanagari corrected from ईशानानिलयाय to match the site spelling IISHAANANILAYAAYA."
  },
  "755": {
   "spelling_common": "Sunitaye",
-  "note": "Site spelling takes precedence: SUNIITAYE -> Sunitaye (legacy Devanagari read as Suniti)."
+  "note": "Devanagari corrected from सुनीति to match the site spelling SUNIITAYE.",
+  "devanagari": "सुनीतये"
+ },
+ "758": {
+  "devanagari": "सोमेतराय",
+  "note": "Devanagari corrected from सोमताराय to match the site spelling SOMETARAAYA."
  },
  "762": {
   "spelling_common": "Sukirtaye",
-  "note": "Site spelling takes precedence: SUKIIRTAYE -> Sukirtaye (legacy Devanagari read as Sukritaye)."
+  "note": "Devanagari corrected from सुक्रीतये to match the site spelling SUKIIRTAYE.",
+  "devanagari": "सुकीर्तये"
+ },
+ "787": {
+  "devanagari": "वसवे",
+  "note": "Devanagari corrected from वासवे to match the site spelling VASAVE."
  },
  "792": {
   "spelling_common": "Sarvadaye",
-  "note": "Site spelling takes precedence: SARVAADAYE -> Sarvadaye (legacy Devanagari read as Sarvadi)."
+  "note": "Devanagari corrected from सर्वादि to match the site spelling SARVAADAYE.",
+  "devanagari": "सर्वादये"
+ },
+ "804": {
+  "devanagari": "सङ्ग्रामाय",
+  "note": "Devanagari corrected from संग्रामय to match the site spelling SANGGRAAMAAYA."
  },
  "805": {
   "spelling_common": "Sangamaya",
-  "note": "Site spelling takes precedence: SANGGAMAAYA -> Sangamaya (legacy Devanagari read as Sanggamaya)."
+  "note": "Devanagari corrected from संग्गमाय to match the site spelling SANGGAMAAYA.",
+  "devanagari": "सङ्गमाय"
+ },
+ "827": {
+  "devanagari": "सप्तगणाय",
+  "note": "Devanagari corrected from सप्तगनाय to match the site spelling SAPTAGANAAYA."
  },
  "832": {
   "spelling_common": "Shadvimshaya",
-  "note": "Site spelling takes precedence: SHADVIMSHAAYA -> Shadvimshaya (legacy Devanagari read as Shadvinshayaya)."
+  "note": "Devanagari corrected from षड्विंशायाय to match the site spelling SHADVIMSHAAYA.",
+  "devanagari": "षड्विंशाय"
+ },
+ "834": {
+  "devanagari": "स्वराजे",
+  "note": "Devanagari corrected from स्वाराजे to match the site spelling SVARAAJE."
  },
  "839": {
   "spelling_common": "Shubhodayaya",
-  "note": "Site spelling takes precedence: SHUBHODAYAAYA -> Shubhodayaya (legacy Devanagari read as Shubhotyavaya)."
+  "note": "Devanagari corrected from शुभोट्यावाय to match the site spelling SHUBHODAYAAYA.",
+  "devanagari": "शुभोदयाय"
+ },
+ "844": {
+  "devanagari": "सदसन्मयाय",
+  "note": "Devanagari corrected from सदासन्मयाय to match the site spelling SADASANMAYAAYA."
+ },
+ "848": {
+  "spelling_common": "Pramshave",
+  "note": "Keeps the established spelling and page address."
+ },
+ "857": {
+  "devanagari": "सुखानिलाय",
+  "note": "Devanagari corrected from सुखानिळाया to match the site spelling SUKHAANILAAYA."
  },
  "860": {
   "spelling_common": "Shishiratmakaya",
-  "note": "Site spelling takes precedence: SHISHIRAATMAKAAYA -> Shishiratmakaya (legacy Devanagari read as Shishiraatmakaya)."
+  "note": "Devanagari corrected from शिशिरआत्मकाय to match the site spelling SHISHIRAATMAKAAYA.",
+  "devanagari": "शिशिरात्मकाय"
+ },
+ "864": {
+  "devanagari": "शिवालयाय",
+  "note": "Devanagari corrected from शिवालयया to match the site spelling SHIVAALAYAAYA."
+ },
+ "872": {
+  "devanagari": "सुरसेव्यांशाय",
+  "note": "Devanagari corrected from सुरसेव्यमंशाय to match the site spelling SURASEVYAAMSHAAYA.",
+  "spelling_common": "Surasevyamshaya"
  },
  "873": {
   "spelling_common": "Sarvadevottamottamaya",
-  "note": "Site spelling takes precedence: SARVADEVOTTAMOTTAMAAYA -> Sarvadevottamottamaya (legacy Devanagari read as Sarvadevottamattamaya)."
+  "note": "Devanagari corrected from सर्वदेवोत्तमत्तमाय to match the site spelling SARVADEVOTTAMOTTAMAAYA.",
+  "devanagari": "सर्वदेवोत्तमोत्तमाय"
+ },
+ "874": {
+  "devanagari": "शिवध्यानरताय",
+  "note": "Devanagari corrected from शिवाध्यानरताय to match the site spelling SHIVADHYAANARATAAYA."
+ },
+ "878": {
+  "devanagari": "श्मशाननिलयाय",
+  "note": "Devanagari corrected from श्मशाननिलायाय to match the site spelling SHMASHAANANILAYAAYA."
  },
  "882": {
   "spelling_common": "Suvishtapine",
-  "note": "Site spelling takes precedence: SUVISHTAPINE -> Suvishtapine (legacy Devanagari read as Suvishthapine)."
+  "note": "Devanagari corrected from सुविष्ठपिने to match the site spelling SUVISHTAPINE.",
+  "devanagari": "सुविष्टपिने"
  },
  "897": {
   "spelling_common": "Itaye",
@@ -245,27 +519,41 @@
  },
  "903": {
   "spelling_common": "Shivarambhaya",
-  "note": "Site spelling takes precedence: SHIVAARAMBHAAYA -> Shivarambhaya (legacy Devanagari read as Shivayambhyaya)."
+  "note": "Devanagari corrected from शिवायंभ्याय to match the site spelling SHIVAARAMBHAAYA.",
+  "devanagari": "शिवारम्भाय"
+ },
+ "913": {
+  "devanagari": "सप्तये",
+  "note": "Devanagari corrected from सप्ताये to match the site spelling SAPTAYE."
  },
  "915": {
   "spelling_common": "Samharakaranaya",
-  "note": "Site spelling takes precedence: SAMHAARAKAARANAAYA -> Samharakaranaya (legacy Devanagari read as Samharakakaranaya)."
+  "note": "Devanagari corrected from संहारककारणाय to match the site spelling SAMHAARAKAARANAAYA.",
+  "devanagari": "संहारकारणाय"
  },
  "932": {
   "spelling_common": "Stavyaya",
-  "note": "Site spelling takes precedence: STAVYAAYA -> Stavyaya (legacy Devanagari read as Styavaya)."
+  "note": "Devanagari corrected from स्त्यवाय to match the site spelling STAVYAAYA.",
+  "devanagari": "स्तव्याय"
+ },
+ "938": {
+  "devanagari": "राज्ञे",
+  "note": "Devanagari corrected from राज्ने to match the site spelling RAAJNE."
  },
  "939": {
   "spelling_common": "Vashat",
-  "note": "Site spelling takes precedence: VASHAT -> Vashat (legacy Devanagari read as Vashata)."
+  "note": "Devanagari corrected from वषट to match the site spelling VASHAT.",
+  "devanagari": "वषट्"
  },
  "951": {
   "spelling_common": "Vasvashtasvarnakrite",
-  "note": "Site spelling takes precedence: VASVASHTASVARNAKRITE -> Vasvashtasvarnakrite (legacy Devanagari read as Vasavashtasvarnakrite)."
+  "note": "Devanagari corrected from वसवष्टस्वर्णकृते to match the site spelling VASVASHTASVARNAKRITE.",
+  "devanagari": "वस्वष्टस्वर्णकृते"
  },
  "961": {
   "spelling_common": "Padukasiddhidaya",
-  "note": "Site spelling takes precedence: PAADUKAASIDDHIDAAYA -> Padukasiddhidaya (legacy Devanagari read as Padukasiddhidayaya)."
+  "note": "Devanagari corrected from पादुकासिद्धिदयाय to match the site spelling PAADUKAASIDDHIDAAYA.",
+  "devanagari": "पादुकासिद्धिदाय"
  },
  "964": {
   "spelling_common": "Ashtasiddhiye",
@@ -273,11 +561,33 @@
  },
  "965": {
   "spelling_common": "Mahasiddhaye",
-  "note": "Site spelling takes precedence: MAHAASIDDHAYE -> Mahasiddhaye (legacy Devanagari read as Mahasaddhaye)."
+  "note": "Devanagari corrected from महासद्धये to match the site spelling MAHAASIDDHAYE.",
+  "devanagari": "महासिद्धये"
  },
  "972": {
   "spelling_common": "Kalagnirudrashriye",
-  "note": "Site spelling takes precedence: KAALAAGNIRUDRASHRIYE -> Kalagnirudrashriye (legacy Devanagari read as Kalagnirudrashriyai)."
+  "note": "Devanagari corrected from कालाग्निरुद्रश्रियै to match the site spelling KAALAAGNIRUDRASHRIYE.",
+  "devanagari": "कालाग्निरुद्रश्रिये"
+ },
+ "974": {
+  "devanagari": "कालमालाय",
+  "note": "Devanagari corrected from कालमालय to match the site spelling KAALAMAALAAYA."
+ },
+ "988": {
+  "devanagari": "श्रीस्वरूपाकृतये",
+  "note": "Devanagari corrected from श्रीस्वरूपकृतये to match the site spelling SHRIISVARUUPAAKRITAYE."
+ },
+ "990": {
+  "devanagari": "श्रीहराय",
+  "note": "Devanagari corrected from श्रीहाराय to match the site spelling SHRIIHARAAYA."
+ },
+ "991": {
+  "devanagari": "श्रीमुखाय",
+  "note": "Devanagari corrected from श्रीमूखाय to match the site spelling SHRIIMUKHAAYA."
+ },
+ "995": {
+  "devanagari": "श्रीनिवासाय",
+  "note": "Devanagari corrected from श्रीनिवासय to match the site spelling SHRIINIVAASAAYA."
  },
  "996": {
   "spelling_common": "Shriyamvaraya",
