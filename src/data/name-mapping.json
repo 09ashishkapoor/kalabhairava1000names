@@ -282,12 +282,11 @@
    "overridden": true,
    "spelling_site": "BHIIRAVE",
    "spelling_common": "Bhirave",
-   "spelling_simple": "Bhirove",
-   "iast": "Bhīrove",
-   "devanagari": "भीरोवे",
+   "spelling_simple": "Bhirave",
+   "iast": "Bhīrave",
+   "devanagari": "भीरवे",
    "variants": [
-    "Bhirove",
-    "Bhīrove",
+    "Bhīrave",
     "BHIIRAVE"
    ],
    "match": "found",
@@ -338,13 +337,12 @@
    "overridden": true,
    "spelling_site": "VIBHUUTIDAAYA",
    "spelling_common": "Vibhutidaya",
-   "spelling_simple": "Vibhutidayaya",
-   "iast": "Vibhūtidāyāya",
-   "devanagari": "विभूतिदायाय",
+   "spelling_simple": "Vibhutidaya",
+   "iast": "Vibhūtidāya",
+   "devanagari": "विभूतिदाय",
    "variants": [
     "Vibhutida",
-    "Vibhutidayaya",
-    "Vibhūtidāyāya",
+    "Vibhūtidāya",
     "VIBHUUTIDAAYA"
    ],
    "match": "found",
@@ -517,15 +515,13 @@
   },
   {
    "number": 28,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "RATHINE",
    "spelling_common": "Rathine",
    "spelling_simple": "Rathine",
-   "iast": "Rathiṇe",
-   "devanagari": "रथिणे",
-   "variants": [
-    "Rathiṇe"
-   ],
+   "iast": "Rathine",
+   "devanagari": "रथिने",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who rides a chariot, symbolizing a master of his journey.",
@@ -647,13 +643,12 @@
    "overridden": true,
    "spelling_site": "BHRINGGIRITINE",
    "spelling_common": "Bhringiritine",
-   "spelling_simple": "Bhrmgagiritine",
-   "iast": "Bhṛṃgagiriṭīne",
-   "devanagari": "भृंगगिरिटीने",
+   "spelling_simple": "Bhrngiritine",
+   "iast": "Bhṛṅgiriṭine",
+   "devanagari": "भृङ्गिरिटिने",
    "variants": [
-    "Bhrmgagiritine",
-    "Bhringagiritine",
-    "Bhṛṃgagiriṭīne",
+    "Bhrngiritine",
+    "Bhṛṅgiriṭine",
     "BHRINGGIRITINE"
    ],
    "match": "found",
@@ -802,14 +797,14 @@
   },
   {
    "number": 43,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "BHUUTIMATE",
    "spelling_common": "Bhutimate",
    "spelling_simple": "Bhutimate",
-   "iast": "Bhūtimāte",
-   "devanagari": "भूतिमाते",
+   "iast": "Bhūtimate",
+   "devanagari": "भूतिमते",
    "variants": [
-    "Bhūtimāte",
+    "Bhūtimate",
     "BHUUTIMATE"
    ],
    "match": "found",
@@ -880,15 +875,14 @@
    "overridden": true,
    "spelling_site": "VISHVAGARBHAAYA",
    "spelling_common": "Vishvagarbhaya",
-   "spelling_simple": "Visvagarbhyaya",
-   "iast": "Viśvagarbhyāya",
-   "devanagari": "विश्वगर्भ्याय",
+   "spelling_simple": "Visvagarbhaya",
+   "iast": "Viśvagarbhāya",
+   "devanagari": "विश्वगर्भाय",
    "variants": [
     "Vishvagarbha",
-    "Visvagarbhyaya",
-    "Vishwagarbhyaya",
-    "Vishvagarbhyaya",
-    "Viśvagarbhyāya",
+    "Visvagarbhaya",
+    "Vishwagarbhaya",
+    "Viśvagarbhāya",
     "VISHVAGARBHAAYA"
    ],
    "match": "found",
@@ -914,15 +908,13 @@
   },
   {
    "number": 49,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "ABHUVE",
    "spelling_common": "Abhuve",
    "spelling_simple": "Abhuve",
-   "iast": "Abhūve",
-   "devanagari": "अभूवे",
-   "variants": [
-    "Abhūve"
-   ],
+   "iast": "Abhuve",
+   "devanagari": "अभुवे",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is unborn, transcending all existence.",
@@ -1133,14 +1125,14 @@
   },
   {
    "number": 60,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "BHUUTIMATE",
    "spelling_common": "Bhutimate",
    "spelling_simple": "Bhutimate",
-   "iast": "Bhūtimāte",
-   "devanagari": "भूतिमाते",
+   "iast": "Bhūtimate",
+   "devanagari": "भूतिमते",
    "variants": [
-    "Bhūtimāte",
+    "Bhūtimate",
     "BHUUTIMATE"
    ],
    "match": "found",
@@ -1347,16 +1339,16 @@
   },
   {
    "number": 71,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "KSHOBHANAAYA",
    "spelling_common": "Kshobhanaya",
    "spelling_simple": "Ksobhanaya",
-   "iast": "Kṣobhanāya",
-   "devanagari": "क्षोभनाय",
+   "iast": "Kṣobhaṇāya",
+   "devanagari": "क्षोभणाय",
    "variants": [
     "Kshobhana",
     "Ksobhanaya",
-    "Kṣobhanāya",
+    "Kṣobhaṇāya",
     "KSHOBHANAAYA"
    ],
    "match": "found",
@@ -1427,13 +1419,12 @@
    "overridden": true,
    "spelling_site": "NAMANAAYA",
    "spelling_common": "Namanaya",
-   "spelling_simple": "Namanyaya",
-   "iast": "Namanyāya",
-   "devanagari": "नमन्याय",
+   "spelling_simple": "Namanaya",
+   "iast": "Namanāya",
+   "devanagari": "नमनाय",
    "variants": [
     "Namana",
-    "Namanyaya",
-    "Namanyāya",
+    "Namanāya",
     "NAMANAAYA"
    ],
    "match": "found",
@@ -1444,15 +1435,15 @@
   },
   {
    "number": 76,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "VASHINE",
    "spelling_common": "Vashine",
    "spelling_simple": "Vasine",
-   "iast": "Vaśīne",
-   "devanagari": "वशीने",
+   "iast": "Vaśine",
+   "devanagari": "वशिने",
    "variants": [
     "Vasine",
-    "Vaśīne"
+    "Vaśine"
    ],
    "match": "found",
    "flags": [],
@@ -1562,16 +1553,16 @@
   },
   {
    "number": 82,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "KSHARAAYA",
    "spelling_common": "Ksharaya",
    "spelling_simple": "Ksaraya",
-   "iast": "Kṣārāya",
-   "devanagari": "क्षाराय",
+   "iast": "Kṣarāya",
+   "devanagari": "क्षराय",
    "variants": [
     "Kshara",
     "Ksaraya",
-    "Kṣārāya",
+    "Kṣarāya",
     "KSHARAAYA"
    ],
    "match": "found",
@@ -1622,15 +1613,15 @@
   },
   {
    "number": 85,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "KALAAKAASHTHAAYAI",
    "spelling_common": "Kalakashthayai",
    "spelling_simple": "Kalakasthayai",
-   "iast": "Kālākāṣṭhayai",
-   "devanagari": "कालाकाष्ठयै",
+   "iast": "Kalākāṣṭhāyai",
+   "devanagari": "कलाकाष्ठायै",
    "variants": [
     "Kalakasthayai",
-    "Kālākāṣṭhayai",
+    "Kalākāṣṭhāyai",
     "KALAAKAASHTHAAYAI"
    ],
    "match": "found",
@@ -1824,16 +1815,16 @@
   },
   {
    "number": 96,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "KAAMASHAASANAAYA",
    "spelling_common": "Kamashasanaya",
    "spelling_simple": "Kamasasanaya",
-   "iast": "Kāmāśāsanāya",
-   "devanagari": "कामाशासनाय",
+   "iast": "Kāmaśāsanāya",
+   "devanagari": "कामशासनाय",
    "variants": [
     "Kamashasana",
     "Kamasasanaya",
-    "Kāmāśāsanāya",
+    "Kāmaśāsanāya",
     "KAAMASHAASANAAYA"
    ],
    "match": "found",
@@ -1901,13 +1892,10 @@
    "overridden": true,
    "spelling_site": "KAPAYE",
    "spelling_common": "Kapaye",
-   "spelling_simple": "Kapae",
-   "iast": "Kapāe",
-   "devanagari": "कपाए",
-   "variants": [
-    "Kapae",
-    "Kapāe"
-   ],
+   "spelling_simple": "Kapaye",
+   "iast": "Kapaye",
+   "devanagari": "कपये",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is the chief, or is reddish-brown in color like an ape.",
@@ -2052,12 +2040,11 @@
    "overridden": true,
    "spelling_site": "KALPAADAYE",
    "spelling_common": "Kalpadaye",
-   "spelling_simple": "Kalpadye",
-   "iast": "Kalpādye",
-   "devanagari": "कल्पाद्ये",
+   "spelling_simple": "Kalpadaye",
+   "iast": "Kalpādaye",
+   "devanagari": "कल्पादये",
    "variants": [
-    "Kalpadye",
-    "Kalpādye",
+    "Kalpādaye",
     "KALPAADAYE"
    ],
    "match": "missing",
@@ -2090,15 +2077,15 @@
   },
   {
    "number": 110,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "KAMANDALUDHARAAYA",
    "spelling_common": "Kamandaludharaya",
    "spelling_simple": "Kamandaludharaya",
-   "iast": "Kamaṇḍaludhārāya",
-   "devanagari": "कमण्डलुधाराय",
+   "iast": "Kamaṇḍaludharāya",
+   "devanagari": "कमण्डलुधराय",
    "variants": [
     "Kamandaludhara",
-    "Kamaṇḍaludhārāya",
+    "Kamaṇḍaludharāya",
     "KAMANDALUDHARAAYA"
    ],
    "match": "found",
@@ -2145,14 +2132,13 @@
    "overridden": true,
    "spelling_site": "AKALMASHAAYA",
    "spelling_common": "Akalmashaya",
-   "spelling_simple": "Akalamasaya",
-   "iast": "Akalamaṣāya",
-   "devanagari": "अकलमषाय",
+   "spelling_simple": "Akalmasaya",
+   "iast": "Akalmaṣāya",
+   "devanagari": "अकल्मषाय",
    "variants": [
     "Akalmasha",
-    "Akalamasaya",
-    "Akalamashaya",
-    "Akalamaṣāya",
+    "Akalmasaya",
+    "Akalmaṣāya",
     "AKALMASHAAYA"
    ],
    "match": "found",
@@ -2163,15 +2149,15 @@
   },
   {
    "number": 114,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "KARANAAYA",
    "spelling_common": "Karanaya",
    "spelling_simple": "Karanaya",
-   "iast": "Kāraṇāya",
-   "devanagari": "कारणाय",
+   "iast": "Karaṇāya",
+   "devanagari": "करणाय",
    "variants": [
     "Karana",
-    "Kāraṇāya",
+    "Karaṇāya",
     "KARANAAYA"
    ],
    "match": "found",
@@ -2337,13 +2323,13 @@
    "overridden": true,
    "spelling_site": "KAUSHIKAAYA",
    "spelling_common": "Kaushikaya",
-   "spelling_simple": "Kausika",
-   "iast": "Kauśikā",
-   "devanagari": "कौशिका",
+   "spelling_simple": "Kausikaya",
+   "iast": "Kauśikāya",
+   "devanagari": "कौशिकाय",
    "variants": [
     "Kaushika",
-    "Kausika",
-    "Kauśikā",
+    "Kausikaya",
+    "Kauśikāya",
     "KAUSHIKAAYA"
    ],
    "match": "found",
@@ -2604,13 +2590,12 @@
    "overridden": true,
    "spelling_site": "KAALAJNAANINE",
    "spelling_common": "Kalajnanine",
-   "spelling_simple": "Kalajnanaya",
-   "iast": "Kālajñānāya",
-   "devanagari": "कालज्ञानाय",
+   "spelling_simple": "Kalajnanine",
+   "iast": "Kālajñānine",
+   "devanagari": "कालज्ञानिने",
    "variants": [
-    "Kalajnanaya",
-    "Kalagyanaya",
-    "Kālajñānāya",
+    "Kalagyanine",
+    "Kālajñānine",
     "KAALAJNAANINE"
    ],
    "match": "found",
@@ -2678,15 +2663,14 @@
   },
   {
    "number": 141,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "KAVACINE",
    "spelling_common": "Kavachine",
    "spelling_simple": "Kavacine",
-   "iast": "Kavacīne",
-   "devanagari": "कवचीने",
+   "iast": "Kavacine",
+   "devanagari": "कवचिने",
    "variants": [
-    "Kavacine",
-    "Kavacīne"
+    "Kavacine"
    ],
    "match": "found",
    "flags": [],
@@ -2717,13 +2701,12 @@
    "overridden": true,
    "spelling_site": "KAARYAKOVIDAVIKRAMAAYA",
    "spelling_common": "Karyakovidavikramaya",
-   "spelling_simple": "Karyakovidvikramaya",
-   "iast": "Kāryakovidvikramāya",
-   "devanagari": "कार्यकोविद्विक्रमाय",
+   "spelling_simple": "Karyakovidavikramaya",
+   "iast": "Kāryakovidavikramāya",
+   "devanagari": "कार्यकोविदविक्रमाय",
    "variants": [
     "Karyakovidavikrama",
-    "Karyakovidvikramaya",
-    "Kāryakovidvikramāya",
+    "Kāryakovidavikramāya",
     "KAARYAKOVIDAVIKRAMAAYA"
    ],
    "match": "found",
@@ -2925,14 +2908,10 @@
    "overridden": true,
    "spelling_site": "GOPTRE",
    "spelling_common": "Goptre",
-   "spelling_simple": "Goptr",
-   "iast": "Goptṛ",
-   "devanagari": "गोप्तृ",
-   "variants": [
-    "Goptr",
-    "Goptri",
-    "Goptṛ"
-   ],
+   "spelling_simple": "Goptre",
+   "iast": "Goptre",
+   "devanagari": "गोप्त्रे",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is the ultimate protector, guardian, and preserver of all creation.",
@@ -3339,13 +3318,12 @@
    "overridden": true,
    "spelling_site": "GAGANAALAYAAYA",
    "spelling_common": "Gaganalayaya",
-   "spelling_simple": "Gaganalayeya",
-   "iast": "Gaganālayeya",
-   "devanagari": "गगनालयेय",
+   "spelling_simple": "Gaganalayaya",
+   "iast": "Gaganālayāya",
+   "devanagari": "गगनालयाय",
    "variants": [
     "Gaganalaya",
-    "Gaganalayeya",
-    "Gaganālayeya",
+    "Gaganālayāya",
     "GAGANAALAYAAYA"
    ],
    "match": "missing",
@@ -3982,15 +3960,15 @@
   },
   {
    "number": 209,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "JITAKAALAAYA",
    "spelling_common": "Jitakalaya",
    "spelling_simple": "Jitakalaya",
-   "iast": "Jitakālaya",
-   "devanagari": "जितकालय",
+   "iast": "Jitakālāya",
+   "devanagari": "जितकालाय",
    "variants": [
     "Jitakala",
-    "Jitakālaya",
+    "Jitakālāya",
     "JITAKAALAAYA"
    ],
    "match": "found",
@@ -4112,12 +4090,11 @@
    "overridden": true,
    "spelling_site": "JANAJANMAADAYE",
    "spelling_common": "Janajanmadaye",
-   "spelling_simple": "Janajanmadye",
-   "iast": "Janajanmādye",
-   "devanagari": "जनजन्माद्ये",
+   "spelling_simple": "Janajanmadaye",
+   "iast": "Janajanmādaye",
+   "devanagari": "जनजन्मादये",
    "variants": [
-    "Janajanmadye",
-    "Janajanmādye",
+    "Janajanmādaye",
     "JANAJANMAADAYE"
    ],
    "match": "missing",
@@ -4130,14 +4107,15 @@
   },
   {
    "number": 217,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "ARJUNAAYA",
    "spelling_common": "Arjunaya",
    "spelling_simple": "Arjunaya",
-   "iast": "Arjunaya",
-   "devanagari": "अर्जुनय",
+   "iast": "Arjunāya",
+   "devanagari": "अर्जुनाय",
    "variants": [
     "Arjuna",
+    "Arjunāya",
     "ARJUNAAYA"
    ],
    "match": "found",
@@ -4286,15 +4264,14 @@
    "overridden": true,
    "spelling_site": "JANESHVARAAYA",
    "spelling_common": "Janeshvaraya",
-   "spelling_simple": "Janesvara Aya",
-   "iast": "Janeśvara Āya",
-   "devanagari": "जनेश्वर आय",
+   "spelling_simple": "Janesvaraya",
+   "iast": "Janeśvarāya",
+   "devanagari": "जनेश्वराय",
    "variants": [
     "Janeshvara",
-    "Janesvara Aya",
-    "Janeshwara Aya",
-    "Janeshvara Aya",
-    "Janeśvara Āya",
+    "Janesvaraya",
+    "Janeshwaraya",
+    "Janeśvarāya",
     "JANESHVARAAYA"
    ],
    "match": "found",
@@ -4324,16 +4301,16 @@
   },
   {
    "number": 227,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "TAARKSHYAAYA",
    "spelling_common": "Tarkshyaya",
    "spelling_simple": "Tarksyaya",
-   "iast": "Tārkṣyaya",
-   "devanagari": "तार्क्ष्यय",
+   "iast": "Tārkṣyāya",
+   "devanagari": "तार्क्ष्याय",
    "variants": [
     "Tarkshya",
     "Tarksyaya",
-    "Tārkṣyaya",
+    "Tārkṣyāya",
     "TAARKSHYAAYA"
    ],
    "match": "found",
@@ -4363,14 +4340,15 @@
   },
   {
    "number": 229,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "TANTUVARDHANAAYA",
    "spelling_common": "Tantuvardhanaya",
    "spelling_simple": "Tantuvardhanaya",
-   "iast": "Tantuvardhanaya",
-   "devanagari": "तन्तुवर्धनय",
+   "iast": "Tantuvardhanāya",
+   "devanagari": "तन्तुवर्धनाय",
    "variants": [
     "Tantuvardhana",
+    "Tantuvardhanāya",
     "TANTUVARDHANAAYA"
    ],
    "match": "found",
@@ -4455,15 +4433,15 @@
   },
   {
    "number": 234,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SVAATMANISAMSTHITAAYA",
    "spelling_common": "Svatmanisamsthitaya",
    "spelling_simple": "Svatmanisamsthitaya",
-   "iast": "Svātmānisaṃsthitāya",
-   "devanagari": "स्वात्मानिसंस्थिताय",
+   "iast": "Svātmanisaṃsthitāya",
+   "devanagari": "स्वात्मनिसंस्थिताय",
    "variants": [
     "Svatmanisamsthita",
-    "Svātmānisaṃsthitāya",
+    "Svātmanisaṃsthitāya",
     "SVAATMANISAMSTHITAAYA"
    ],
    "match": "found",
@@ -4576,14 +4554,12 @@
    "overridden": true,
    "spelling_site": "UTTAMAANGGAAYA",
    "spelling_common": "Uttamangaya",
-   "spelling_simple": "Uttaramgaya",
-   "iast": "Uttarāṃgāya",
-   "devanagari": "उत्तरांगाय",
+   "spelling_simple": "Uttamangaya",
+   "iast": "Uttamāṅgāya",
+   "devanagari": "उत्तमाङ्गाय",
    "variants": [
     "Uttamanga",
-    "Uttaramgaya",
-    "Uttarangaya",
-    "Uttarāṃgāya",
+    "Uttamāṅgāya",
     "UTTAMAANGGAAYA"
    ],
    "match": "found",
@@ -4786,15 +4762,15 @@
   },
   {
    "number": 252,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "TIGMAAYA",
    "spelling_common": "Tigmaya",
    "spelling_simple": "Tigmaya",
-   "iast": "Tīgmāya",
-   "devanagari": "तीग्माय",
+   "iast": "Tigmāya",
+   "devanagari": "तिग्माय",
    "variants": [
     "Tigma",
-    "Tīgmāya",
+    "Tigmāya",
     "TIGMAAYA"
    ],
    "match": "found",
@@ -4922,13 +4898,13 @@
    "overridden": true,
    "spelling_site": "AATMAYOGASHAYAAYA",
    "spelling_common": "Atmayogashayaya",
-   "spelling_simple": "Atmayogasaya",
-   "iast": "Ātmayogaśāya",
-   "devanagari": "आत्मयोगशाय",
+   "spelling_simple": "Atmayogasayaya",
+   "iast": "Ātmayogaśayāya",
+   "devanagari": "आत्मयोगशयाय",
    "variants": [
     "Atmayogashaya",
-    "Atmayogasaya",
-    "Ātmayogaśāya",
+    "Atmayogasayaya",
+    "Ātmayogaśayāya",
     "AATMAYOGASHAYAAYA"
    ],
    "match": "found",
@@ -5316,13 +5292,12 @@
    "overridden": true,
    "spelling_site": "DUSSAHODAYAAYA",
    "spelling_common": "Dussahodayaya",
-   "spelling_simple": "Dussahadayaya",
-   "iast": "Dussahadayāya",
-   "devanagari": "दुस्सहॊदयाय",
+   "spelling_simple": "Dussahodayaya",
+   "iast": "Dussahodayāya",
+   "devanagari": "दुस्सहोदयाय",
    "variants": [
     "Dussahodaya",
-    "Dussahadayaya",
-    "Dussahadayāya",
+    "Dussahodayāya",
     "DUSSAHODAYAAYA"
    ],
    "match": "found",
@@ -5769,15 +5744,15 @@
   },
   {
    "number": 303,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "DURNIKTAAYA",
    "spelling_common": "Durniktaya",
    "spelling_simple": "Durniktaya",
-   "iast": "Durnīktāya",
-   "devanagari": "दुर्नीक्ताय",
+   "iast": "Durniktāya",
+   "devanagari": "दुर्निक्ताय",
    "variants": [
     "Durnikta",
-    "Durnīktāya",
+    "Durniktāya",
     "DURNIKTAAYA"
    ],
    "match": "found",
@@ -5788,15 +5763,15 @@
   },
   {
    "number": 304,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "DURBHAGODAYAAYA",
    "spelling_common": "Durbhagodayaya",
    "spelling_simple": "Durbhagodayaya",
-   "iast": "Durbhāgodayāya",
-   "devanagari": "दुर्भागोदयाय",
+   "iast": "Durbhagodayāya",
+   "devanagari": "दुर्भगोदयाय",
    "variants": [
     "Durbhagodaya",
-    "Durbhāgodayāya",
+    "Durbhagodayāya",
     "DURBHAGODAYAAYA"
    ],
    "match": "found",
@@ -6157,13 +6132,12 @@
    "overridden": true,
    "spelling_site": "VYAYANIRVAHANAAYA",
    "spelling_common": "Vyayanirvahanaya",
-   "spelling_simple": "Vyayananirvahanaya",
-   "iast": "Vyayananirvāhaṇāya",
-   "devanagari": "व्ययननिर्वाहणाय",
+   "spelling_simple": "Vyayanirvahanaya",
+   "iast": "Vyayanirvāhaṇāya",
+   "devanagari": "व्ययनिर्वाहणाय",
    "variants": [
     "Vyayanirvahana",
-    "Vyayananirvahanaya",
-    "Vyayananirvāhaṇāya",
+    "Vyayanirvāhaṇāya",
     "VYAYANIRVAHANAAYA"
    ],
    "match": "found",
@@ -6519,13 +6493,12 @@
    "overridden": true,
    "spelling_site": "NIRDHYAATAVYAAYA",
    "spelling_common": "Nirdhyatavyaya",
-   "spelling_simple": "Nirdhyayaya",
-   "iast": "Nirdhyāyāya",
-   "devanagari": "निर्ध्यायाय",
+   "spelling_simple": "Nirdhyatavyaya",
+   "iast": "Nirdhyātavyāya",
+   "devanagari": "निर्ध्यातव्याय",
    "variants": [
     "Nirdhyatavya",
-    "Nirdhyayaya",
-    "Nirdhyāyāya",
+    "Nirdhyātavyāya",
     "NIRDHYAATAVYAAYA"
    ],
    "match": "found",
@@ -6711,15 +6684,15 @@
   },
   {
    "number": 352,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "NAIKAKARMAKRITE",
    "spelling_common": "Naikakarmakrite",
    "spelling_simple": "Naikakarmakrte",
-   "iast": "Naikākarmakṛte",
-   "devanagari": "नैकाकर्मकृते",
+   "iast": "Naikakarmakṛte",
+   "devanagari": "नैककर्मकृते",
    "variants": [
     "Naikakarmakrte",
-    "Naikākarmakṛte"
+    "Naikakarmakṛte"
    ],
    "match": "found",
    "flags": [],
@@ -6761,15 +6734,13 @@
   },
   {
    "number": 355,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "NANDINE",
    "spelling_common": "Nandine",
    "spelling_simple": "Nandine",
-   "iast": "Nandīne",
-   "devanagari": "नन्दीने",
-   "variants": [
-    "Nandīne"
-   ],
+   "iast": "Nandine",
+   "devanagari": "नन्दिने",
+   "variants": [],
    "match": "missing",
    "flags": [
     "no-text-match"
@@ -6819,14 +6790,14 @@
   },
   {
    "number": 358,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "VIRAAGINE",
    "spelling_common": "Viragine",
    "spelling_simple": "Viragine",
-   "iast": "Virāgīne",
-   "devanagari": "विरागीने",
+   "iast": "Virāgiṇe",
+   "devanagari": "विरागिणे",
    "variants": [
-    "Virāgīne",
+    "Virāgiṇe",
     "VIRAAGINE"
    ],
    "match": "found",
@@ -6873,16 +6844,15 @@
   },
   {
    "number": 361,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "GAURIIVARAANGGANAAYA",
    "spelling_common": "Gaurivaranganaya",
-   "spelling_simple": "Gaurivaramganaya",
-   "iast": "Gaurīvaraṃgaṇāya",
-   "devanagari": "गौरीवरंगणाय",
+   "spelling_simple": "Gaurivaranganaya",
+   "iast": "Gaurīvarāṅganāya",
+   "devanagari": "गौरीवराङ्गनाय",
    "variants": [
     "Gaurivarangana",
-    "Gaurivaramganaya",
-    "Gaurīvaraṃgaṇāya",
+    "Gaurīvarāṅganāya",
     "GAURIIVARAANGGANAAYA"
    ],
    "match": "found",
@@ -7504,15 +7474,16 @@
   },
   {
    "number": 394,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "PRAAMSHAVE",
    "spelling_common": "Pramshave",
    "spelling_simple": "Pramsave",
-   "iast": "Prāmśave",
-   "devanagari": "प्राम्शवे",
+   "iast": "Prāṃśave",
+   "devanagari": "प्रांशवे",
    "variants": [
     "Pramsave",
-    "Prāmśave",
+    "Pranshave",
+    "Prāṃśave",
     "PRAAMSHAVE"
    ],
    "match": "found",
@@ -7656,14 +7627,14 @@
   },
   {
    "number": 402,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "PAAPAARAYE",
    "spelling_common": "Paparaye",
    "spelling_simple": "Paparaye",
-   "iast": "Pāpārāye",
-   "devanagari": "पापाराये",
+   "iast": "Pāpāraye",
+   "devanagari": "पापारये",
    "variants": [
-    "Pāpārāye",
+    "Pāpāraye",
     "PAAPAARAYE"
    ],
    "match": "found",
@@ -7697,13 +7668,12 @@
    "overridden": true,
    "spelling_site": "APAAM NIDHAYE",
    "spelling_common": "Apam Nidhaye",
-   "spelling_simple": "Apama Nidhaye",
-   "iast": "Apāma Nidhaye",
-   "devanagari": "अपाम निधये",
+   "spelling_simple": "Apam Nidhaye",
+   "iast": "Apāṃ Nidhaye",
+   "devanagari": "अपां निधये",
    "variants": [
-    "Apama Nidhaye",
     "ApamNidhaye",
-    "Apāma Nidhaye",
+    "Apāṃ Nidhaye",
     "APAAM NIDHAYE"
    ],
    "match": "found",
@@ -7774,14 +7744,12 @@
    "overridden": true,
    "spelling_site": "PURUHUUTAAYA",
    "spelling_common": "Puruhutaya",
-   "spelling_simple": "Purusutaya",
-   "iast": "Puruṣūtāya",
-   "devanagari": "पुरुषूताय",
+   "spelling_simple": "Puruhutaya",
+   "iast": "Puruhūtāya",
+   "devanagari": "पुरुहूताय",
    "variants": [
     "Puruhuta",
-    "Purusutaya",
-    "Purushutaya",
-    "Puruṣūtāya",
+    "Puruhūtāya",
     "PURUHUUTAAYA"
    ],
    "match": "found",
@@ -7795,14 +7763,13 @@
    "overridden": true,
    "spelling_site": "PURUSHTUTAAYA",
    "spelling_common": "Purushtutaya",
-   "spelling_simple": "Purusastutaya",
-   "iast": "Puruṣastutāya",
-   "devanagari": "पुरुषस्तुताय",
+   "spelling_simple": "Purustutaya",
+   "iast": "Puruṣṭutāya",
+   "devanagari": "पुरुष्टुताय",
    "variants": [
     "Purushtuta",
-    "Purusastutaya",
-    "Purushastutaya",
-    "Puruṣastutāya",
+    "Purustutaya",
+    "Puruṣṭutāya",
     "PURUSHTUTAAYA"
    ],
    "match": "found",
@@ -7813,15 +7780,15 @@
   },
   {
    "number": 410,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "PADMAAKARAAYA",
    "spelling_common": "Padmakaraya",
    "spelling_simple": "Padmakaraya",
-   "iast": "Padmākarāyā",
-   "devanagari": "पद्माकराया",
+   "iast": "Padmākarāya",
+   "devanagari": "पद्माकराय",
    "variants": [
     "Padmakara",
-    "Padmākarāyā",
+    "Padmākarāya",
     "PADMAAKARAAYA"
    ],
    "match": "found",
@@ -8119,15 +8086,15 @@
   },
   {
    "number": 426,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "PARAGUNAAYA",
    "spelling_common": "Paragunaya",
    "spelling_simple": "Paragunaya",
-   "iast": "Paraguṇāyā",
-   "devanagari": "परगुणाया",
+   "iast": "Paraguṇāya",
+   "devanagari": "परगुणाय",
    "variants": [
     "Paraguna",
-    "Paraguṇāyā",
+    "Paraguṇāya",
     "PARAGUNAAYA"
    ],
    "match": "found",
@@ -8257,12 +8224,10 @@
    "overridden": true,
    "spelling_site": "PITRE",
    "spelling_common": "Pitre",
-   "spelling_simple": "Pitrai",
-   "iast": "Pitrai",
-   "devanagari": "पित्रै",
-   "variants": [
-    "Pitrai"
-   ],
+   "spelling_simple": "Pitre",
+   "iast": "Pitre",
+   "devanagari": "पित्रे",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is the divine father of the entire universe.",
@@ -8735,14 +8700,13 @@
    "overridden": true,
    "spelling_site": "MAHAUSHADHAAYA",
    "spelling_common": "Mahaushadhaya",
-   "spelling_simple": "Mahaausadhaya",
-   "iast": "Mahāauṣadhāya",
-   "devanagari": "महाऔषधाय",
+   "spelling_simple": "Mahausadhaya",
+   "iast": "Mahauṣadhāya",
+   "devanagari": "महौषधाय",
    "variants": [
     "Mahaushadha",
-    "Mahaausadhaya",
-    "Mahaaushadhaya",
-    "Mahāauṣadhāya",
+    "Mahausadhaya",
+    "Mahauṣadhāya",
     "MAHAUSHADHAAYA"
    ],
    "match": "found",
@@ -8815,12 +8779,12 @@
    "overridden": true,
    "spelling_site": "MAHAALAYAAYA",
    "spelling_common": "Mahalayaya",
-   "spelling_simple": "Mahalaya",
-   "iast": "Mahālaya",
-   "devanagari": "महालय",
+   "spelling_simple": "Mahalayaya",
+   "iast": "Mahālayāya",
+   "devanagari": "महालयाय",
    "variants": [
     "Mahalaya",
-    "Mahālaya",
+    "Mahālayāya",
     "MAHAALAYAAYA"
    ],
    "match": "found",
@@ -8869,14 +8833,14 @@
   },
   {
    "number": 465,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "MAHAANIITAYE",
    "spelling_common": "Mahanitaye",
    "spelling_simple": "Mahanitaye",
-   "iast": "Mahānitaye",
-   "devanagari": "महानितये",
+   "iast": "Mahānītaye",
+   "devanagari": "महानीतये",
    "variants": [
-    "Mahānitaye",
+    "Mahānītaye",
     "MAHAANIITAYE"
    ],
    "match": "found",
@@ -9269,13 +9233,10 @@
    "overridden": true,
    "spelling_site": "MATAYE",
    "spelling_common": "Mataye",
-   "spelling_simple": "Mataya",
-   "iast": "Matāya",
-   "devanagari": "मताय",
-   "variants": [
-    "Mataya",
-    "Matāya"
-   ],
+   "spelling_simple": "Mataye",
+   "iast": "Mataye",
+   "devanagari": "मतये",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is the very embodiment of thought, wisdom, and intellect.",
@@ -9473,13 +9434,10 @@
    "overridden": true,
    "spelling_site": "MATAYE",
    "spelling_common": "Mataye",
-   "spelling_simple": "Mataya",
-   "iast": "Matāya",
-   "devanagari": "मताय",
-   "variants": [
-    "Mataya",
-    "Matāya"
-   ],
+   "spelling_simple": "Mataye",
+   "iast": "Mataye",
+   "devanagari": "मतये",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is supreme intelligence and guiding thought.",
@@ -9738,15 +9696,15 @@
   },
   {
    "number": 511,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "MAATAAMAHAAYA",
    "spelling_common": "Matamahaya",
    "spelling_simple": "Matamahaya",
-   "iast": "Mātāmahāyā",
-   "devanagari": "मातामहाया",
+   "iast": "Mātāmahāya",
+   "devanagari": "मातामहाय",
    "variants": [
     "Matamaha",
-    "Mātāmahāyā",
+    "Mātāmahāya",
     "MAATAAMAHAAYA"
    ],
    "match": "found",
@@ -9903,15 +9861,15 @@
   },
   {
    "number": 520,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "MANOMAYAAYA",
    "spelling_common": "Manomayaya",
    "spelling_simple": "Manomayaya",
-   "iast": "Manomāyāya",
-   "devanagari": "मनोमायाय",
+   "iast": "Manomayāya",
+   "devanagari": "मनोमयाय",
    "variants": [
     "Manomaya",
-    "Manomāyāya",
+    "Manomayāya",
     "MANOMAYAAYA"
    ],
    "match": "found",
@@ -9983,15 +9941,13 @@
   },
   {
    "number": 524,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "MANAVE",
    "spelling_common": "Manave",
    "spelling_simple": "Manave",
-   "iast": "Mānave",
-   "devanagari": "मानवे",
-   "variants": [
-    "Mānave"
-   ],
+   "iast": "Manave",
+   "devanagari": "मनवे",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is the primordial man, the father of humanity (Manu).",
@@ -10354,17 +10310,17 @@
   },
   {
    "number": 544,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "MAHESHVAASAAYA",
    "spelling_common": "Maheshvasaya",
    "spelling_simple": "Mahesvasaya",
-   "iast": "Maheśvasāya",
-   "devanagari": "महेश्वसाय",
+   "iast": "Maheṣvāsāya",
+   "devanagari": "महेष्वासाय",
    "variants": [
     "Maheshvasa",
     "Mahesvasaya",
     "Maheshwasaya",
-    "Maheśvasāya",
+    "Maheṣvāsāya",
     "MAHESHVAASAAYA"
    ],
    "match": "found",
@@ -10397,14 +10353,13 @@
    "overridden": true,
    "spelling_site": "MAHAACAARAAYA",
    "spelling_common": "Mahacharaya",
-   "spelling_simple": "Mahacaryaya",
-   "iast": "Mahācāryāya",
-   "devanagari": "महाचार्याय",
+   "spelling_simple": "Mahacaraya",
+   "iast": "Mahācārāya",
+   "devanagari": "महाचाराय",
    "variants": [
     "Mahachara",
-    "Mahacaryaya",
-    "Mahacharyaya",
-    "Mahācāryāya",
+    "Mahacaraya",
+    "Mahācārāya",
     "MAHAACAARAAYA"
    ],
    "match": "found",
@@ -10488,13 +10443,12 @@
    "overridden": true,
    "spelling_site": "MAGHAVATPRIYAAYA",
    "spelling_common": "Maghavatpriyaya",
-   "spelling_simple": "Maghavatapriyaya",
-   "iast": "Maghavatapriyāya",
-   "devanagari": "मघवतप्रियाय",
+   "spelling_simple": "Maghavatpriyaya",
+   "iast": "Maghavatpriyāya",
+   "devanagari": "मघवत्प्रियाय",
    "variants": [
     "Maghavatpriya",
-    "Maghavatapriyaya",
-    "Maghavatapriyāya",
+    "Maghavatpriyāya",
     "MAGHAVATPRIYAAYA"
    ],
    "match": "found",
@@ -10655,15 +10609,15 @@
   },
   {
    "number": 560,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "BRAHMANYAAYA",
    "spelling_common": "Brahmanyaya",
    "spelling_simple": "Brahmanyaya",
-   "iast": "Brahmanyāya",
-   "devanagari": "ब्रह्मन्याय",
+   "iast": "Brahmaṇyāya",
+   "devanagari": "ब्रह्मण्याय",
    "variants": [
     "Brahmanya",
-    "Brahmanyāya",
+    "Brahmaṇyāya",
     "BRAHMANYAAYA"
    ],
    "match": "found",
@@ -10694,15 +10648,15 @@
   },
   {
    "number": 562,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "BAHURUUPAAYA",
    "spelling_common": "Bahurupaya",
    "spelling_simple": "Bahurupaya",
-   "iast": "Bahurūpāyā",
-   "devanagari": "बहुरूपाया",
+   "iast": "Bahurūpāya",
+   "devanagari": "बहुरूपाय",
    "variants": [
     "Bahurupa",
-    "Bahurūpāyā",
+    "Bahurūpāya",
     "BAHURUUPAAYA"
    ],
    "match": "found",
@@ -11301,12 +11255,11 @@
    "spelling_site": "RAUDRARSHAYE",
    "spelling_common": "Raudrarshaye",
    "spelling_simple": "Raudrarsaye",
-   "iast": "Raudraṛṣaye",
-   "devanagari": "रौद्रऋषये",
+   "iast": "Raudrarṣaye",
+   "devanagari": "रौद्रर्षये",
    "variants": [
     "Raudrarsaye",
-    "Raudrarishaye",
-    "Raudraṛṣaye"
+    "Raudrarṣaye"
    ],
    "match": "found",
    "flags": [],
@@ -11337,13 +11290,12 @@
    "overridden": true,
    "spelling_site": "RATIRATNAAYA",
    "spelling_common": "Ratiratnaya",
-   "spelling_simple": "Rati Ratnaya",
-   "iast": "Rati Ratnāya",
-   "devanagari": "रति रत्नाय",
+   "spelling_simple": "Ratiratnaya",
+   "iast": "Ratiratnāya",
+   "devanagari": "रतिरत्नाय",
    "variants": [
     "Ratiratna",
-    "Rati Ratnaya",
-    "Rati Ratnāya",
+    "Ratiratnāya",
     "RATIRATNAAYA"
    ],
    "match": "found",
@@ -11522,15 +11474,15 @@
   },
   {
    "number": 606,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "LAALITAAYA",
    "spelling_common": "Lalitaya",
    "spelling_simple": "Lalitaya",
-   "iast": "Lalitāya",
-   "devanagari": "ललिताय",
+   "iast": "Lālitāya",
+   "devanagari": "लालिताय",
    "variants": [
     "Lalita",
-    "Lalitāya",
+    "Lālitāya",
     "LAALITAAYA"
    ],
    "match": "found",
@@ -11583,13 +11535,12 @@
    "overridden": true,
    "spelling_site": "VANDYAAYA",
    "spelling_common": "Vandyaya",
-   "spelling_simple": "Vanyaya",
-   "iast": "Vanyāya",
-   "devanagari": "वन्याय",
+   "spelling_simple": "Vandyaya",
+   "iast": "Vandyāya",
+   "devanagari": "वन्द्याय",
    "variants": [
     "Vandya",
-    "Vanyaya",
-    "Vanyāya",
+    "Vandyāya",
     "VANDYAAYA"
    ],
    "match": "found",
@@ -11618,16 +11569,16 @@
   },
   {
    "number": 611,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "VISHVASMAI",
    "spelling_common": "Vishvasmai",
    "spelling_simple": "Visvasmai",
-   "iast": "Viśvāsmai",
-   "devanagari": "विश्वास्मै",
+   "iast": "Viśvasmai",
+   "devanagari": "विश्वस्मै",
    "variants": [
     "Visvasmai",
     "Vishwasmai",
-    "Viśvāsmai"
+    "Viśvasmai"
    ],
    "match": "found",
    "flags": [],
@@ -11799,15 +11750,14 @@
    "overridden": true,
    "spelling_site": "VISHVARUUPAAYA",
    "spelling_common": "Vishvarupaya",
-   "spelling_simple": "Visva Rupaya",
-   "iast": "Viśva Rūpāya",
-   "devanagari": "विश्व रूपाय",
+   "spelling_simple": "Visvarupaya",
+   "iast": "Viśvarūpāya",
+   "devanagari": "विश्वरूपाय",
    "variants": [
     "Vishvarupa",
-    "Visva Rupaya",
-    "Vishwa Rupaya",
-    "Vishva Rupaya",
-    "Viśva Rūpāya",
+    "Visvarupaya",
+    "Vishwarupaya",
+    "Viśvarūpāya",
     "VISHVARUUPAAYA"
    ],
    "match": "found",
@@ -12060,13 +12010,15 @@
   },
   {
    "number": 633,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "PUMSE",
    "spelling_common": "Pumse",
    "spelling_simple": "Pumse",
-   "iast": "Pumse",
-   "devanagari": "पुम्से",
-   "variants": [],
+   "iast": "Puṃse",
+   "devanagari": "पुंसे",
+   "variants": [
+    "Puṃse"
+   ],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is the ultimate, primordial male, the cosmic person.",
@@ -12115,19 +12067,16 @@
    "overridden": true,
    "spelling_site": "VAANGMAYAIKANIDHAYE",
    "spelling_common": "Vangmayaikanidhaye",
-   "spelling_simple": "Vamgmayikanidhaye",
-   "iast": "Vāṃgmayīkanidhaye",
-   "devanagari": "वांग्मयीकनिधये",
+   "spelling_simple": "Vanmayaikanidhaye",
+   "iast": "Vāṅmayaikanidhaye",
+   "devanagari": "वाङ्मयैकनिधये",
    "variants": [
-    "Vamgmayikanidhaye",
-    "Vangmayikanidhaye",
-    "Vāṃgmayīkanidhaye",
+    "Vanmayaikanidhaye",
+    "Vāṅmayaikanidhaye",
     "VAANGMAYAIKANIDHAYE"
    ],
-   "match": "missing",
-   "flags": [
-    "no-text-match"
-   ],
+   "match": "found",
+   "flags": [],
    "meaning": "Salutations to the one who is the sole and ultimate treasure-house of all speech and literature.",
    "slug": "vangmayaikanidhaye",
    "page_slug": "vangmayaikanidhaye"
@@ -12285,15 +12234,13 @@
   },
   {
    "number": 645,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "VASAVE",
    "spelling_common": "Vasave",
    "spelling_simple": "Vasave",
-   "iast": "Vāsave",
-   "devanagari": "वासवे",
-   "variants": [
-    "Vāsave"
-   ],
+   "iast": "Vasave",
+   "devanagari": "वसवे",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is the embodiment of wealth and one of the celestial Vasus.",
@@ -12375,13 +12322,13 @@
    "overridden": true,
    "spelling_site": "VIMOCAKAAYA",
    "spelling_common": "Vimochakaya",
-   "spelling_simple": "Vimokaya",
-   "iast": "Vimokāya",
-   "devanagari": "विमोकाय",
+   "spelling_simple": "Vimocakaya",
+   "iast": "Vimocakāya",
+   "devanagari": "विमोचकाय",
    "variants": [
     "Vimochaka",
-    "Vimokaya",
-    "Vimokāya",
+    "Vimocakaya",
+    "Vimocakāya",
     "VIMOCAKAAYA"
    ],
    "match": "found",
@@ -12414,14 +12361,13 @@
    "overridden": true,
    "spelling_site": "VISHISHTAAYA",
    "spelling_common": "Vishishtaya",
-   "spelling_simple": "Visisthaya",
-   "iast": "Viśiṣṭhāya",
-   "devanagari": "विशिष्ठाय",
+   "spelling_simple": "Visistaya",
+   "iast": "Viśiṣṭāya",
+   "devanagari": "विशिष्टाय",
    "variants": [
     "Vishishta",
-    "Visisthaya",
-    "Vishishthaya",
-    "Viśiṣṭhāya",
+    "Visistaya",
+    "Viśiṣṭāya",
     "VISHISHTAAYA"
    ],
    "match": "found",
@@ -12495,12 +12441,11 @@
    "overridden": true,
    "spelling_site": "VAADINE",
    "spelling_common": "Vadine",
-   "spelling_simple": "Vadina",
-   "iast": "Vādina",
-   "devanagari": "वादिन",
+   "spelling_simple": "Vadine",
+   "iast": "Vādine",
+   "devanagari": "वादिने",
    "variants": [
-    "Vadina",
-    "Vādina",
+    "Vādine",
     "VAADINE"
    ],
    "match": "missing",
@@ -12741,12 +12686,12 @@
    "overridden": true,
    "spelling_site": "VAALAKHILYAAYA",
    "spelling_common": "Valakhilyaya",
-   "spelling_simple": "Valakhilya",
-   "iast": "Vālakhilya",
-   "devanagari": "वालखिल्य",
+   "spelling_simple": "Valakhilyaya",
+   "iast": "Vālakhilyāya",
+   "devanagari": "वालखिल्याय",
    "variants": [
     "Valakhilya",
-    "Vālakhilya",
+    "Vālakhilyāya",
     "VAALAKHILYAAYA"
    ],
    "match": "found",
@@ -12816,15 +12761,13 @@
   },
   {
    "number": 673,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "VASAVE",
    "spelling_common": "Vasave",
    "spelling_simple": "Vasave",
-   "iast": "Vāsave",
-   "devanagari": "वासवे",
-   "variants": [
-    "Vāsave"
-   ],
+   "iast": "Vasave",
+   "devanagari": "वसवे",
+   "variants": [],
    "match": "missing",
    "flags": [
     "no-text-match"
@@ -12915,13 +12858,12 @@
    "overridden": true,
    "spelling_site": "VASHINE",
    "spelling_common": "Vashine",
-   "spelling_simple": "Vasina",
-   "iast": "Vaśina",
-   "devanagari": "वशिन",
+   "spelling_simple": "Vasine",
+   "iast": "Vaśine",
+   "devanagari": "वशिने",
    "variants": [
-    "Vasina",
-    "Vashina",
-    "Vaśina"
+    "Vasine",
+    "Vaśine"
    ],
    "match": "found",
    "flags": [],
@@ -13164,17 +13106,17 @@
   },
   {
    "number": 691,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "VISHVASAHAAYA",
    "spelling_common": "Vishvasahaya",
    "spelling_simple": "Visvasahaya",
-   "iast": "Viśvasāhāya",
-   "devanagari": "विश्वसाहाय",
+   "iast": "Viśvasahāya",
+   "devanagari": "विश्वसहाय",
    "variants": [
     "Vishvasaha",
     "Visvasahaya",
     "Vishwasahaya",
-    "Viśvasāhāya",
+    "Viśvasahāya",
     "VISHVASAHAAYA"
    ],
    "match": "found",
@@ -13246,13 +13188,12 @@
    "overridden": true,
    "spelling_site": "VAJRARUUPAAYA",
    "spelling_common": "Vajrarupaya",
-   "spelling_simple": "Vajararupaya",
-   "iast": "Vajararūpāya",
-   "devanagari": "वजररूपाय",
+   "spelling_simple": "Vajrarupaya",
+   "iast": "Vajrarūpāya",
+   "devanagari": "वज्ररूपाय",
    "variants": [
     "Vajrarupa",
-    "Vajararupaya",
-    "Vajararūpāya",
+    "Vajrarūpāya",
     "VAJRARUUPAAYA"
    ],
    "match": "found",
@@ -13783,15 +13724,13 @@
   },
   {
    "number": 723,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "VITAMASE",
    "spelling_common": "Vitamase",
    "spelling_simple": "Vitamase",
-   "iast": "Vitāmase",
-   "devanagari": "वितामसे",
-   "variants": [
-    "Vitāmase"
-   ],
+   "iast": "Vitamase",
+   "devanagari": "वितमसे",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is completely free from all darkness, ignorance, and impurity.",
@@ -13837,15 +13776,14 @@
    "overridden": true,
    "spelling_site": "VISHVARUUPAAYA",
    "spelling_common": "Vishvarupaya",
-   "spelling_simple": "Visva Rupaya",
-   "iast": "Viśva Rūpāya",
-   "devanagari": "विश्व रूपाय",
+   "spelling_simple": "Visvarupaya",
+   "iast": "Viśvarūpāya",
+   "devanagari": "विश्वरूपाय",
    "variants": [
     "Vishvarupa",
-    "Visva Rupaya",
-    "Vishwa Rupaya",
-    "Vishva Rupaya",
-    "Viśva Rūpāya",
+    "Visvarupaya",
+    "Vishwarupaya",
+    "Viśvarūpāya",
     "VISHVARUUPAAYA"
    ],
    "match": "found",
@@ -14250,13 +14188,12 @@
    "overridden": true,
    "spelling_site": "RAASHAYE",
    "spelling_common": "Rashaye",
-   "spelling_simple": "Rasibhyo",
-   "iast": "Rāśibhyo",
-   "devanagari": "राशिभ्यो",
+   "spelling_simple": "Rasaye",
+   "iast": "Rāśaye",
+   "devanagari": "राशये",
    "variants": [
-    "Rasibhyo",
-    "Rashibhyo",
-    "Rāśibhyo",
+    "Rasaye",
+    "Rāśaye",
     "RAASHAYE"
    ],
    "match": "found",
@@ -14324,16 +14261,16 @@
   },
   {
    "number": 751,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "IISHAANANILAYAAYA",
    "spelling_common": "Ishananilayaya",
    "spelling_simple": "Isananilayaya",
-   "iast": "Īśānānilayāya",
-   "devanagari": "ईशानानिलयाय",
+   "iast": "Īśānanilayāya",
+   "devanagari": "ईशाननिलयाय",
    "variants": [
     "Ishananilaya",
     "Isananilayaya",
-    "Īśānānilayāya",
+    "Īśānanilayāya",
     "IISHAANANILAYAAYA"
    ],
    "match": "found",
@@ -14398,12 +14335,11 @@
    "overridden": true,
    "spelling_site": "SUNIITAYE",
    "spelling_common": "Sunitaye",
-   "spelling_simple": "Suniti",
-   "iast": "Sunīti",
-   "devanagari": "सुनीति",
+   "spelling_simple": "Sunitaye",
+   "iast": "Sunītaye",
+   "devanagari": "सुनीतये",
    "variants": [
-    "Suniti",
-    "Sunīti",
+    "Sunītaye",
     "SUNIITAYE"
    ],
    "match": "missing",
@@ -14456,22 +14392,24 @@
   },
   {
    "number": 758,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SOMETARAAYA",
-   "spelling_common": "Somataraya",
-   "spelling_simple": "Somataraya",
-   "iast": "Somatārāya",
-   "devanagari": "सोमताराय",
+   "spelling_common": "Sometaraya",
+   "spelling_simple": "Sometaraya",
+   "iast": "Sometarāya",
+   "devanagari": "सोमेतराय",
    "variants": [
-    "Somatara",
-    "Somatārāya",
+    "Sometara",
+    "Sometarāya",
     "SOMETARAAYA"
    ],
-   "match": "found",
-   "flags": [],
+   "match": "missing",
+   "flags": [
+    "no-text-match"
+   ],
    "meaning": "Salutations to the one who is different from the moon, or is the supreme reality beyond the mind.",
-   "slug": "somataraya",
-   "page_slug": "somataraya"
+   "slug": "sometaraya",
+   "page_slug": "sometaraya"
   },
   {
    "number": 759,
@@ -14535,12 +14473,11 @@
    "overridden": true,
    "spelling_site": "SUKIIRTAYE",
    "spelling_common": "Sukirtaye",
-   "spelling_simple": "Sukritaye",
-   "iast": "Sukrītaye",
-   "devanagari": "सुक्रीतये",
+   "spelling_simple": "Sukirtaye",
+   "iast": "Sukīrtaye",
+   "devanagari": "सुकीर्तये",
    "variants": [
-    "Sukritaye",
-    "Sukrītaye",
+    "Sukīrtaye",
     "SUKIIRTAYE"
    ],
    "match": "found",
@@ -15006,15 +14943,13 @@
   },
   {
    "number": 787,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "VASAVE",
    "spelling_common": "Vasave",
    "spelling_simple": "Vasave",
-   "iast": "Vāsave",
-   "devanagari": "वासवे",
-   "variants": [
-    "Vāsave"
-   ],
+   "iast": "Vasave",
+   "devanagari": "वसवे",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is the embodiment of goodness, radiance, and wealth.",
@@ -15098,12 +15033,11 @@
    "overridden": true,
    "spelling_site": "SARVAADAYE",
    "spelling_common": "Sarvadaye",
-   "spelling_simple": "Sarvadi",
-   "iast": "Sarvādi",
-   "devanagari": "सर्वादि",
+   "spelling_simple": "Sarvadaye",
+   "iast": "Sarvādaye",
+   "devanagari": "सर्वादये",
    "variants": [
-    "Sarvadi",
-    "Sarvādi",
+    "Sarvādaye",
     "SARVAADAYE"
    ],
    "match": "missing",
@@ -15326,16 +15260,15 @@
   },
   {
    "number": 804,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SANGGRAAMAAYA",
    "spelling_common": "Sangramaya",
-   "spelling_simple": "Samgramaya",
-   "iast": "Saṃgrāmaya",
-   "devanagari": "संग्रामय",
+   "spelling_simple": "Sangramaya",
+   "iast": "Saṅgrāmāya",
+   "devanagari": "सङ्ग्रामाय",
    "variants": [
     "Sangrama",
-    "Samgramaya",
-    "Saṃgrāmaya",
+    "Saṅgrāmāya",
     "SANGGRAAMAAYA"
    ],
    "match": "found",
@@ -15349,14 +15282,12 @@
    "overridden": true,
    "spelling_site": "SANGGAMAAYA",
    "spelling_common": "Sangamaya",
-   "spelling_simple": "Samggamaya",
-   "iast": "Saṃggamāya",
-   "devanagari": "संग्गमाय",
+   "spelling_simple": "Sangamaya",
+   "iast": "Saṅgamāya",
+   "devanagari": "सङ्गमाय",
    "variants": [
     "Sangama",
-    "Samggamaya",
-    "Sanggamaya",
-    "Saṃggamāya",
+    "Saṅgamāya",
     "SANGGAMAAYA"
    ],
    "match": "found",
@@ -15777,15 +15708,15 @@
   },
   {
    "number": 827,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SAPTAGANAAYA",
    "spelling_common": "Saptaganaya",
    "spelling_simple": "Saptaganaya",
-   "iast": "Saptaganāya",
-   "devanagari": "सप्तगनाय",
+   "iast": "Saptagaṇāya",
+   "devanagari": "सप्तगणाय",
    "variants": [
     "Saptagana",
-    "Saptaganāya",
+    "Saptagaṇāya",
     "SAPTAGANAAYA"
    ],
    "match": "found",
@@ -15872,14 +15803,14 @@
    "overridden": true,
    "spelling_site": "SHADVIMSHAAYA",
    "spelling_common": "Shadvimshaya",
-   "spelling_simple": "Sadvimsayaya",
-   "iast": "Ṣaḍviṃśāyāya",
-   "devanagari": "षड्विंशायाय",
+   "spelling_simple": "Sadvimsaya",
+   "iast": "Ṣaḍviṃśāya",
+   "devanagari": "षड्विंशाय",
    "variants": [
     "Shadvimsha",
-    "Sadvimsayaya",
-    "Shadvinshayaya",
-    "Ṣaḍviṃśāyāya",
+    "Sadvimsaya",
+    "Shadvinshaya",
+    "Ṣaḍviṃśāya",
     "SHADVIMSHAAYA"
    ],
    "match": "found",
@@ -15909,14 +15840,14 @@
   },
   {
    "number": 834,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SVARAAJE",
    "spelling_common": "Svaraje",
    "spelling_simple": "Svaraje",
-   "iast": "Svārāje",
-   "devanagari": "स्वाराजे",
+   "iast": "Svarāje",
+   "devanagari": "स्वराजे",
    "variants": [
-    "Svārāje",
+    "Svarāje",
     "SVARAAJE"
    ],
    "match": "found",
@@ -16007,14 +15938,13 @@
    "overridden": true,
    "spelling_site": "SHUBHODAYAAYA",
    "spelling_common": "Shubhodayaya",
-   "spelling_simple": "Subhotyavaya",
-   "iast": "Śubhoṭyāvāya",
-   "devanagari": "शुभोट्यावाय",
+   "spelling_simple": "Subhodayaya",
+   "iast": "Śubhodayāya",
+   "devanagari": "शुभोदयाय",
    "variants": [
     "Shubhodaya",
-    "Subhotyavaya",
-    "Shubhotyavaya",
-    "Śubhoṭyāvāya",
+    "Subhodayaya",
+    "Śubhodayāya",
     "SHUBHODAYAAYA"
    ],
    "match": "found",
@@ -16100,15 +16030,15 @@
   },
   {
    "number": 844,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SADASANMAYAAYA",
    "spelling_common": "Sadasanmayaya",
    "spelling_simple": "Sadasanmayaya",
-   "iast": "Sadāsanmayāya",
-   "devanagari": "सदासन्मयाय",
+   "iast": "Sadasanmayāya",
+   "devanagari": "सदसन्मयाय",
    "variants": [
     "Sadasanmaya",
-    "Sadāsanmayāya",
+    "Sadasanmayāya",
     "SADASANMAYAAYA"
    ],
    "match": "found",
@@ -16178,21 +16108,22 @@
   },
   {
    "number": 848,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "PRAAMSHAVE",
-   "spelling_common": "Pranshave",
+   "spelling_common": "Pramshave",
    "spelling_simple": "Pramsave",
    "iast": "Prāṃśave",
    "devanagari": "प्रांशवे",
    "variants": [
     "Pramsave",
+    "Pranshave",
     "Prāṃśave",
     "PRAAMSHAVE"
    ],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is of a tall, imposing, and magnificent stature.",
-   "slug": "pranshave",
+   "slug": "pramshave",
    "page_slug": "pramshave"
   },
   {
@@ -16350,15 +16281,15 @@
   },
   {
    "number": 857,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SUKHAANILAAYA",
    "spelling_common": "Sukhanilaya",
    "spelling_simple": "Sukhanilaya",
-   "iast": "Sukhāniḷāyā",
-   "devanagari": "सुखानिळाया",
+   "iast": "Sukhānilāya",
+   "devanagari": "सुखानिलाय",
    "variants": [
     "Sukhanila",
-    "Sukhāniḷāyā",
+    "Sukhānilāya",
     "SUKHAANILAAYA"
    ],
    "match": "found",
@@ -16406,14 +16337,13 @@
    "overridden": true,
    "spelling_site": "SHISHIRAATMAKAAYA",
    "spelling_common": "Shishiratmakaya",
-   "spelling_simple": "Sisiraatmakaya",
-   "iast": "Śiśiraātmakāya",
-   "devanagari": "शिशिरआत्मकाय",
+   "spelling_simple": "Sisiratmakaya",
+   "iast": "Śiśirātmakāya",
+   "devanagari": "शिशिरात्मकाय",
    "variants": [
     "Shishiratmaka",
-    "Sisiraatmakaya",
-    "Shishiraatmakaya",
-    "Śiśiraātmakāya",
+    "Sisiratmakaya",
+    "Śiśirātmakāya",
     "SHISHIRAATMAKAAYA"
    ],
    "match": "missing",
@@ -16485,16 +16415,16 @@
   },
   {
    "number": 864,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SHIVAALAYAAYA",
    "spelling_common": "Shivalayaya",
    "spelling_simple": "Sivalayaya",
-   "iast": "Śivālayayā",
-   "devanagari": "शिवालयया",
+   "iast": "Śivālayāya",
+   "devanagari": "शिवालयाय",
    "variants": [
     "Shivalaya",
     "Sivalayaya",
-    "Śivālayayā",
+    "Śivālayāya",
     "SHIVAALAYAAYA"
    ],
    "match": "found",
@@ -16639,38 +16569,36 @@
   },
   {
    "number": 872,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SURASEVYAAMSHAAYA",
-   "spelling_common": "Surasevyamanshaya",
-   "spelling_simple": "Surasevyamamsaya",
-   "iast": "Surasevyamaṃśāya",
-   "devanagari": "सुरसेव्यमंशाय",
+   "spelling_common": "Surasevyamshaya",
+   "spelling_simple": "Surasevyamsaya",
+   "iast": "Surasevyāṃśāya",
+   "devanagari": "सुरसेव्यांशाय",
    "variants": [
-    "Surasevyamansha",
-    "Surasevyamamsaya",
-    "Surasevyamaṃśāya",
+    "Surasevyamsha",
+    "Surasevyamsaya",
+    "Surasevyanshaya",
+    "Surasevyāṃśāya",
     "SURASEVYAAMSHAAYA"
    ],
-   "match": "missing",
-   "flags": [
-    "no-text-match"
-   ],
+   "match": "found",
+   "flags": [],
    "meaning": "Salutations to the one who has a part that is worshipped by all the divine gods.",
-   "slug": "surasevyamanshaya",
-   "page_slug": "surasevyamanshaya"
+   "slug": "surasevyamshaya",
+   "page_slug": "surasevyamshaya"
   },
   {
    "number": 873,
    "overridden": true,
    "spelling_site": "SARVADEVOTTAMOTTAMAAYA",
    "spelling_common": "Sarvadevottamottamaya",
-   "spelling_simple": "Sarvadevottamattamaya",
-   "iast": "Sarvadevottamattamāya",
-   "devanagari": "सर्वदेवोत्तमत्तमाय",
+   "spelling_simple": "Sarvadevottamottamaya",
+   "iast": "Sarvadevottamottamāya",
+   "devanagari": "सर्वदेवोत्तमोत्तमाय",
    "variants": [
     "Sarvadevottamottama",
-    "Sarvadevottamattamaya",
-    "Sarvadevottamattamāya",
+    "Sarvadevottamottamāya",
     "SARVADEVOTTAMOTTAMAAYA"
    ],
    "match": "missing",
@@ -16683,16 +16611,16 @@
   },
   {
    "number": 874,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SHIVADHYAANARATAAYA",
    "spelling_common": "Shivadhyanarataya",
    "spelling_simple": "Sivadhyanarataya",
-   "iast": "Śivādhyānaratāya",
-   "devanagari": "शिवाध्यानरताय",
+   "iast": "Śivadhyānaratāya",
+   "devanagari": "शिवध्यानरताय",
    "variants": [
     "Shivadhyanarata",
     "Sivadhyanarataya",
-    "Śivādhyānaratāya",
+    "Śivadhyānaratāya",
     "SHIVADHYAANARATAAYA"
    ],
    "match": "found",
@@ -16760,16 +16688,16 @@
   },
   {
    "number": 878,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SHMASHAANANILAYAAYA",
    "spelling_common": "Shmashananilayaya",
    "spelling_simple": "Smasananilayaya",
-   "iast": "Śmaśānanilāyāya",
-   "devanagari": "श्मशाननिलायाय",
+   "iast": "Śmaśānanilayāya",
+   "devanagari": "श्मशाननिलयाय",
    "variants": [
     "Shmashananilaya",
     "Smasananilayaya",
-    "Śmaśānanilāyāya",
+    "Śmaśānanilayāya",
     "SHMASHAANANILAYAAYA"
    ],
    "match": "missing",
@@ -16840,13 +16768,12 @@
    "overridden": true,
    "spelling_site": "SUVISHTAPINE",
    "spelling_common": "Suvishtapine",
-   "spelling_simple": "Suvisthapine",
-   "iast": "Suviṣṭhapine",
-   "devanagari": "सुविष्ठपिने",
+   "spelling_simple": "Suvistapine",
+   "iast": "Suviṣṭapine",
+   "devanagari": "सुविष्टपिने",
    "variants": [
-    "Suvisthapine",
-    "Suvishthapine",
-    "Suviṣṭhapine"
+    "Suvistapine",
+    "Suviṣṭapine"
    ],
    "match": "found",
    "flags": [],
@@ -17243,14 +17170,13 @@
    "overridden": true,
    "spelling_site": "SHIVAARAMBHAAYA",
    "spelling_common": "Shivarambhaya",
-   "spelling_simple": "Sivayambhyaya",
-   "iast": "Śivāyaṃbhyāya",
-   "devanagari": "शिवायंभ्याय",
+   "spelling_simple": "Sivarambhaya",
+   "iast": "Śivārambhāya",
+   "devanagari": "शिवारम्भाय",
    "variants": [
     "Shivarambha",
-    "Sivayambhyaya",
-    "Shivayambhyaya",
-    "Śivāyaṃbhyāya",
+    "Sivarambhaya",
+    "Śivārambhāya",
     "SHIVAARAMBHAAYA"
    ],
    "match": "found",
@@ -17435,15 +17361,13 @@
   },
   {
    "number": 913,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SAPTAYE",
    "spelling_common": "Saptaye",
    "spelling_simple": "Saptaye",
-   "iast": "Saptāye",
-   "devanagari": "सप्ताये",
-   "variants": [
-    "Saptāye"
-   ],
+   "iast": "Saptaye",
+   "devanagari": "सप्तये",
+   "variants": [],
    "match": "found",
    "flags": [],
    "meaning": "Salutations to the one who is the divine, swift horse, or the number seven.",
@@ -17476,13 +17400,12 @@
    "overridden": true,
    "spelling_site": "SAMHAARAKAARANAAYA",
    "spelling_common": "Samharakaranaya",
-   "spelling_simple": "Samharakakaranaya",
-   "iast": "Saṃhārakakāraṇāya",
-   "devanagari": "संहारककारणाय",
+   "spelling_simple": "Samharakaranaya",
+   "iast": "Saṃhārakāraṇāya",
+   "devanagari": "संहारकारणाय",
    "variants": [
     "Samharakarana",
-    "Samharakakaranaya",
-    "Saṃhārakakāraṇāya",
+    "Saṃhārakāraṇāya",
     "SAMHAARAKAARANAAYA"
    ],
    "match": "found",
@@ -17802,13 +17725,12 @@
    "overridden": true,
    "spelling_site": "STAVYAAYA",
    "spelling_common": "Stavyaya",
-   "spelling_simple": "Styavaya",
-   "iast": "Styavāya",
-   "devanagari": "स्त्यवाय",
+   "spelling_simple": "Stavyaya",
+   "iast": "Stavyāya",
+   "devanagari": "स्तव्याय",
    "variants": [
     "Stavya",
-    "Styavaya",
-    "Styavāya",
+    "Stavyāya",
     "STAVYAAYA"
    ],
    "match": "found",
@@ -17912,15 +17834,15 @@
   },
   {
    "number": 938,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "RAAJNE",
    "spelling_common": "Rajne",
    "spelling_simple": "Rajne",
-   "iast": "Rājne",
-   "devanagari": "राज्ने",
+   "iast": "Rājñe",
+   "devanagari": "राज्ञे",
    "variants": [
     "Ragye",
-    "Rājne",
+    "Rājñe",
     "RAAJNE"
    ],
    "match": "found",
@@ -17934,13 +17856,12 @@
    "overridden": true,
    "spelling_site": "VASHAT",
    "spelling_common": "Vashat",
-   "spelling_simple": "Vasata",
-   "iast": "Vaṣaṭa",
-   "devanagari": "वषट",
+   "spelling_simple": "Vasat",
+   "iast": "Vaṣaṭ",
+   "devanagari": "वषट्",
    "variants": [
-    "Vasata",
-    "Vashata",
-    "Vaṣaṭa"
+    "Vasat",
+    "Vaṣaṭ"
    ],
    "match": "found",
    "flags": [],
@@ -18162,18 +18083,15 @@
    "overridden": true,
    "spelling_site": "VASVASHTASVARNAKRITE",
    "spelling_common": "Vasvashtasvarnakrite",
-   "spelling_simple": "Vasavastasvarnakrte",
-   "iast": "Vasavaṣṭasvarṇakṛte",
-   "devanagari": "वसवष्टस्वर्णकृते",
+   "spelling_simple": "Vasvastasvarnakrte",
+   "iast": "Vasvaṣṭasvarṇakṛte",
+   "devanagari": "वस्वष्टस्वर्णकृते",
    "variants": [
-    "Vasavastasvarnakrte",
-    "Vasavashtasvarnakrite",
-    "Vasavaṣṭasvarṇakṛte"
+    "Vasvastasvarnakrte",
+    "Vasvaṣṭasvarṇakṛte"
    ],
-   "match": "missing",
-   "flags": [
-    "no-text-match"
-   ],
+   "match": "found",
+   "flags": [],
    "meaning": "Salutations to the one who creates the eight forms of wealth (Vasus) and gold.",
    "slug": "vasvashtasvarnakrite",
    "page_slug": "vasvashtasvarnakrite"
@@ -18352,13 +18270,12 @@
    "overridden": true,
    "spelling_site": "PAADUKAASIDDHIDAAYA",
    "spelling_common": "Padukasiddhidaya",
-   "spelling_simple": "Padukasiddhidayaya",
-   "iast": "Pādukāsiddhidayāya",
-   "devanagari": "पादुकासिद्धिदयाय",
+   "spelling_simple": "Padukasiddhidaya",
+   "iast": "Pādukāsiddhidāya",
+   "devanagari": "पादुकासिद्धिदाय",
    "variants": [
     "Padukasiddhida",
-    "Padukasiddhidayaya",
-    "Pādukāsiddhidayāya",
+    "Pādukāsiddhidāya",
     "PAADUKAASIDDHIDAAYA"
    ],
    "match": "found",
@@ -18430,12 +18347,11 @@
    "overridden": true,
    "spelling_site": "MAHAASIDDHAYE",
    "spelling_common": "Mahasiddhaye",
-   "spelling_simple": "Mahasaddhaye",
-   "iast": "Mahāsaddhaye",
-   "devanagari": "महासद्धये",
+   "spelling_simple": "Mahasiddhaye",
+   "iast": "Mahāsiddhaye",
+   "devanagari": "महासिद्धये",
    "variants": [
-    "Mahasaddhaye",
-    "Mahāsaddhaye",
+    "Mahāsiddhaye",
     "MAHAASIDDHAYE"
    ],
    "match": "found",
@@ -18563,13 +18479,12 @@
    "overridden": true,
    "spelling_site": "KAALAAGNIRUDRASHRIYE",
    "spelling_common": "Kalagnirudrashriye",
-   "spelling_simple": "Kalagnirudrasriyai",
-   "iast": "Kālāgnirudraśriyai",
-   "devanagari": "कालाग्निरुद्रश्रियै",
+   "spelling_simple": "Kalagnirudrasriye",
+   "iast": "Kālāgnirudraśriye",
+   "devanagari": "कालाग्निरुद्रश्रिये",
    "variants": [
-    "Kalagnirudrasriyai",
-    "Kalagnirudrashriyai",
-    "Kālāgnirudraśriyai",
+    "Kalagnirudrasriye",
+    "Kālāgnirudraśriye",
     "KAALAAGNIRUDRASHRIYE"
    ],
    "match": "found",
@@ -18600,15 +18515,15 @@
   },
   {
    "number": 974,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "KAALAMAALAAYA",
    "spelling_common": "Kalamalaya",
    "spelling_simple": "Kalamalaya",
-   "iast": "Kālamālaya",
-   "devanagari": "कालमालय",
+   "iast": "Kālamālāya",
+   "devanagari": "कालमालाय",
    "variants": [
     "Kalamala",
-    "Kālamālaya",
+    "Kālamālāya",
     "KAALAMAALAAYA"
    ],
    "match": "found",
@@ -18876,15 +18791,15 @@
   },
   {
    "number": 988,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SHRIISVARUUPAAKRITAYE",
    "spelling_common": "Shrisvarupakritaye",
    "spelling_simple": "Srisvarupakrtaye",
-   "iast": "Śrīsvarūpakṛtaye",
-   "devanagari": "श्रीस्वरूपकृतये",
+   "iast": "Śrīsvarūpākṛtaye",
+   "devanagari": "श्रीस्वरूपाकृतये",
    "variants": [
     "Srisvarupakrtaye",
-    "Śrīsvarūpakṛtaye",
+    "Śrīsvarūpākṛtaye",
     "SHRIISVARUUPAAKRITAYE"
    ],
    "match": "missing",
@@ -18916,16 +18831,16 @@
   },
   {
    "number": 990,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SHRIIHARAAYA",
    "spelling_common": "Shriharaya",
    "spelling_simple": "Sriharaya",
-   "iast": "Śrīhārāya",
-   "devanagari": "श्रीहाराय",
+   "iast": "Śrīharāya",
+   "devanagari": "श्रीहराय",
    "variants": [
     "Shrihara",
     "Sriharaya",
-    "Śrīhārāya",
+    "Śrīharāya",
     "SHRIIHARAAYA"
    ],
    "match": "found",
@@ -18936,16 +18851,16 @@
   },
   {
    "number": 991,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SHRIIMUKHAAYA",
    "spelling_common": "Shrimukhaya",
    "spelling_simple": "Srimukhaya",
-   "iast": "Śrīmūkhāya",
-   "devanagari": "श्रीमूखाय",
+   "iast": "Śrīmukhāya",
+   "devanagari": "श्रीमुखाय",
    "variants": [
     "Shrimukha",
     "Srimukhaya",
-    "Śrīmūkhāya",
+    "Śrīmukhāya",
     "SHRIIMUKHAAYA"
    ],
    "match": "found",
@@ -19016,16 +18931,16 @@
   },
   {
    "number": 995,
-   "overridden": false,
+   "overridden": true,
    "spelling_site": "SHRIINIVAASAAYA",
    "spelling_common": "Shrinivasaya",
    "spelling_simple": "Srinivasaya",
-   "iast": "Śrīnivāsaya",
-   "devanagari": "श्रीनिवासय",
+   "iast": "Śrīnivāsāya",
+   "devanagari": "श्रीनिवासाय",
    "variants": [
     "Shrinivasa",
     "Srinivasaya",
-    "Śrīnivāsaya",
+    "Śrīnivāsāya",
     "SHRIINIVAASAAYA"
    ],
    "match": "found",
@@ -19394,12 +19309,11 @@
    ],
    "spelling_common": "Bhirave",
    "spelling_site": "BHIIRAVE",
-   "spelling_simple": "Bhirove",
-   "iast": "Bhīrove",
-   "devanagari": "भीरोवे",
+   "spelling_simple": "Bhirave",
+   "iast": "Bhīrave",
+   "devanagari": "भीरवे",
    "variants": [
-    "Bhirove",
-    "Bhīrove",
+    "Bhīrave",
     "BHIIRAVE"
    ],
    "meaning": "Salutations to the one who is formidable and inspires awe."
@@ -19447,13 +19361,12 @@
    ],
    "spelling_common": "Vibhutidaya",
    "spelling_site": "VIBHUUTIDAAYA",
-   "spelling_simple": "Vibhutidayaya",
-   "iast": "Vibhūtidāyāya",
-   "devanagari": "विभूतिदायाय",
+   "spelling_simple": "Vibhutidaya",
+   "iast": "Vibhūtidāya",
+   "devanagari": "विभूतिदाय",
    "variants": [
     "Vibhutida",
-    "Vibhutidayaya",
-    "Vibhūtidāyāya",
+    "Vibhūtidāya",
     "VIBHUUTIDAAYA"
    ],
    "meaning": "Salutations to the bestower of divine powers, prosperity, and sacred ash."
@@ -19621,11 +19534,9 @@
    "spelling_common": "Rathine",
    "spelling_site": "RATHINE",
    "spelling_simple": "Rathine",
-   "iast": "Rathiṇe",
-   "devanagari": "रथिणे",
-   "variants": [
-    "Rathiṇe"
-   ],
+   "iast": "Rathine",
+   "devanagari": "रथिने",
+   "variants": [],
    "meaning": "Salutations to the one who rides a chariot, symbolizing a master of his journey."
   },
   {
@@ -19726,13 +19637,12 @@
    ],
    "spelling_common": "Bhringiritine",
    "spelling_site": "BHRINGGIRITINE",
-   "spelling_simple": "Bhrmgagiritine",
-   "iast": "Bhṛṃgagiriṭīne",
-   "devanagari": "भृंगगिरिटीने",
+   "spelling_simple": "Bhrngiritine",
+   "iast": "Bhṛṅgiriṭine",
+   "devanagari": "भृङ्गिरिटिने",
    "variants": [
-    "Bhrmgagiritine",
-    "Bhringagiritine",
-    "Bhṛṃgagiriṭīne",
+    "Bhrngiritine",
+    "Bhṛṅgiriṭine",
     "BHRINGGIRITINE"
    ],
    "meaning": "Salutations to the one who is accompanied by the devoted sage Bhringi."
@@ -19872,10 +19782,10 @@
    "spelling_common": "Bhutimate",
    "spelling_site": "BHUUTIMATE",
    "spelling_simple": "Bhutimate",
-   "iast": "Bhūtimāte",
-   "devanagari": "भूतिमाते",
+   "iast": "Bhūtimate",
+   "devanagari": "भूतिमते",
    "variants": [
-    "Bhūtimāte",
+    "Bhūtimate",
     "BHUUTIMATE"
    ],
    "meaning": "Salutations to the one who possesses immense divine powers and prosperity."
@@ -19945,15 +19855,14 @@
    ],
    "spelling_common": "Vishvagarbhaya",
    "spelling_site": "VISHVAGARBHAAYA",
-   "spelling_simple": "Visvagarbhyaya",
-   "iast": "Viśvagarbhyāya",
-   "devanagari": "विश्वगर्भ्याय",
+   "spelling_simple": "Visvagarbhaya",
+   "iast": "Viśvagarbhāya",
+   "devanagari": "विश्वगर्भाय",
    "variants": [
     "Vishvagarbha",
-    "Visvagarbhyaya",
-    "Vishwagarbhyaya",
-    "Vishvagarbhyaya",
-    "Viśvagarbhyāya",
+    "Visvagarbhaya",
+    "Vishwagarbhaya",
+    "Viśvagarbhāya",
     "VISHVAGARBHAAYA"
    ],
    "meaning": "Salutations to the one who contains the entire universe within his being."
@@ -19981,11 +19890,9 @@
    "spelling_common": "Abhuve",
    "spelling_site": "ABHUVE",
    "spelling_simple": "Abhuve",
-   "iast": "Abhūve",
-   "devanagari": "अभूवे",
-   "variants": [
-    "Abhūve"
-   ],
+   "iast": "Abhuve",
+   "devanagari": "अभुवे",
+   "variants": [],
    "meaning": "Salutations to the one who is unborn, transcending all existence."
   },
   {
@@ -20333,12 +20240,12 @@
    "spelling_common": "Kshobhanaya",
    "spelling_site": "KSHOBHANAAYA",
    "spelling_simple": "Ksobhanaya",
-   "iast": "Kṣobhanāya",
-   "devanagari": "क्षोभनाय",
+   "iast": "Kṣobhaṇāya",
+   "devanagari": "क्षोभणाय",
    "variants": [
     "Kshobhana",
     "Ksobhanaya",
-    "Kṣobhanāya",
+    "Kṣobhaṇāya",
     "KSHOBHANAAYA"
    ],
    "meaning": "Salutations to the one who causes agitation, shaking beings out of ignorance and inertia."
@@ -20405,13 +20312,12 @@
    ],
    "spelling_common": "Namanaya",
    "spelling_site": "NAMANAAYA",
-   "spelling_simple": "Namanyaya",
-   "iast": "Namanyāya",
-   "devanagari": "नमन्याय",
+   "spelling_simple": "Namanaya",
+   "iast": "Namanāya",
+   "devanagari": "नमनाय",
    "variants": [
     "Namana",
-    "Namanyaya",
-    "Namanyāya",
+    "Namanāya",
     "NAMANAAYA"
    ],
    "meaning": "Salutations to the one who is worthy of all reverence and to whom all must bow."
@@ -20427,11 +20333,11 @@
    "spelling_common": "Vashine",
    "spelling_site": "VASHINE",
    "spelling_simple": "Vasine",
-   "iast": "Vaśīne",
-   "devanagari": "वशीने",
+   "iast": "Vaśine",
+   "devanagari": "वशिने",
    "variants": [
     "Vasine",
-    "Vaśīne"
+    "Vaśine"
    ],
    "meaning": "Salutations to the one who has everyone and everything under his control."
   },
@@ -20520,12 +20426,12 @@
    "spelling_common": "Ksharaya",
    "spelling_site": "KSHARAAYA",
    "spelling_simple": "Ksaraya",
-   "iast": "Kṣārāya",
-   "devanagari": "क्षाराय",
+   "iast": "Kṣarāya",
+   "devanagari": "क्षराय",
    "variants": [
     "Kshara",
     "Ksaraya",
-    "Kṣārāya",
+    "Kṣarāya",
     "KSHARAAYA"
    ],
    "meaning": "Salutations to the one who is the perishable form of all things, yet also the imperishable reality."
@@ -20577,11 +20483,11 @@
    "spelling_common": "Kalakashthayai",
    "spelling_site": "KALAAKAASHTHAAYAI",
    "spelling_simple": "Kalakasthayai",
-   "iast": "Kālākāṣṭhayai",
-   "devanagari": "कालाकाष्ठयै",
+   "iast": "Kalākāṣṭhāyai",
+   "devanagari": "कलाकाष्ठायै",
    "variants": [
     "Kalakasthayai",
-    "Kālākāṣṭhayai",
+    "Kalākāṣṭhāyai",
     "KALAAKAASHTHAAYAI"
    ],
    "meaning": "Salutations to the one who is the ultimate limit and the smallest unit of time."
@@ -20736,12 +20642,12 @@
    "spelling_common": "Kamashasanaya",
    "spelling_site": "KAAMASHAASANAAYA",
    "spelling_simple": "Kamasasanaya",
-   "iast": "Kāmāśāsanāya",
-   "devanagari": "कामाशासनाय",
+   "iast": "Kāmaśāsanāya",
+   "devanagari": "कामशासनाय",
    "variants": [
     "Kamashasana",
     "Kamasasanaya",
-    "Kāmāśāsanāya",
+    "Kāmaśāsanāya",
     "KAAMASHAASANAAYA"
    ],
    "meaning": "Salutations to the one who is the chastiser and absolute ruler of desire (Kama)."
@@ -20803,13 +20709,10 @@
    ],
    "spelling_common": "Kapaye",
    "spelling_site": "KAPAYE",
-   "spelling_simple": "Kapae",
-   "iast": "Kapāe",
-   "devanagari": "कपाए",
-   "variants": [
-    "Kapae",
-    "Kapāe"
-   ],
+   "spelling_simple": "Kapaye",
+   "iast": "Kapaye",
+   "devanagari": "कपये",
+   "variants": [],
    "meaning": "Salutations to the one who is the chief, or is reddish-brown in color like an ape."
   },
   {
@@ -20946,12 +20849,11 @@
    ],
    "spelling_common": "Kalpadaye",
    "spelling_site": "KALPAADAYE",
-   "spelling_simple": "Kalpadye",
-   "iast": "Kalpādye",
-   "devanagari": "कल्पाद्ये",
+   "spelling_simple": "Kalpadaye",
+   "iast": "Kalpādaye",
+   "devanagari": "कल्पादये",
    "variants": [
-    "Kalpadye",
-    "Kalpādye",
+    "Kalpādaye",
     "KALPAADAYE"
    ],
    "meaning": "Salutations to the one who is the very beginning of every cosmic cycle."
@@ -20984,11 +20886,11 @@
    "spelling_common": "Kamandaludharaya",
    "spelling_site": "KAMANDALUDHARAAYA",
    "spelling_simple": "Kamandaludharaya",
-   "iast": "Kamaṇḍaludhārāya",
-   "devanagari": "कमण्डलुधाराय",
+   "iast": "Kamaṇḍaludharāya",
+   "devanagari": "कमण्डलुधराय",
    "variants": [
     "Kamandaludhara",
-    "Kamaṇḍaludhārāya",
+    "Kamaṇḍaludharāya",
     "KAMANDALUDHARAAYA"
    ],
    "meaning": "Salutations to the one who carries a water pot (Kamandalu), symbolizing asceticism."
@@ -21032,14 +20934,13 @@
    ],
    "spelling_common": "Akalmashaya",
    "spelling_site": "AKALMASHAAYA",
-   "spelling_simple": "Akalamasaya",
-   "iast": "Akalamaṣāya",
-   "devanagari": "अकलमषाय",
+   "spelling_simple": "Akalmasaya",
+   "iast": "Akalmaṣāya",
+   "devanagari": "अकल्मषाय",
    "variants": [
     "Akalmasha",
-    "Akalamasaya",
-    "Akalamashaya",
-    "Akalamaṣāya",
+    "Akalmasaya",
+    "Akalmaṣāya",
     "AKALMASHAAYA"
    ],
    "meaning": "Salutations to the one who is absolutely pure, sinless, and without any stain or impurity."
@@ -21053,11 +20954,11 @@
    "spelling_common": "Karanaya",
    "spelling_site": "KARANAAYA",
    "spelling_simple": "Karanaya",
-   "iast": "Kāraṇāya",
-   "devanagari": "कारणाय",
+   "iast": "Karaṇāya",
+   "devanagari": "करणाय",
    "variants": [
     "Karana",
-    "Kāraṇāya",
+    "Karaṇāya",
     "KARANAAYA"
    ],
    "meaning": "Salutations to the one who is the ultimate instrument of all action and creation."
@@ -21214,13 +21115,13 @@
    ],
    "spelling_common": "Kaushikaya",
    "spelling_site": "KAUSHIKAAYA",
-   "spelling_simple": "Kausika",
-   "iast": "Kauśikā",
-   "devanagari": "कौशिका",
+   "spelling_simple": "Kausikaya",
+   "iast": "Kauśikāya",
+   "devanagari": "कौशिकाय",
    "variants": [
     "Kaushika",
-    "Kausika",
-    "Kauśikā",
+    "Kausikaya",
+    "Kauśikāya",
     "KAUSHIKAAYA"
    ],
    "meaning": "Salutations to the one who is associated with the sage Kushika or is encased in the five sheaths (koshas)."
@@ -21453,13 +21354,12 @@
    ],
    "spelling_common": "Kalajnanine",
    "spelling_site": "KAALAJNAANINE",
-   "spelling_simple": "Kalajnanaya",
-   "iast": "Kālajñānāya",
-   "devanagari": "कालज्ञानाय",
+   "spelling_simple": "Kalajnanine",
+   "iast": "Kālajñānine",
+   "devanagari": "कालज्ञानिने",
    "variants": [
-    "Kalajnanaya",
-    "Kalagyanaya",
-    "Kālajñānāya",
+    "Kalagyanine",
+    "Kālajñānine",
     "KAALAJNAANINE"
    ],
    "meaning": "Salutations to the one who possesses the perfect knowledge of time—past, present, and future."
@@ -21528,11 +21428,10 @@
    "spelling_common": "Kavachine",
    "spelling_site": "KAVACINE",
    "spelling_simple": "Kavacine",
-   "iast": "Kavacīne",
-   "devanagari": "कवचीने",
+   "iast": "Kavacine",
+   "devanagari": "कवचिने",
    "variants": [
-    "Kavacine",
-    "Kavacīne"
+    "Kavacine"
    ],
    "meaning": "Salutations to the one who is eternally clad in an impenetrable, divine suit of armor."
   },
@@ -21561,13 +21460,12 @@
    ],
    "spelling_common": "Karyakovidavikramaya",
    "spelling_site": "KAARYAKOVIDAVIKRAMAAYA",
-   "spelling_simple": "Karyakovidvikramaya",
-   "iast": "Kāryakovidvikramāya",
-   "devanagari": "कार्यकोविद्विक्रमाय",
+   "spelling_simple": "Karyakovidavikramaya",
+   "iast": "Kāryakovidavikramāya",
+   "devanagari": "कार्यकोविदविक्रमाय",
    "variants": [
     "Karyakovidavikrama",
-    "Karyakovidvikramaya",
-    "Kāryakovidvikramāya",
+    "Kāryakovidavikramāya",
     "KAARYAKOVIDAVIKRAMAAYA"
    ],
    "meaning": "Salutations to the one whose extraordinary valor is guided by his expertise in all actions."
@@ -21759,14 +21657,10 @@
    ],
    "spelling_common": "Goptre",
    "spelling_site": "GOPTRE",
-   "spelling_simple": "Goptr",
-   "iast": "Goptṛ",
-   "devanagari": "गोप्तृ",
-   "variants": [
-    "Goptr",
-    "Goptri",
-    "Goptṛ"
-   ],
+   "spelling_simple": "Goptre",
+   "iast": "Goptre",
+   "devanagari": "गोप्त्रे",
+   "variants": [],
    "meaning": "Salutations to the one who is the ultimate protector, guardian, and preserver of all creation."
   },
   {
@@ -22107,13 +22001,12 @@
    ],
    "spelling_common": "Gaganalayaya",
    "spelling_site": "GAGANAALAYAAYA",
-   "spelling_simple": "Gaganalayeya",
-   "iast": "Gaganālayeya",
-   "devanagari": "गगनालयेय",
+   "spelling_simple": "Gaganalayaya",
+   "iast": "Gaganālayāya",
+   "devanagari": "गगनालयाय",
    "variants": [
     "Gaganalaya",
-    "Gaganalayeya",
-    "Gaganālayeya",
+    "Gaganālayāya",
     "GAGANAALAYAAYA"
    ],
    "meaning": "Salutations to the one who has the vast, infinite sky as his eternal and sacred abode."
@@ -22702,11 +22595,11 @@
    "spelling_common": "Jitakalaya",
    "spelling_site": "JITAKAALAAYA",
    "spelling_simple": "Jitakalaya",
-   "iast": "Jitakālaya",
-   "devanagari": "जितकालय",
+   "iast": "Jitakālāya",
+   "devanagari": "जितकालाय",
    "variants": [
     "Jitakala",
-    "Jitakālaya",
+    "Jitakālāya",
     "JITAKAALAAYA"
    ],
    "meaning": "Salutations to the one who has triumphed over and conquered time itself."
@@ -22821,12 +22714,11 @@
    ],
    "spelling_common": "Janajanmadaye",
    "spelling_site": "JANAJANMAADAYE",
-   "spelling_simple": "Janajanmadye",
-   "iast": "Janajanmādye",
-   "devanagari": "जनजन्माद्ये",
+   "spelling_simple": "Janajanmadaye",
+   "iast": "Janajanmādaye",
+   "devanagari": "जनजन्मादये",
    "variants": [
-    "Janajanmadye",
-    "Janajanmādye",
+    "Janajanmādaye",
     "JANAJANMAADAYE"
    ],
    "meaning": "Salutations to the one who is the primordial origin of all beings and their births."
@@ -22840,10 +22732,11 @@
    "spelling_common": "Arjunaya",
    "spelling_site": "ARJUNAAYA",
    "spelling_simple": "Arjunaya",
-   "iast": "Arjunaya",
-   "devanagari": "अर्जुनय",
+   "iast": "Arjunāya",
+   "devanagari": "अर्जुनाय",
    "variants": [
     "Arjuna",
+    "Arjunāya",
     "ARJUNAAYA"
    ],
    "meaning": "Salutations to the one who is pure, white, and shining, like the hero Arjuna."
@@ -22985,15 +22878,14 @@
    ],
    "spelling_common": "Janeshvaraya",
    "spelling_site": "JANESHVARAAYA",
-   "spelling_simple": "Janesvara Aya",
-   "iast": "Janeśvara Āya",
-   "devanagari": "जनेश्वर आय",
+   "spelling_simple": "Janesvaraya",
+   "iast": "Janeśvarāya",
+   "devanagari": "जनेश्वराय",
    "variants": [
     "Janeshvara",
-    "Janesvara Aya",
-    "Janeshwara Aya",
-    "Janeshvara Aya",
-    "Janeśvara Āya",
+    "Janesvaraya",
+    "Janeshwaraya",
+    "Janeśvarāya",
     "JANESHVARAAYA"
    ],
    "meaning": "Salutations to the one who is the supreme ruler and God of all people."
@@ -23025,12 +22917,12 @@
    "spelling_common": "Tarkshyaya",
    "spelling_site": "TAARKSHYAAYA",
    "spelling_simple": "Tarksyaya",
-   "iast": "Tārkṣyaya",
-   "devanagari": "तार्क्ष्यय",
+   "iast": "Tārkṣyāya",
+   "devanagari": "तार्क्ष्याय",
    "variants": [
     "Tarkshya",
     "Tarksyaya",
-    "Tārkṣyaya",
+    "Tārkṣyāya",
     "TAARKSHYAAYA"
    ],
    "meaning": "Salutations to the one who is like the mythical bird Garuda, swift and powerful."
@@ -23062,10 +22954,11 @@
    "spelling_common": "Tantuvardhanaya",
    "spelling_site": "TANTUVARDHANAAYA",
    "spelling_simple": "Tantuvardhanaya",
-   "iast": "Tantuvardhanaya",
-   "devanagari": "तन्तुवर्धनय",
+   "iast": "Tantuvardhanāya",
+   "devanagari": "तन्तुवर्धनाय",
    "variants": [
     "Tantuvardhana",
+    "Tantuvardhanāya",
     "TANTUVARDHANAAYA"
    ],
    "meaning": "Salutations to the one who weaves and expands the intricate thread of the cosmos."
@@ -23147,11 +23040,11 @@
    "spelling_common": "Svatmanisamsthitaya",
    "spelling_site": "SVAATMANISAMSTHITAAYA",
    "spelling_simple": "Svatmanisamsthitaya",
-   "iast": "Svātmānisaṃsthitāya",
-   "devanagari": "स्वात्मानिसंस्थिताय",
+   "iast": "Svātmanisaṃsthitāya",
+   "devanagari": "स्वात्मनिसंस्थिताय",
    "variants": [
     "Svatmanisamsthita",
-    "Svātmānisaṃsthitāya",
+    "Svātmanisaṃsthitāya",
     "SVAATMANISAMSTHITAAYA"
    ],
    "meaning": "Salutations to the one who is firmly and eternally established in his own true self."
@@ -23257,14 +23150,12 @@
    ],
    "spelling_common": "Uttamangaya",
    "spelling_site": "UTTAMAANGGAAYA",
-   "spelling_simple": "Uttaramgaya",
-   "iast": "Uttarāṃgāya",
-   "devanagari": "उत्तरांगाय",
+   "spelling_simple": "Uttamangaya",
+   "iast": "Uttamāṅgāya",
+   "devanagari": "उत्तमाङ्गाय",
    "variants": [
     "Uttamanga",
-    "Uttaramgaya",
-    "Uttarangaya",
-    "Uttarāṃgāya",
+    "Uttamāṅgāya",
     "UTTAMAANGGAAYA"
    ],
    "meaning": "Salutations to the one who has the most excellent and supreme limbs and form."
@@ -23462,11 +23353,11 @@
    "spelling_common": "Tigmaya",
    "spelling_site": "TIGMAAYA",
    "spelling_simple": "Tigmaya",
-   "iast": "Tīgmāya",
-   "devanagari": "तीग्माय",
+   "iast": "Tigmāya",
+   "devanagari": "तिग्माय",
    "variants": [
     "Tigma",
-    "Tīgmāya",
+    "Tigmāya",
     "TIGMAAYA"
    ],
    "meaning": "Salutations to the one who is sharp, fierce, and intensely powerful."
@@ -23585,13 +23476,13 @@
    ],
    "spelling_common": "Atmayogashayaya",
    "spelling_site": "AATMAYOGASHAYAAYA",
-   "spelling_simple": "Atmayogasaya",
-   "iast": "Ātmayogaśāya",
-   "devanagari": "आत्मयोगशाय",
+   "spelling_simple": "Atmayogasayaya",
+   "iast": "Ātmayogaśayāya",
+   "devanagari": "आत्मयोगशयाय",
    "variants": [
     "Atmayogashaya",
-    "Atmayogasaya",
-    "Ātmayogaśāya",
+    "Atmayogasayaya",
+    "Ātmayogaśayāya",
     "AATMAYOGASHAYAAYA"
    ],
    "meaning": "Salutations to the one who rests in the profound state of union with his own self."
@@ -23937,13 +23828,12 @@
    ],
    "spelling_common": "Dussahodayaya",
    "spelling_site": "DUSSAHODAYAAYA",
-   "spelling_simple": "Dussahadayaya",
-   "iast": "Dussahadayāya",
-   "devanagari": "दुस्सहॊदयाय",
+   "spelling_simple": "Dussahodayaya",
+   "iast": "Dussahodayāya",
+   "devanagari": "दुस्सहोदयाय",
    "variants": [
     "Dussahodaya",
-    "Dussahadayaya",
-    "Dussahadayāya",
+    "Dussahodayāya",
     "DUSSAHODAYAAYA"
    ],
    "meaning": "Salutations to the one whose appearance or rising is unbearable for his enemies."
@@ -24370,11 +24260,11 @@
    "spelling_common": "Durniktaya",
    "spelling_site": "DURNIKTAAYA",
    "spelling_simple": "Durniktaya",
-   "iast": "Durnīktāya",
-   "devanagari": "दुर्नीक्ताय",
+   "iast": "Durniktāya",
+   "devanagari": "दुर्निक्ताय",
    "variants": [
     "Durnikta",
-    "Durnīktāya",
+    "Durniktāya",
     "DURNIKTAAYA"
    ],
    "meaning": "Salutations to the one who is difficult to blame or find fault with."
@@ -24388,11 +24278,11 @@
    "spelling_common": "Durbhagodayaya",
    "spelling_site": "DURBHAGODAYAAYA",
    "spelling_simple": "Durbhagodayaya",
-   "iast": "Durbhāgodayāya",
-   "devanagari": "दुर्भागोदयाय",
+   "iast": "Durbhagodayāya",
+   "devanagari": "दुर्भगोदयाय",
    "variants": [
     "Durbhagodaya",
-    "Durbhāgodayāya",
+    "Durbhagodayāya",
     "DURBHAGODAYAAYA"
    ],
    "meaning": "Salutations to the one whose rise brings misfortune to the wicked."
@@ -24716,13 +24606,12 @@
    ],
    "spelling_common": "Vyayanirvahanaya",
    "spelling_site": "VYAYANIRVAHANAAYA",
-   "spelling_simple": "Vyayananirvahanaya",
-   "iast": "Vyayananirvāhaṇāya",
-   "devanagari": "व्ययननिर्वाहणाय",
+   "spelling_simple": "Vyayanirvahanaya",
+   "iast": "Vyayanirvāhaṇāya",
+   "devanagari": "व्ययनिर्वाहणाय",
    "variants": [
     "Vyayanirvahana",
-    "Vyayananirvahanaya",
-    "Vyayananirvāhaṇāya",
+    "Vyayanirvāhaṇāya",
     "VYAYANIRVAHANAAYA"
    ],
    "meaning": "Salutations to the one who manages and oversees all cosmic expenditure."
@@ -25058,13 +24947,12 @@
    ],
    "spelling_common": "Nirdhyatavyaya",
    "spelling_site": "NIRDHYAATAVYAAYA",
-   "spelling_simple": "Nirdhyayaya",
-   "iast": "Nirdhyāyāya",
-   "devanagari": "निर्ध्यायाय",
+   "spelling_simple": "Nirdhyatavyaya",
+   "iast": "Nirdhyātavyāya",
+   "devanagari": "निर्ध्यातव्याय",
    "variants": [
     "Nirdhyatavya",
-    "Nirdhyayaya",
-    "Nirdhyāyāya",
+    "Nirdhyātavyāya",
     "NIRDHYAATAVYAAYA"
    ],
    "meaning": "Salutations to the one who is beyond all meditation, yet is the goal of meditation."
@@ -25242,11 +25130,11 @@
    "spelling_common": "Naikakarmakrite",
    "spelling_site": "NAIKAKARMAKRITE",
    "spelling_simple": "Naikakarmakrte",
-   "iast": "Naikākarmakṛte",
-   "devanagari": "नैकाकर्मकृते",
+   "iast": "Naikakarmakṛte",
+   "devanagari": "नैककर्मकृते",
    "variants": [
     "Naikakarmakrte",
-    "Naikākarmakṛte"
+    "Naikakarmakṛte"
    ],
    "meaning": "Salutations to the one who is the performer of countless and varied actions."
   },
@@ -25326,10 +25214,10 @@
    "spelling_common": "Viragine",
    "spelling_site": "VIRAAGINE",
    "spelling_simple": "Viragine",
-   "iast": "Virāgīne",
-   "devanagari": "विरागीने",
+   "iast": "Virāgiṇe",
+   "devanagari": "विरागिणे",
    "variants": [
-    "Virāgīne",
+    "Virāgiṇe",
     "VIRAAGINE"
    ],
    "meaning": "Salutations to the one who is completely dispassionate and free from all attachments."
@@ -25376,13 +25264,12 @@
    ],
    "spelling_common": "Gaurivaranganaya",
    "spelling_site": "GAURIIVARAANGGANAAYA",
-   "spelling_simple": "Gaurivaramganaya",
-   "iast": "Gaurīvaraṃgaṇāya",
-   "devanagari": "गौरीवरंगणाय",
+   "spelling_simple": "Gaurivaranganaya",
+   "iast": "Gaurīvarāṅganāya",
+   "devanagari": "गौरीवराङ्गनाय",
    "variants": [
     "Gaurivarangana",
-    "Gaurivaramganaya",
-    "Gaurīvaraṃgaṇāya",
+    "Gaurīvarāṅganāya",
     "GAURIIVARAANGGANAAYA"
    ],
    "meaning": "Salutations to the one who has the beautiful Gauri (Parvati) as his beloved consort."
@@ -25932,11 +25819,12 @@
    "spelling_common": "Pramshave",
    "spelling_site": "PRAAMSHAVE",
    "spelling_simple": "Pramsave",
-   "iast": "Prāmśave",
-   "devanagari": "प्राम्शवे",
+   "iast": "Prāṃśave",
+   "devanagari": "प्रांशवे",
    "variants": [
     "Pramsave",
-    "Prāmśave",
+    "Pranshave",
+    "Prāṃśave",
     "PRAAMSHAVE"
    ],
    "meaning": "Salutations to the one who is of a tall, lofty, and imposing stature."
@@ -26076,10 +25964,10 @@
    "spelling_common": "Paparaye",
    "spelling_site": "PAAPAARAYE",
    "spelling_simple": "Paparaye",
-   "iast": "Pāpārāye",
-   "devanagari": "पापाराये",
+   "iast": "Pāpāraye",
+   "devanagari": "पापारये",
    "variants": [
-    "Pāpārāye",
+    "Pāpāraye",
     "PAAPAARAYE"
    ],
    "meaning": "Salutations to the one who is the ultimate enemy of all sin and wickedness."
@@ -26111,13 +25999,12 @@
    ],
    "spelling_common": "Apam Nidhaye",
    "spelling_site": "APAAM NIDHAYE",
-   "spelling_simple": "Apama Nidhaye",
-   "iast": "Apāma Nidhaye",
-   "devanagari": "अपाम निधये",
+   "spelling_simple": "Apam Nidhaye",
+   "iast": "Apāṃ Nidhaye",
+   "devanagari": "अपां निधये",
    "variants": [
-    "Apama Nidhaye",
     "ApamNidhaye",
-    "Apāma Nidhaye",
+    "Apāṃ Nidhaye",
     "APAAM NIDHAYE"
    ],
    "meaning": "Salutations to the one who is the great treasure-house and receptacle of all waters."
@@ -26184,14 +26071,12 @@
    ],
    "spelling_common": "Puruhutaya",
    "spelling_site": "PURUHUUTAAYA",
-   "spelling_simple": "Purusutaya",
-   "iast": "Puruṣūtāya",
-   "devanagari": "पुरुषूताय",
+   "spelling_simple": "Puruhutaya",
+   "iast": "Puruhūtāya",
+   "devanagari": "पुरुहूताय",
    "variants": [
     "Puruhuta",
-    "Purusutaya",
-    "Purushutaya",
-    "Puruṣūtāya",
+    "Puruhūtāya",
     "PURUHUUTAAYA"
    ],
    "meaning": "Salutations to the one who is invoked and called upon by many."
@@ -26204,14 +26089,13 @@
    ],
    "spelling_common": "Purushtutaya",
    "spelling_site": "PURUSHTUTAAYA",
-   "spelling_simple": "Purusastutaya",
-   "iast": "Puruṣastutāya",
-   "devanagari": "पुरुषस्तुताय",
+   "spelling_simple": "Purustutaya",
+   "iast": "Puruṣṭutāya",
+   "devanagari": "पुरुष्टुताय",
    "variants": [
     "Purushtuta",
-    "Purusastutaya",
-    "Purushastutaya",
-    "Puruṣastutāya",
+    "Purustutaya",
+    "Puruṣṭutāya",
     "PURUSHTUTAAYA"
    ],
    "meaning": "Salutations to the one who is praised and extolled by many devotees."
@@ -26225,11 +26109,11 @@
    "spelling_common": "Padmakaraya",
    "spelling_site": "PADMAAKARAAYA",
    "spelling_simple": "Padmakaraya",
-   "iast": "Padmākarāyā",
-   "devanagari": "पद्माकराया",
+   "iast": "Padmākarāya",
+   "devanagari": "पद्माकराय",
    "variants": [
     "Padmakara",
-    "Padmākarāyā",
+    "Padmākarāya",
     "PADMAAKARAAYA"
    ],
    "meaning": "Salutations to the one who is the source of all lotuses, or whose hands are like lotuses."
@@ -26514,11 +26398,11 @@
    "spelling_common": "Paragunaya",
    "spelling_site": "PARAGUNAAYA",
    "spelling_simple": "Paragunaya",
-   "iast": "Paraguṇāyā",
-   "devanagari": "परगुणाया",
+   "iast": "Paraguṇāya",
+   "devanagari": "परगुणाय",
    "variants": [
     "Paraguna",
-    "Paraguṇāyā",
+    "Paraguṇāya",
     "PARAGUNAAYA"
    ],
    "meaning": "Salutations to the one who possesses transcendent and supreme qualities."
@@ -26621,12 +26505,10 @@
    ],
    "spelling_common": "Pitre",
    "spelling_site": "PITRE",
-   "spelling_simple": "Pitrai",
-   "iast": "Pitrai",
-   "devanagari": "पित्रै",
-   "variants": [
-    "Pitrai"
-   ],
+   "spelling_simple": "Pitre",
+   "iast": "Pitre",
+   "devanagari": "पित्रे",
+   "variants": [],
    "meaning": "Salutations to the one who is the divine father of the entire universe."
   },
   {
@@ -27038,14 +26920,13 @@
    ],
    "spelling_common": "Mahaushadhaya",
    "spelling_site": "MAHAUSHADHAAYA",
-   "spelling_simple": "Mahaausadhaya",
-   "iast": "Mahāauṣadhāya",
-   "devanagari": "महाऔषधाय",
+   "spelling_simple": "Mahausadhaya",
+   "iast": "Mahauṣadhāya",
+   "devanagari": "महौषधाय",
    "variants": [
     "Mahaushadha",
-    "Mahaausadhaya",
-    "Mahaaushadhaya",
-    "Mahāauṣadhāya",
+    "Mahausadhaya",
+    "Mahauṣadhāya",
     "MAHAUSHADHAAYA"
    ],
    "meaning": "Salutations to the one who is the great, universal medicine that cures all ills."
@@ -27112,12 +26993,12 @@
    ],
    "spelling_common": "Mahalayaya",
    "spelling_site": "MAHAALAYAAYA",
-   "spelling_simple": "Mahalaya",
-   "iast": "Mahālaya",
-   "devanagari": "महालय",
+   "spelling_simple": "Mahalayaya",
+   "iast": "Mahālayāya",
+   "devanagari": "महालयाय",
    "variants": [
     "Mahalaya",
-    "Mahālaya",
+    "Mahālayāya",
     "MAHAALAYAAYA"
    ],
    "meaning": "Salutations to the one who is the great, supreme, and ultimate abode of the universe."
@@ -27165,10 +27046,10 @@
    "spelling_common": "Mahanitaye",
    "spelling_site": "MAHAANIITAYE",
    "spelling_simple": "Mahanitaye",
-   "iast": "Mahānitaye",
-   "devanagari": "महानितये",
+   "iast": "Mahānītaye",
+   "devanagari": "महानीतये",
    "variants": [
-    "Mahānitaye",
+    "Mahānītaye",
     "MAHAANIITAYE"
    ],
    "meaning": "Salutations to the one who is the embodiment of the highest and most supreme justice."
@@ -27524,13 +27405,10 @@
    ],
    "spelling_common": "Mataye",
    "spelling_site": "MATAYE",
-   "spelling_simple": "Mataya",
-   "iast": "Matāya",
-   "devanagari": "मताय",
-   "variants": [
-    "Mataya",
-    "Matāya"
-   ],
+   "spelling_simple": "Mataye",
+   "iast": "Mataye",
+   "devanagari": "मतये",
+   "variants": [],
    "meaning": "Salutations to the one who is the very embodiment of thought, wisdom, and intellect."
   },
   {
@@ -27934,11 +27812,11 @@
    "spelling_common": "Matamahaya",
    "spelling_site": "MAATAAMAHAAYA",
    "spelling_simple": "Matamahaya",
-   "iast": "Mātāmahāyā",
-   "devanagari": "मातामहाया",
+   "iast": "Mātāmahāya",
+   "devanagari": "मातामहाय",
    "variants": [
     "Matamaha",
-    "Mātāmahāyā",
+    "Mātāmahāya",
     "MAATAAMAHAAYA"
    ],
    "meaning": "Salutations to the one who is the great maternal grandfather of the cosmos."
@@ -28072,11 +27950,11 @@
    "spelling_common": "Manomayaya",
    "spelling_site": "MANOMAYAAYA",
    "spelling_simple": "Manomayaya",
-   "iast": "Manomāyāya",
-   "devanagari": "मनोमायाय",
+   "iast": "Manomayāya",
+   "devanagari": "मनोमयाय",
    "variants": [
     "Manomaya",
-    "Manomāyāya",
+    "Manomayāya",
     "MANOMAYAAYA"
    ],
    "meaning": "Salutations to the one who is formed of pure consciousness and whose nature is of the mind."
@@ -28145,11 +28023,9 @@
    "spelling_common": "Manave",
    "spelling_site": "MANAVE",
    "spelling_simple": "Manave",
-   "iast": "Mānave",
-   "devanagari": "मानवे",
-   "variants": [
-    "Mānave"
-   ],
+   "iast": "Manave",
+   "devanagari": "मनवे",
+   "variants": [],
    "meaning": "Salutations to the one who is the primordial man, the father of humanity (Manu)."
   },
   {
@@ -28458,13 +28334,13 @@
    "spelling_common": "Maheshvasaya",
    "spelling_site": "MAHESHVAASAAYA",
    "spelling_simple": "Mahesvasaya",
-   "iast": "Maheśvasāya",
-   "devanagari": "महेश्वसाय",
+   "iast": "Maheṣvāsāya",
+   "devanagari": "महेष्वासाय",
    "variants": [
     "Maheshvasa",
     "Mahesvasaya",
     "Maheshwasaya",
-    "Maheśvasāya",
+    "Maheṣvāsāya",
     "MAHESHVAASAAYA"
    ],
    "meaning": "Salutations to the one who is the great archer with a mighty bow."
@@ -28495,14 +28371,13 @@
    ],
    "spelling_common": "Mahacharaya",
    "spelling_site": "MAHAACAARAAYA",
-   "spelling_simple": "Mahacaryaya",
-   "iast": "Mahācāryāya",
-   "devanagari": "महाचार्याय",
+   "spelling_simple": "Mahacaraya",
+   "iast": "Mahācārāya",
+   "devanagari": "महाचाराय",
    "variants": [
     "Mahachara",
-    "Mahacaryaya",
-    "Mahacharyaya",
-    "Mahācāryāya",
+    "Mahacaraya",
+    "Mahācārāya",
     "MAHAACAARAAYA"
    ],
    "meaning": "Salutations to the one who follows the greatest and most noble code of conduct."
@@ -28563,13 +28438,12 @@
    ],
    "spelling_common": "Maghavatpriyaya",
    "spelling_site": "MAGHAVATPRIYAAYA",
-   "spelling_simple": "Maghavatapriyaya",
-   "iast": "Maghavatapriyāya",
-   "devanagari": "मघवतप्रियाय",
+   "spelling_simple": "Maghavatpriyaya",
+   "iast": "Maghavatpriyāya",
+   "devanagari": "मघवत्प्रियाय",
    "variants": [
     "Maghavatpriya",
-    "Maghavatapriyaya",
-    "Maghavatapriyāya",
+    "Maghavatpriyāya",
     "MAGHAVATPRIYAAYA"
    ],
    "meaning": "Salutations to the one who is dear to the generous and bountiful Indra (Maghavan)."
@@ -28685,11 +28559,11 @@
    "spelling_common": "Brahmanyaya",
    "spelling_site": "BRAHMANYAAYA",
    "spelling_simple": "Brahmanyaya",
-   "iast": "Brahmanyāya",
-   "devanagari": "ब्रह्मन्याय",
+   "iast": "Brahmaṇyāya",
+   "devanagari": "ब्रह्मण्याय",
    "variants": [
     "Brahmanya",
-    "Brahmanyāya",
+    "Brahmaṇyāya",
     "BRAHMANYAAYA"
    ],
    "meaning": "Salutations to the one who is devoted to the pursuit of spiritual knowledge and to the Brahmins."
@@ -28722,11 +28596,11 @@
    "spelling_common": "Bahurupaya",
    "spelling_site": "BAHURUUPAAYA",
    "spelling_simple": "Bahurupaya",
-   "iast": "Bahurūpāyā",
-   "devanagari": "बहुरूपाया",
+   "iast": "Bahurūpāya",
+   "devanagari": "बहुरूपाय",
    "variants": [
     "Bahurupa",
-    "Bahurūpāyā",
+    "Bahurūpāya",
     "BAHURUUPAAYA"
    ],
    "meaning": "Salutations to the one who manifests in countless, manifold forms."
@@ -29254,12 +29128,11 @@
    "spelling_common": "Raudrarshaye",
    "spelling_site": "RAUDRARSHAYE",
    "spelling_simple": "Raudrarsaye",
-   "iast": "Raudraṛṣaye",
-   "devanagari": "रौद्रऋषये",
+   "iast": "Raudrarṣaye",
+   "devanagari": "रौद्रर्षये",
    "variants": [
     "Raudrarsaye",
-    "Raudrarishaye",
-    "Raudraṛṣaye"
+    "Raudrarṣaye"
    ],
    "meaning": "Salutations to the one who is the fierce and powerful divine sage."
   },
@@ -29288,13 +29161,12 @@
    ],
    "spelling_common": "Ratiratnaya",
    "spelling_site": "RATIRATNAAYA",
-   "spelling_simple": "Rati Ratnaya",
-   "iast": "Rati Ratnāya",
-   "devanagari": "रति रत्नाय",
+   "spelling_simple": "Ratiratnaya",
+   "iast": "Ratiratnāya",
+   "devanagari": "रतिरत्नाय",
    "variants": [
     "Ratiratna",
-    "Rati Ratnaya",
-    "Rati Ratnāya",
+    "Ratiratnāya",
     "RATIRATNAAYA"
    ],
    "meaning": "Salutations to the one who is the most precious jewel of all delights and pleasures."
@@ -29465,11 +29337,11 @@
    "spelling_common": "Lalitaya",
    "spelling_site": "LAALITAAYA",
    "spelling_simple": "Lalitaya",
-   "iast": "Lalitāya",
-   "devanagari": "ललिताय",
+   "iast": "Lālitāya",
+   "devanagari": "लालिताय",
    "variants": [
     "Lalita",
-    "Lalitāya",
+    "Lālitāya",
     "LAALITAAYA"
    ],
    "meaning": "Salutations to the one who is beloved, cherished, and fondly treated."
@@ -29520,13 +29392,12 @@
    ],
    "spelling_common": "Vandyaya",
    "spelling_site": "VANDYAAYA",
-   "spelling_simple": "Vanyaya",
-   "iast": "Vanyāya",
-   "devanagari": "वन्याय",
+   "spelling_simple": "Vandyaya",
+   "iast": "Vandyāya",
+   "devanagari": "वन्द्याय",
    "variants": [
     "Vandya",
-    "Vanyaya",
-    "Vanyāya",
+    "Vandyāya",
     "VANDYAAYA"
    ],
    "meaning": "Salutations to the one who is worthy of all worship, adoration, and reverence."
@@ -29557,12 +29428,12 @@
    "spelling_common": "Vishvasmai",
    "spelling_site": "VISHVASMAI",
    "spelling_simple": "Visvasmai",
-   "iast": "Viśvāsmai",
-   "devanagari": "विश्वास्मै",
+   "iast": "Viśvasmai",
+   "devanagari": "विश्वस्मै",
    "variants": [
     "Visvasmai",
     "Vishwasmai",
-    "Viśvāsmai"
+    "Viśvasmai"
    ],
    "meaning": "Salutations to the one who is the entire universe, the cosmos itself."
   },
@@ -29707,15 +29578,14 @@
    ],
    "spelling_common": "Vishvarupaya",
    "spelling_site": "VISHVARUUPAAYA",
-   "spelling_simple": "Visva Rupaya",
-   "iast": "Viśva Rūpāya",
-   "devanagari": "विश्व रूपाय",
+   "spelling_simple": "Visvarupaya",
+   "iast": "Viśvarūpāya",
+   "devanagari": "विश्वरूपाय",
    "variants": [
     "Vishvarupa",
-    "Visva Rupaya",
-    "Vishwa Rupaya",
-    "Vishva Rupaya",
-    "Viśva Rūpāya",
+    "Visvarupaya",
+    "Vishwarupaya",
+    "Viśvarūpāya",
     "VISHVARUUPAAYA"
    ],
    "meaning": "Salutations to the one who possesses a universal, all-encompassing form."
@@ -29953,9 +29823,11 @@
    "spelling_common": "Pumse",
    "spelling_site": "PUMSE",
    "spelling_simple": "Pumse",
-   "iast": "Pumse",
-   "devanagari": "पुम्से",
-   "variants": [],
+   "iast": "Puṃse",
+   "devanagari": "पुंसे",
+   "variants": [
+    "Puṃse"
+   ],
    "meaning": "Salutations to the one who is the ultimate, primordial male, the cosmic person."
   },
   {
@@ -30001,13 +29873,12 @@
    ],
    "spelling_common": "Vangmayaikanidhaye",
    "spelling_site": "VAANGMAYAIKANIDHAYE",
-   "spelling_simple": "Vamgmayikanidhaye",
-   "iast": "Vāṃgmayīkanidhaye",
-   "devanagari": "वांग्मयीकनिधये",
+   "spelling_simple": "Vanmayaikanidhaye",
+   "iast": "Vāṅmayaikanidhaye",
+   "devanagari": "वाङ्मयैकनिधये",
    "variants": [
-    "Vamgmayikanidhaye",
-    "Vangmayikanidhaye",
-    "Vāṃgmayīkanidhaye",
+    "Vanmayaikanidhaye",
+    "Vāṅmayaikanidhaye",
     "VAANGMAYAIKANIDHAYE"
    ],
    "meaning": "Salutations to the one who is the sole and ultimate treasure-house of all speech and literature."
@@ -30144,11 +30015,9 @@
    "spelling_common": "Vasave",
    "spelling_site": "VASAVE",
    "spelling_simple": "Vasave",
-   "iast": "Vāsave",
-   "devanagari": "वासवे",
-   "variants": [
-    "Vāsave"
-   ],
+   "iast": "Vasave",
+   "devanagari": "वसवे",
+   "variants": [],
    "meaning": "Salutations to the one who is the embodiment of wealth and one of the celestial Vasus."
   },
   {
@@ -30246,14 +30115,13 @@
    ],
    "spelling_common": "Vishishtaya",
    "spelling_site": "VISHISHTAAYA",
-   "spelling_simple": "Visisthaya",
-   "iast": "Viśiṣṭhāya",
-   "devanagari": "विशिष्ठाय",
+   "spelling_simple": "Visistaya",
+   "iast": "Viśiṣṭāya",
+   "devanagari": "विशिष्टाय",
    "variants": [
     "Vishishta",
-    "Visisthaya",
-    "Vishishthaya",
-    "Viśiṣṭhāya",
+    "Visistaya",
+    "Viśiṣṭāya",
     "VISHISHTAAYA"
    ],
    "meaning": "Salutations to the one who is the most distinguished, excellent, and special of all."
@@ -30323,12 +30191,11 @@
    ],
    "spelling_common": "Vadine",
    "spelling_site": "VAADINE",
-   "spelling_simple": "Vadina",
-   "iast": "Vādina",
-   "devanagari": "वादिन",
+   "spelling_simple": "Vadine",
+   "iast": "Vādine",
+   "devanagari": "वादिने",
    "variants": [
-    "Vadina",
-    "Vādina",
+    "Vādine",
     "VAADINE"
    ],
    "meaning": "Salutations to the one who is the supreme proponent, the ultimate speaker and advocate of truth."
@@ -30534,12 +30401,12 @@
    ],
    "spelling_common": "Valakhilyaya",
    "spelling_site": "VAALAKHILYAAYA",
-   "spelling_simple": "Valakhilya",
-   "iast": "Vālakhilya",
-   "devanagari": "वालखिल्य",
+   "spelling_simple": "Valakhilyaya",
+   "iast": "Vālakhilyāya",
+   "devanagari": "वालखिल्याय",
    "variants": [
     "Valakhilya",
-    "Vālakhilya",
+    "Vālakhilyāya",
     "VAALAKHILYAAYA"
    ],
    "meaning": "Salutations to the one who is the divine sage, the Valakhilya, small in stature but immense in power."
@@ -30847,13 +30714,13 @@
    "spelling_common": "Vishvasahaya",
    "spelling_site": "VISHVASAHAAYA",
    "spelling_simple": "Visvasahaya",
-   "iast": "Viśvasāhāya",
-   "devanagari": "विश्वसाहाय",
+   "iast": "Viśvasahāya",
+   "devanagari": "विश्वसहाय",
    "variants": [
     "Vishvasaha",
     "Visvasahaya",
     "Vishwasahaya",
-    "Viśvasāhāya",
+    "Viśvasahāya",
     "VISHVASAHAAYA"
    ],
    "meaning": "Salutations to the one who is the unfailing help and support of the entire universe."
@@ -30921,13 +30788,12 @@
    ],
    "spelling_common": "Vajrarupaya",
    "spelling_site": "VAJRARUUPAAYA",
-   "spelling_simple": "Vajararupaya",
-   "iast": "Vajararūpāya",
-   "devanagari": "वजररूपाय",
+   "spelling_simple": "Vajrarupaya",
+   "iast": "Vajrarūpāya",
+   "devanagari": "वज्ररूपाय",
    "variants": [
     "Vajrarupa",
-    "Vajararupaya",
-    "Vajararūpāya",
+    "Vajrarūpāya",
     "VAJRARUUPAAYA"
    ],
    "meaning": "Salutations to the one whose form is as hard and indestructible as a diamond."
@@ -31394,11 +31260,9 @@
    "spelling_common": "Vitamase",
    "spelling_site": "VITAMASE",
    "spelling_simple": "Vitamase",
-   "iast": "Vitāmase",
-   "devanagari": "वितामसे",
-   "variants": [
-    "Vitāmase"
-   ],
+   "iast": "Vitamase",
+   "devanagari": "वितमसे",
+   "variants": [],
    "meaning": "Salutations to the one who is completely free from all darkness, ignorance, and impurity."
   },
   {
@@ -31759,13 +31623,12 @@
    ],
    "spelling_common": "Rashaye",
    "spelling_site": "RAASHAYE",
-   "spelling_simple": "Rasibhyo",
-   "iast": "Rāśibhyo",
-   "devanagari": "राशिभ्यो",
+   "spelling_simple": "Rasaye",
+   "iast": "Rāśaye",
+   "devanagari": "राशये",
    "variants": [
-    "Rasibhyo",
-    "Rashibhyo",
-    "Rāśibhyo",
+    "Rasaye",
+    "Rāśaye",
     "RAASHAYE"
    ],
    "meaning": "Salutations to the one who is the aggregate, the great heap of all existence."
@@ -31833,12 +31696,12 @@
    "spelling_common": "Ishananilayaya",
    "spelling_site": "IISHAANANILAYAAYA",
    "spelling_simple": "Isananilayaya",
-   "iast": "Īśānānilayāya",
-   "devanagari": "ईशानानिलयाय",
+   "iast": "Īśānanilayāya",
+   "devanagari": "ईशाननिलयाय",
    "variants": [
     "Ishananilaya",
     "Isananilayaya",
-    "Īśānānilayāya",
+    "Īśānanilayāya",
     "IISHAANANILAYAAYA"
    ],
    "meaning": "Salutations to the one who has the northeast direction (Ishana) as his sacred abode."
@@ -31882,12 +31745,11 @@
    ],
    "spelling_common": "Sunitaye",
    "spelling_site": "SUNIITAYE",
-   "spelling_simple": "Suniti",
-   "iast": "Sunīti",
-   "devanagari": "सुनीति",
+   "spelling_simple": "Sunitaye",
+   "iast": "Sunītaye",
+   "devanagari": "सुनीतये",
    "variants": [
-    "Suniti",
-    "Sunīti",
+    "Sunītaye",
     "SUNIITAYE"
    ],
    "meaning": "Salutations to the one who is the embodiment of wise conduct and excellent, righteous guidance."
@@ -31929,19 +31791,19 @@
    "meaning": "Salutations to the one who is the sacred nectar of the moon (Soma), or is always with Uma (Sa-Uma)."
   },
   {
-   "slug": "somataraya",
+   "slug": "sometaraya",
    "primaryNumber": 758,
    "numbers": [
     758
    ],
-   "spelling_common": "Somataraya",
+   "spelling_common": "Sometaraya",
    "spelling_site": "SOMETARAAYA",
-   "spelling_simple": "Somataraya",
-   "iast": "Somatārāya",
-   "devanagari": "सोमताराय",
+   "spelling_simple": "Sometaraya",
+   "iast": "Sometarāya",
+   "devanagari": "सोमेतराय",
    "variants": [
-    "Somatara",
-    "Somatārāya",
+    "Sometara",
+    "Sometarāya",
     "SOMETARAAYA"
    ],
    "meaning": "Salutations to the one who is different from the moon, or is the supreme reality beyond the mind."
@@ -32007,12 +31869,11 @@
    ],
    "spelling_common": "Sukirtaye",
    "spelling_site": "SUKIIRTAYE",
-   "spelling_simple": "Sukritaye",
-   "iast": "Sukrītaye",
-   "devanagari": "सुक्रीतये",
+   "spelling_simple": "Sukirtaye",
+   "iast": "Sukīrtaye",
+   "devanagari": "सुकीर्तये",
    "variants": [
-    "Sukritaye",
-    "Sukrītaye",
+    "Sukīrtaye",
     "SUKIIRTAYE"
    ],
    "meaning": "Salutations to the one who possesses great, noble, and auspicious fame."
@@ -32487,12 +32348,11 @@
    ],
    "spelling_common": "Sarvadaye",
    "spelling_site": "SARVAADAYE",
-   "spelling_simple": "Sarvadi",
-   "iast": "Sarvādi",
-   "devanagari": "सर्वादि",
+   "spelling_simple": "Sarvadaye",
+   "iast": "Sarvādaye",
+   "devanagari": "सर्वादये",
    "variants": [
-    "Sarvadi",
-    "Sarvādi",
+    "Sarvādaye",
     "SARVAADAYE"
    ],
    "meaning": "Salutations to the one who is the primordial beginning and origin of all things."
@@ -32705,13 +32565,12 @@
    ],
    "spelling_common": "Sangramaya",
    "spelling_site": "SANGGRAAMAAYA",
-   "spelling_simple": "Samgramaya",
-   "iast": "Saṃgrāmaya",
-   "devanagari": "संग्रामय",
+   "spelling_simple": "Sangramaya",
+   "iast": "Saṅgrāmāya",
+   "devanagari": "सङ्ग्रामाय",
    "variants": [
     "Sangrama",
-    "Samgramaya",
-    "Saṃgrāmaya",
+    "Saṅgrāmāya",
     "SANGGRAAMAAYA"
    ],
    "meaning": "Salutations to the one who is the embodiment of battle, the cosmic war against evil."
@@ -32724,14 +32583,12 @@
    ],
    "spelling_common": "Sangamaya",
    "spelling_site": "SANGGAMAAYA",
-   "spelling_simple": "Samggamaya",
-   "iast": "Saṃggamāya",
-   "devanagari": "संग्गमाय",
+   "spelling_simple": "Sangamaya",
+   "iast": "Saṅgamāya",
+   "devanagari": "सङ्गमाय",
    "variants": [
     "Sangama",
-    "Samggamaya",
-    "Sanggamaya",
-    "Saṃggamāya",
+    "Saṅgamāya",
     "SANGGAMAAYA"
    ],
    "meaning": "Salutations to the one who is the sacred confluence, the perfect union of all things."
@@ -33078,11 +32935,11 @@
    "spelling_common": "Saptaganaya",
    "spelling_site": "SAPTAGANAAYA",
    "spelling_simple": "Saptaganaya",
-   "iast": "Saptaganāya",
-   "devanagari": "सप्तगनाय",
+   "iast": "Saptagaṇāya",
+   "devanagari": "सप्तगणाय",
    "variants": [
     "Saptagana",
-    "Saptaganāya",
+    "Saptagaṇāya",
     "SAPTAGANAAYA"
    ],
    "meaning": "Salutations to the one who is attended by the seven groups of celestial beings."
@@ -33164,14 +33021,14 @@
    ],
    "spelling_common": "Shadvimshaya",
    "spelling_site": "SHADVIMSHAAYA",
-   "spelling_simple": "Sadvimsayaya",
-   "iast": "Ṣaḍviṃśāyāya",
-   "devanagari": "षड्विंशायाय",
+   "spelling_simple": "Sadvimsaya",
+   "iast": "Ṣaḍviṃśāya",
+   "devanagari": "षड्विंशाय",
    "variants": [
     "Shadvimsha",
-    "Sadvimsayaya",
-    "Shadvinshayaya",
-    "Ṣaḍviṃśāyāya",
+    "Sadvimsaya",
+    "Shadvinshaya",
+    "Ṣaḍviṃśāya",
     "SHADVIMSHAAYA"
    ],
    "meaning": "Salutations to the one who is the twenty-sixth principle, the Purusha, beyond the 25 tattvas."
@@ -33203,10 +33060,10 @@
    "spelling_common": "Svaraje",
    "spelling_site": "SVARAAJE",
    "spelling_simple": "Svaraje",
-   "iast": "Svārāje",
-   "devanagari": "स्वाराजे",
+   "iast": "Svarāje",
+   "devanagari": "स्वराजे",
    "variants": [
-    "Svārāje",
+    "Svarāje",
     "SVARAAJE"
    ],
    "meaning": "Salutations to the one who is self-ruling, the absolute and independent sovereign."
@@ -33293,14 +33150,13 @@
    ],
    "spelling_common": "Shubhodayaya",
    "spelling_site": "SHUBHODAYAAYA",
-   "spelling_simple": "Subhotyavaya",
-   "iast": "Śubhoṭyāvāya",
-   "devanagari": "शुभोट्यावाय",
+   "spelling_simple": "Subhodayaya",
+   "iast": "Śubhodayāya",
+   "devanagari": "शुभोदयाय",
    "variants": [
     "Shubhodaya",
-    "Subhotyavaya",
-    "Shubhotyavaya",
-    "Śubhoṭyāvāya",
+    "Subhodayaya",
+    "Śubhodayāya",
     "SHUBHODAYAAYA"
    ],
    "meaning": "Salutations to the one whose appearance brings auspiciousness, prosperity, and good fortune."
@@ -33383,11 +33239,11 @@
    "spelling_common": "Sadasanmayaya",
    "spelling_site": "SADASANMAYAAYA",
    "spelling_simple": "Sadasanmayaya",
-   "iast": "Sadāsanmayāya",
-   "devanagari": "सदासन्मयाय",
+   "iast": "Sadasanmayāya",
+   "devanagari": "सदसन्मयाय",
    "variants": [
     "Sadasanmaya",
-    "Sadāsanmayāya",
+    "Sadasanmayāya",
     "SADASANMAYAAYA"
    ],
    "meaning": "Salutations to the one who is the embodiment of both existence (sat) and non-existence (asat)."
@@ -33598,11 +33454,11 @@
    "spelling_common": "Sukhanilaya",
    "spelling_site": "SUKHAANILAAYA",
    "spelling_simple": "Sukhanilaya",
-   "iast": "Sukhāniḷāyā",
-   "devanagari": "सुखानिळाया",
+   "iast": "Sukhānilāya",
+   "devanagari": "सुखानिलाय",
    "variants": [
     "Sukhanila",
-    "Sukhāniḷāyā",
+    "Sukhānilāya",
     "SUKHAANILAAYA"
    ],
    "meaning": "Salutations to the one who is like a pleasant and gentle breeze, bringing comfort and joy."
@@ -33647,14 +33503,13 @@
    ],
    "spelling_common": "Shishiratmakaya",
    "spelling_site": "SHISHIRAATMAKAAYA",
-   "spelling_simple": "Sisiraatmakaya",
-   "iast": "Śiśiraātmakāya",
-   "devanagari": "शिशिरआत्मकाय",
+   "spelling_simple": "Sisiratmakaya",
+   "iast": "Śiśirātmakāya",
+   "devanagari": "शिशिरात्मकाय",
    "variants": [
     "Shishiratmaka",
-    "Sisiraatmakaya",
-    "Shishiraatmakaya",
-    "Śiśiraātmakāya",
+    "Sisiratmakaya",
+    "Śiśirātmakāya",
     "SHISHIRAATMAKAAYA"
    ],
    "meaning": "Salutations to the one who is cool and refreshing like the winter season, the very soul of coolness."
@@ -33706,12 +33561,12 @@
    "spelling_common": "Shivalayaya",
    "spelling_site": "SHIVAALAYAAYA",
    "spelling_simple": "Sivalayaya",
-   "iast": "Śivālayayā",
-   "devanagari": "शिवालयया",
+   "iast": "Śivālayāya",
+   "devanagari": "शिवालयाय",
    "variants": [
     "Shivalaya",
     "Sivalayaya",
-    "Śivālayayā",
+    "Śivālayāya",
     "SHIVAALAYAAYA"
    ],
    "meaning": "Salutations to the one who is the sacred and auspicious abode of Shiva."
@@ -33844,20 +33699,21 @@
    "meaning": "Salutations to the one who has a portion of the divine messenger's power."
   },
   {
-   "slug": "surasevyamanshaya",
+   "slug": "surasevyamshaya",
    "primaryNumber": 872,
    "numbers": [
     872
    ],
-   "spelling_common": "Surasevyamanshaya",
+   "spelling_common": "Surasevyamshaya",
    "spelling_site": "SURASEVYAAMSHAAYA",
-   "spelling_simple": "Surasevyamamsaya",
-   "iast": "Surasevyamaṃśāya",
-   "devanagari": "सुरसेव्यमंशाय",
+   "spelling_simple": "Surasevyamsaya",
+   "iast": "Surasevyāṃśāya",
+   "devanagari": "सुरसेव्यांशाय",
    "variants": [
-    "Surasevyamansha",
-    "Surasevyamamsaya",
-    "Surasevyamaṃśāya",
+    "Surasevyamsha",
+    "Surasevyamsaya",
+    "Surasevyanshaya",
+    "Surasevyāṃśāya",
     "SURASEVYAAMSHAAYA"
    ],
    "meaning": "Salutations to the one who has a part that is worshipped by all the divine gods."
@@ -33870,13 +33726,12 @@
    ],
    "spelling_common": "Sarvadevottamottamaya",
    "spelling_site": "SARVADEVOTTAMOTTAMAAYA",
-   "spelling_simple": "Sarvadevottamattamaya",
-   "iast": "Sarvadevottamattamāya",
-   "devanagari": "सर्वदेवोत्तमत्तमाय",
+   "spelling_simple": "Sarvadevottamottamaya",
+   "iast": "Sarvadevottamottamāya",
+   "devanagari": "सर्वदेवोत्तमोत्तमाय",
    "variants": [
     "Sarvadevottamottama",
-    "Sarvadevottamattamaya",
-    "Sarvadevottamattamāya",
+    "Sarvadevottamottamāya",
     "SARVADEVOTTAMOTTAMAAYA"
    ],
    "meaning": "Salutations to the one who is the absolute best among the best of all the gods."
@@ -33890,12 +33745,12 @@
    "spelling_common": "Shivadhyanarataya",
    "spelling_site": "SHIVADHYAANARATAAYA",
    "spelling_simple": "Sivadhyanarataya",
-   "iast": "Śivādhyānaratāya",
-   "devanagari": "शिवाध्यानरताय",
+   "iast": "Śivadhyānaratāya",
+   "devanagari": "शिवध्यानरताय",
    "variants": [
     "Shivadhyanarata",
     "Sivadhyanarataya",
-    "Śivādhyānaratāya",
+    "Śivadhyānaratāya",
     "SHIVADHYAANARATAAYA"
    ],
    "meaning": "Salutations to the one who is constantly and deeply absorbed in the meditation of Shiva."
@@ -33945,12 +33800,12 @@
    "spelling_common": "Shmashananilayaya",
    "spelling_site": "SHMASHAANANILAYAAYA",
    "spelling_simple": "Smasananilayaya",
-   "iast": "Śmaśānanilāyāya",
-   "devanagari": "श्मशाननिलायाय",
+   "iast": "Śmaśānanilayāya",
+   "devanagari": "श्मशाननिलयाय",
    "variants": [
     "Shmashananilaya",
     "Smasananilayaya",
-    "Śmaśānanilāyāya",
+    "Śmaśānanilayāya",
     "SHMASHAANANILAYAAYA"
    ],
    "meaning": "Salutations to the one who has the cremation ground as his sacred and chosen abode."
@@ -33977,13 +33832,12 @@
    ],
    "spelling_common": "Suvishtapine",
    "spelling_site": "SUVISHTAPINE",
-   "spelling_simple": "Suvisthapine",
-   "iast": "Suviṣṭhapine",
-   "devanagari": "सुविष्ठपिने",
+   "spelling_simple": "Suvistapine",
+   "iast": "Suviṣṭapine",
+   "devanagari": "सुविष्टपिने",
    "variants": [
-    "Suvisthapine",
-    "Suvishthapine",
-    "Suviṣṭhapine"
+    "Suvistapine",
+    "Suviṣṭapine"
    ],
    "meaning": "Salutations to the one who is the beautiful, sacred branch or the well-established peak."
   },
@@ -34316,14 +34170,13 @@
    ],
    "spelling_common": "Shivarambhaya",
    "spelling_site": "SHIVAARAMBHAAYA",
-   "spelling_simple": "Sivayambhyaya",
-   "iast": "Śivāyaṃbhyāya",
-   "devanagari": "शिवायंभ्याय",
+   "spelling_simple": "Sivarambhaya",
+   "iast": "Śivārambhāya",
+   "devanagari": "शिवारम्भाय",
    "variants": [
     "Shivarambha",
-    "Sivayambhyaya",
-    "Shivayambhyaya",
-    "Śivāyaṃbhyāya",
+    "Sivarambhaya",
+    "Śivārambhāya",
     "SHIVAARAMBHAAYA"
    ],
    "meaning": "Salutations to the one who is the auspicious beginning of all things."
@@ -34480,11 +34333,9 @@
    "spelling_common": "Saptaye",
    "spelling_site": "SAPTAYE",
    "spelling_simple": "Saptaye",
-   "iast": "Saptāye",
-   "devanagari": "सप्ताये",
-   "variants": [
-    "Saptāye"
-   ],
+   "iast": "Saptaye",
+   "devanagari": "सप्तये",
+   "variants": [],
    "meaning": "Salutations to the one who is the divine, swift horse, or the number seven."
   },
   {
@@ -34515,13 +34366,12 @@
    ],
    "spelling_common": "Samharakaranaya",
    "spelling_site": "SAMHAARAKAARANAAYA",
-   "spelling_simple": "Samharakakaranaya",
-   "iast": "Saṃhārakakāraṇāya",
-   "devanagari": "संहारककारणाय",
+   "spelling_simple": "Samharakaranaya",
+   "iast": "Saṃhārakāraṇāya",
+   "devanagari": "संहारकारणाय",
    "variants": [
     "Samharakarana",
-    "Samharakakaranaya",
-    "Saṃhārakakāraṇāya",
+    "Saṃhārakāraṇāya",
     "SAMHAARAKAARANAAYA"
    ],
    "meaning": "Salutations to the one who is the ultimate cause of the cosmic dissolution and destruction."
@@ -34747,13 +34597,12 @@
    ],
    "spelling_common": "Stavyaya",
    "spelling_site": "STAVYAAYA",
-   "spelling_simple": "Styavaya",
-   "iast": "Styavāya",
-   "devanagari": "स्त्यवाय",
+   "spelling_simple": "Stavyaya",
+   "iast": "Stavyāya",
+   "devanagari": "स्तव्याय",
    "variants": [
     "Stavya",
-    "Styavaya",
-    "Styavāya",
+    "Stavyāya",
     "STAVYAAYA"
    ],
    "meaning": "Salutations to the one who is worthy of being praised and extolled by all."
@@ -34855,11 +34704,11 @@
    "spelling_common": "Rajne",
    "spelling_site": "RAAJNE",
    "spelling_simple": "Rajne",
-   "iast": "Rājne",
-   "devanagari": "राज्ने",
+   "iast": "Rājñe",
+   "devanagari": "राज्ञे",
    "variants": [
     "Ragye",
-    "Rājne",
+    "Rājñe",
     "RAAJNE"
    ],
    "meaning": "Salutations to the one who is the supreme king, the ultimate sovereign of all."
@@ -34872,13 +34721,12 @@
    ],
    "spelling_common": "Vashat",
    "spelling_site": "VASHAT",
-   "spelling_simple": "Vasata",
-   "iast": "Vaṣaṭa",
-   "devanagari": "वषट",
+   "spelling_simple": "Vasat",
+   "iast": "Vaṣaṭ",
+   "devanagari": "वषट्",
    "variants": [
-    "Vasata",
-    "Vashata",
-    "Vaṣaṭa"
+    "Vasat",
+    "Vaṣaṭ"
    ],
    "meaning": "Salutations to the sacred exclamation made while offering oblations into the fire, symbolizing the deity himself."
   },
@@ -35067,13 +34915,12 @@
    ],
    "spelling_common": "Vasvashtasvarnakrite",
    "spelling_site": "VASVASHTASVARNAKRITE",
-   "spelling_simple": "Vasavastasvarnakrte",
-   "iast": "Vasavaṣṭasvarṇakṛte",
-   "devanagari": "वसवष्टस्वर्णकृते",
+   "spelling_simple": "Vasvastasvarnakrte",
+   "iast": "Vasvaṣṭasvarṇakṛte",
+   "devanagari": "वस्वष्टस्वर्णकृते",
    "variants": [
-    "Vasavastasvarnakrte",
-    "Vasavashtasvarnakrite",
-    "Vasavaṣṭasvarṇakṛte"
+    "Vasvastasvarnakrte",
+    "Vasvaṣṭasvarṇakṛte"
    ],
    "meaning": "Salutations to the one who creates the eight forms of wealth (Vasus) and gold."
   },
@@ -35208,13 +35055,12 @@
    ],
    "spelling_common": "Padukasiddhidaya",
    "spelling_site": "PAADUKAASIDDHIDAAYA",
-   "spelling_simple": "Padukasiddhidayaya",
-   "iast": "Pādukāsiddhidayāya",
-   "devanagari": "पादुकासिद्धिदयाय",
+   "spelling_simple": "Padukasiddhidaya",
+   "iast": "Pādukāsiddhidāya",
+   "devanagari": "पादुकासिद्धिदाय",
    "variants": [
     "Padukasiddhida",
-    "Padukasiddhidayaya",
-    "Pādukāsiddhidayāya",
+    "Pādukāsiddhidāya",
     "PAADUKAASIDDHIDAAYA"
    ],
    "meaning": "Salutations to the one who grants supernatural powers through his sacred sandals (padukas)."
@@ -35282,12 +35128,11 @@
    ],
    "spelling_common": "Mahasiddhaye",
    "spelling_site": "MAHAASIDDHAYE",
-   "spelling_simple": "Mahasaddhaye",
-   "iast": "Mahāsaddhaye",
-   "devanagari": "महासद्धये",
+   "spelling_simple": "Mahasiddhaye",
+   "iast": "Mahāsiddhaye",
+   "devanagari": "महासिद्धये",
    "variants": [
-    "Mahasaddhaye",
-    "Mahāsaddhaye",
+    "Mahāsiddhaye",
     "MAHAASIDDHAYE"
    ],
    "meaning": "Salutations to the one who is the greatest and most supreme of all divine accomplishments."
@@ -35383,13 +35228,12 @@
    ],
    "spelling_common": "Kalagnirudrashriye",
    "spelling_site": "KAALAAGNIRUDRASHRIYE",
-   "spelling_simple": "Kalagnirudrasriyai",
-   "iast": "Kālāgnirudraśriyai",
-   "devanagari": "कालाग्निरुद्रश्रियै",
+   "spelling_simple": "Kalagnirudrasriye",
+   "iast": "Kālāgnirudraśriye",
+   "devanagari": "कालाग्निरुद्रश्रिये",
    "variants": [
-    "Kalagnirudrasriyai",
-    "Kalagnirudrashriyai",
-    "Kālāgnirudraśriyai",
+    "Kalagnirudrasriye",
+    "Kālāgnirudraśriye",
     "KAALAAGNIRUDRASHRIYE"
    ],
    "meaning": "Salutations to the one who possesses the glorious splendor of Rudra as the fire of time that ends the cosmos."
@@ -35422,11 +35266,11 @@
    "spelling_common": "Kalamalaya",
    "spelling_site": "KAALAMAALAAYA",
    "spelling_simple": "Kalamalaya",
-   "iast": "Kālamālaya",
-   "devanagari": "कालमालय",
+   "iast": "Kālamālāya",
+   "devanagari": "कालमालाय",
    "variants": [
     "Kalamala",
-    "Kālamālaya",
+    "Kālamālāya",
     "KAALAMAALAAYA"
    ],
    "meaning": "Salutations to the one who wears a garland of time or a garland of skulls representing time."
@@ -35664,11 +35508,11 @@
    "spelling_common": "Shrisvarupakritaye",
    "spelling_site": "SHRIISVARUUPAAKRITAYE",
    "spelling_simple": "Srisvarupakrtaye",
-   "iast": "Śrīsvarūpakṛtaye",
-   "devanagari": "श्रीस्वरूपकृतये",
+   "iast": "Śrīsvarūpākṛtaye",
+   "devanagari": "श्रीस्वरूपाकृतये",
    "variants": [
     "Srisvarupakrtaye",
-    "Śrīsvarūpakṛtaye",
+    "Śrīsvarūpākṛtaye",
     "SHRIISVARUUPAAKRITAYE"
    ],
    "meaning": "Salutations to the one whose very form and nature is the embodiment of divine splendor."
@@ -35682,12 +35526,12 @@
    "spelling_common": "Shriharaya",
    "spelling_site": "SHRIIHARAAYA",
    "spelling_simple": "Sriharaya",
-   "iast": "Śrīhārāya",
-   "devanagari": "श्रीहाराय",
+   "iast": "Śrīharāya",
+   "devanagari": "श्रीहराय",
    "variants": [
     "Shrihara",
     "Sriharaya",
-    "Śrīhārāya",
+    "Śrīharāya",
     "SHRIIHARAAYA"
    ],
    "meaning": "Salutations to the one who can take away prosperity from the undeserving, or who is the destroyer adorned with Shri."
@@ -35701,12 +35545,12 @@
    "spelling_common": "Shrimukhaya",
    "spelling_site": "SHRIIMUKHAAYA",
    "spelling_simple": "Srimukhaya",
-   "iast": "Śrīmūkhāya",
-   "devanagari": "श्रीमूखाय",
+   "iast": "Śrīmukhāya",
+   "devanagari": "श्रीमुखाय",
    "variants": [
     "Shrimukha",
     "Srimukhaya",
-    "Śrīmūkhāya",
+    "Śrīmukhāya",
     "SHRIIMUKHAAYA"
    ],
    "meaning": "Salutations to the one who has a glorious, auspicious, and beautiful face."

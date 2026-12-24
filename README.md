@@ -18,8 +18,12 @@ Live site: <https://bhairavakalikenamosthute.com> — built with Astro and deplo
 - Night reading on every page: pre-paint script in `<head>`, `pothi-theme.js`, and
   the control in the running head. Print always uses the day tokens.
 - Playwright browser tests + Node unit tests, run by GitHub Actions.
-- The Python scripts left at the repository root are legacy. The printable PDF
-  is built with `seo/build-print-pdf.mjs` (Node + Chrome headless); the live site
+- Chanting view, saved names, sharing and text size need no account; everything
+  is kept in the reader's browser.
+- Installable, and readable offline after one visit. `/sw.js` is generated at
+  build time by `src/pages/sw.js.js`.
+- Fonts are served from `public/fonts/` (SIL Open Font License).
+- The printable PDF is built with `seo/build-print-pdf.mjs` (Node + Chrome headless); the live site
   itself is pure static HTML/CSS/JS.
 
 ## Project layout
@@ -31,6 +35,9 @@ src/
   lib/pothi.js                       elaboration parsing, Devanagari numerals
   pages/
     index.astro                      the reader (server-rendered first set + set paging/search)
+    chant/                           one name at a time, full screen
+    saved/ offline/                  saved names; shown when an unvisited page is opened offline
+    sw.js.js, names-index.json.js    generated service worker and compact name list
     names/                           hub, 10 range pages, 925 per-name pages
     108-names-of-kalabhairava/       108-name practice list
     1000-names-of-kalabhairava/      count explainer (1,000 / 108 / 1,008)
@@ -44,10 +51,13 @@ public/
   pothi-system.css                   core components
   pothi-reader.css                   reader components
   theme-kalabhairava.css             day + night tokens (the only brand file)
-  pothi-theme.js                     night control
+  pothi-chant.css, pothi-chant.js    chanting view
+  pothi-fonts.css, fonts/            Crimson Pro and Tiro Devanagari Sanskrit
+  pothi-theme.js                     night and text-size controls
+  pothi-actions.js                   save, share and the saved-names page
   pothi-reader.js                    set paging + full-book search (lazy elaboration index)
   data_manifest.json + data_chunk_*.json   reader payloads (1,000 entries)
-  sw.js                              self-destruct shim for the old offline worker
+  manifest.webmanifest               install details
   version.json                       version + build date rendered into footers
   downloads/kalabhairava-sahasranama-names.pdf
   _headers, _redirects, robots.txt, sitemap.xml, llms.txt
@@ -61,7 +71,8 @@ seo/
   build-print-pdf.mjs                Chrome-headless printable PDF (65 pages)
   extract-legacy-devanagari.mjs      one-off recovery from commit b9adb4e
   lib/transliterate.mjs              Devanagari → IAST → readable English
-  data/name-overrides.json           reviewed spelling corrections
+  data/name-overrides.json           spelling and Devanagari corrections
+  data/name-review.json              names whose Devanagari still needs a decision
   name-mapping-report.md             QA statistics + known follow-ups
 tests/                               Node unit tests for the data/parser contract
 playwright-tests/                    browser smoke/a11y/visual/performance tests
@@ -71,8 +82,9 @@ docs/KALABHAIRAVA-SEO-REBUILD-GUIDE.md   the rebuild guide used for this work
 The site has 1,000 names in 91 sets of eleven (the last set holds ten), ten
 ranges of one hundred, 925 unique name pages, and 946 sitemap URLs (925 name
 pages + 10 ranges + the hub, reader and sources pages + 8 existing guide/trust
-pages). The legacy framework-free files remain at the repository root for
-reference and are not part of `dist/`.
+pages).
+The chanting, saved-names and offline pages are left out of the sitemap on purpose.
+The site that came before the Astro rebuild is in git history only.
 
 
 ## Commands
@@ -99,7 +111,9 @@ node seo/build-print-pdf.mjs      # regenerate the printable PDF
    regenerates `seo/data/legacy-devanagari-names.json`.
 3. `seo/build-name-mapping.mjs` produces `src/data/name-mapping.json` and
    `seo/name-mapping.csv`. Fix names there, never in generated pages. The
-   mapping is the only source of Devanagari and IAST for the reader.
+   mapping is the only source of Devanagari and IAST for the reader. To correct
+   Devanagari, add a `devanagari` value to `seo/data/name-overrides.json` and run
+   the script. A unit test fails if it then disagrees with the source spelling.
 4. `seo/build-data-chunks.mjs` produces the homepage reader payloads. The
    runtime chunks carry the English meaning and elaboration; the reader joins
    them with the mapping at build time for the first set and on demand for

@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 
 import { getStaticNamesData, getPothiIndex } from "../src/lib/staticNames.js";
 import {
@@ -10,6 +11,7 @@ import {
 	toDevanagariRange,
 	withDropCap,
 } from "../src/lib/pothi.js";
+import { spellingsAgree } from "../seo/lib/spelling-check.mjs";
 
 const data = getStaticNamesData();
 
@@ -89,4 +91,24 @@ test("Devanagari numerals for the range titles", () => {
 	assert.equal(toDevanagariNumber(901), "९०१");
 	assert.equal(toDevanagariRange(1, 100), "१–१००");
 	assert.equal(toDevanagariRange(901, 1000), "९०१–१०००");
+});
+
+test("the Devanagari agrees with the source spelling, except for names under review", () => {
+	const review = JSON.parse(readFileSync("seo/data/name-review.json", "utf8"));
+	const known = new Set([...Object.keys(review.accepted), ...Object.keys(review.undecided)]);
+	const differing = data.entries
+		.filter((entry) => !spellingsAgree(entry.spelling_site, entry.iast))
+		.map((entry) => String(entry.index));
+	assert.deepEqual(differing, [...known].sort((a, b) => a - b));
+});
+
+test("a source spelling shared by several names has one Devanagari reading", () => {
+	const readings = new Map();
+	for (const entry of data.entries) {
+		// Anusvara and the class nasal are two ways to write the same sound.
+		const iast = entry.iast.replace(/[ṅñṇṃ](?=[kgcjṭḍtdpbmśṣs])|[nm](?=[tdpb])/giu, "ṃ");
+		const known = readings.get(entry.spelling_site) ?? iast;
+		assert.equal(iast, known, `name ${entry.index}`);
+		readings.set(entry.spelling_site, known);
+	}
 });

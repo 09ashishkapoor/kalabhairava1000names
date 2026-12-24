@@ -1,5 +1,5 @@
 /* ==========================================================================
-   The Pothi — night-reading control
+   The Pothi - night-reading and text-size controls
    One file, loaded by every template. Markup in the running head:
 
    <button class="theme" type="button" data-theme-toggle aria-pressed="false"
@@ -58,4 +58,31 @@
   }
 
   label();
+
+  /* ---------- text size: standard, large, larger ---------- */
+  var SIZE_KEY = 'pothi-text';
+  var SIZES = ['standard', 'large', 'larger'];
+
+  function size() {
+    return Math.max(0, SIZES.indexOf(root.getAttribute('data-text')));
+  }
+
+  function labelSize() {
+    var last = size() === SIZES.length - 1;
+    document.querySelectorAll('[data-text-size]').forEach(function (b) {
+      b.setAttribute('aria-label', 'Text size: ' + SIZES[size()] + '. ' + (last ? 'Return to standard' : 'Make larger'));
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest || !e.target.closest('[data-text-size]')) return;
+    var next = SIZES[(size() + 1) % SIZES.length];
+    if (next === 'standard') root.removeAttribute('data-text');
+    else root.setAttribute('data-text', next);
+    try { localStorage.setItem(SIZE_KEY, next); } catch (err) {}
+    labelSize();
+    document.dispatchEvent(new CustomEvent('pothi:text-size'));
+  });
+
+  labelSize();
 })();

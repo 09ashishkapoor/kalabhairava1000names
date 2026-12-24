@@ -1,0 +1,23 @@
+---
+import PothiLayout from "../../layouts/PothiLayout.astro";
+import { siteVersion } from "../../lib/siteVersion.js";
+---
+
+<PothiLayout
+	title="Your Saved Names | Kalabhairava"
+	description="The names of Kalabhairava you have saved on this device."
+	canonical="https://bhairavakalikenamosthute.com/saved/"
+	robots="noindex,follow"
+>
+	<p class="kicker">Kept on this device only</p>
+	<h1>Saved names</h1>
+
+	<ol class="saved-list" id="savedList" data-index={`/names-index.json?v=${siteVersion}`}></ol>
+	<p class="saved-status" id="savedStatus" role="status"></p>
+	<div class="prose" id="savedEmpty">
+		<p>
+			You have no saved names yet. Open a name in <a href="/#read">the reader</a> or on its own page and choose
+			Save.
+		</p>
+	</div>
+</PothiLayout>

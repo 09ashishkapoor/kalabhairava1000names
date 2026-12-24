@@ -63,9 +63,8 @@ If an identifier changes, update `archiveEnglish`, `archiveHindi` and
 - Review the **71 reviewed spelling overrides** in
   `seo/data/name-overrides.json` (English spelling corrections). The mapping
   report is `seo/name-mapping-report.md`.
-- Known follow-up: Devanagari for those overridden rows is still the recovered
-  legacy spelling; a future pass can regenerate Devanagari from the site
-  spelling.
+- The Devanagari of 121 names was corrected on 2026-12-23.
+  The names that still need a decision are listed in `seo/data/name-review.json`.
 - The 108-name page uses positions 1–108 from the 1,000-name text. Confirm this
   is the practice set you want to feature.
 - Confirm the PDF cover image/credit line is acceptable
@@ -86,4 +85,5 @@ If an identifier changes, update `archiveEnglish`, `archiveHindi` and
 - [x] Production deploy verified with the post-deploy checklist in
       [`DEPLOYMENT.md`](DEPLOYMENT.md).
 - [ ] Sitemap submitted in GSC and Bing.
-- [ ] Owner approved the spelling overrides / pending Devanagari follow-up.
+- [ ] Owner approved the spelling overrides and decided the names in
+      `seo/data/name-review.json`.

@@ -1,6 +1,7 @@
 ---
 import PothiLayout from "../layouts/PothiLayout.astro";
 import { getStaticNamesData } from "../lib/staticNames.js";
+import NameActions from "../components/NameActions.astro";
 import { folio, parseElaboration } from "../lib/pothi.js";
 
 const {
@@ -192,7 +193,7 @@ const homeSchemas = [
 	<Fragment slot="head">
 		<meta name="mobile-web-app-capable" content="yes" />
 		<meta name="apple-mobile-web-app-capable" content="yes" />
-		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+		<meta name="apple-mobile-web-app-status-bar-style" content="default" />
 		<meta name="apple-mobile-web-app-title" content="Kalabhairava Sahasranama" />
 		<meta name="application-name" content="Kalabhairava Sahasranama" />
 		<meta name="geo.region" content="IN" />
@@ -245,6 +246,7 @@ const homeSchemas = [
 			<a class="resume" id="resume" href="#read" hidden>
 				Continue from name <b id="resumeNo"></b> <span id="resumeName"></span>
 			</a>
+			<a class="resume" href="/chant/">Chant the names, one at a time</a>
 			<p class="small">
 				The first set of eleven is ready, with Devanagari, IAST and the meaning. Every
 				name links to its own page.
@@ -356,6 +358,13 @@ const homeSchemas = [
 					<span class="folio">{folio(first.index)}</span>
 				</div>
 			</div>
+			<NameActions
+				number={first.index}
+				devanagari={first.devanagari}
+				iast={first.iast}
+				meaning={first.english_one_line}
+				slug={first.page_slug}
+			/>
 			<nav class="name-turn" aria-label="Previous and next name">
 				<button id="prevName" type="button" disabled>← previous name</button>
 				<button id="nextName" type="button">next name →</button>

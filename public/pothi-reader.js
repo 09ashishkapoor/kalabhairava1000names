@@ -45,6 +45,7 @@
   var prevNameBtn = document.getElementById("prevName");
   var nextNameBtn = document.getElementById("nextName");
   var resumeEl = document.getElementById("resume");
+  var actionsEl = document.querySelector("[data-name-actions]");
   var PLACE_KEY = "pothi-place";
   var fore = document.getElementById("fore") || document.querySelector(".fore");
 
@@ -300,6 +301,17 @@
     nextNameBtn.disabled = position >= TOTAL - 1;
   }
 
+  // Save and share (pothi-actions.js) follow the open name.
+  function updateActions(entry) {
+    if (!actionsEl) return;
+    actionsEl.dataset.number = String(entry.n);
+    actionsEl.dataset.devanagari = entry.d;
+    actionsEl.dataset.iast = entry.i;
+    actionsEl.dataset.meaning = entry.m;
+    actionsEl.dataset.slug = entry.slug;
+    actionsEl.dispatchEvent(new CustomEvent("pothi:name"));
+  }
+
   // The reader's place is a zero-based position, kept in this browser only.
   function savePlace() {
     try {
@@ -365,6 +377,7 @@
     if (footPage) footPage.textContent = String(current + 1);
     updateAriaCurrent();
     updateNameTurn();
+    updateActions(entry);
     savePlace();
   }
 
