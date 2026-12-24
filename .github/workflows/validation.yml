@@ -64,16 +64,18 @@ jobs:
       - name: Build static output for link checking
         run: npm run build
 
+      # Links to this site are checked against the build, not the live site, which
+      # does not have the pages a pull request adds.
       - name: Check README and sitemap links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --root-dir "${{ github.workspace }}" --verbose --no-progress README.md public/sitemap.xml
+          args: --root-dir "${{ github.workspace }}" --remap "https://bhairavakalikenamosthute\\.com file://${{ github.workspace }}/dist" --index-files index.html --verbose --no-progress README.md public/sitemap.xml
           token: ${{ secrets.GITHUB_TOKEN }}
           fail: true
 
       - name: Check built entry-page links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --root-dir "${{ github.workspace }}/dist" --verbose --no-progress --exclude "^https://www\\.instagram\\.com/" dist/index.html
+          args: --root-dir "${{ github.workspace }}/dist" --remap "https://bhairavakalikenamosthute\\.com file://${{ github.workspace }}/dist" --index-files index.html --verbose --no-progress --exclude "^https://www\\.instagram\\.com/" dist/index.html
           token: ${{ secrets.GITHUB_TOKEN }}
           fail: true
