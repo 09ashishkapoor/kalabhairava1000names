@@ -1,0 +1,67 @@
+---
+import PothiLayout from "../../layouts/PothiLayout.astro";
+import ReadingTools from "../../components/ReadingTools.astro";
+import { getStaticNamesData } from "../../lib/staticNames.js";
+import { siteVersion } from "../../lib/siteVersion.js";
+
+const { entries, totalCount } = getStaticNamesData();
+const first = entries[0];
+---
+
+<PothiLayout
+	title="Chant the 1000 Names of Kalabhairava"
+	description="A quiet full-screen view for chanting the Kalabhairava Sahasranama, one name at a time."
+	canonical="https://bhairavakalikenamosthute.com/chant/"
+	robots="noindex,follow"
+	bare
+>
+	<Fragment slot="head">
+		<link rel="stylesheet" href={`/pothi-chant.css?v=${siteVersion}`} />
+		<script src={`/pothi-chant.js?v=${siteVersion}`} defer></script>
+	</Fragment>
+
+	<div class="chant" id="chant" data-index={`/names-index.json?v=${siteVersion}`} data-total={totalCount}>
+		<header class="chant-bar">
+			<a class="chant-back" href="/">← Reader</a>
+			<ReadingTools />
+		</header>
+
+		<h1 class="sr">Chant the names of Kalabhairava</h1>
+		<div class="chant-stage" id="stage">
+			<div aria-live="polite" aria-atomic="true">
+				<p class="chant-dev" id="chantDev" lang="sa">{first.devanagari}</p>
+				<p class="chant-iast" id="chantIast">{first.iast}</p>
+			</div>
+		</div>
+
+		<div class="chant-foot">
+			<p class="chant-status" id="chantStatus" role="status"></p>
+			<div class="chant-progress" aria-hidden="true"><i id="chantBar"></i></div>
+			<div class="chant-turn">
+				<button type="button" id="chantPrev" disabled>← previous</button>
+				<label class="chant-count">
+					<span>name</span>
+					<input
+						id="chantNo"
+						type="number"
+						inputmode="numeric"
+						min="1"
+						max={totalCount}
+						value="1"
+						autocomplete="off"
+						aria-label="Go to name number"
+					/>
+					<span>of {totalCount.toLocaleString("en-US")}</span>
+				</label>
+				<button type="button" id="chantNext">next →</button>
+			</div>
+			<p class="chant-hint">
+				<span class="touch">Tap the name or swipe to go on.</span>
+				<span class="keys">Click the name, or press space or an arrow key, for the next one.</span>
+				<span id="chantAwake" hidden>The screen stays on.</span>
+				<button type="button" id="chantRestart" hidden>Start from name 1</button>
+			</p>
+			<noscript><p class="chant-hint">Turning the names needs JavaScript. The <a href="/names/">names list</a> works without it.</p></noscript>
+		</div>
+	</div>
+</PothiLayout>

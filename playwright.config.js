@@ -13,6 +13,9 @@ module.exports = defineConfig({
   use: {
     baseURL: 'http://127.0.0.1:4326',
     headless: true,
+    // Tests stub requests with page.route, which a service worker would bypass.
+    // offline.spec.js turns it back on.
+    serviceWorkers: 'block',
     viewport: { width: 1280, height: 1800 },
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',

@@ -1,0 +1,20 @@
+---
+// Save, share and chant for one name. Behaviour: public/pothi-actions.js.
+const { number, devanagari, iast, meaning, slug } = Astro.props;
+---
+
+<div
+	class="name-actions"
+	data-name-actions
+	data-number={number}
+	data-devanagari={devanagari}
+	data-iast={iast}
+	data-meaning={meaning}
+	data-slug={slug}
+>
+	<button type="button" data-save aria-label={`Save ${iast}`}>Save</button>
+	<button type="button" data-share aria-label={`Share ${iast}`}>Share</button>
+	<a data-chant href={`/chant/?name=${number}`}>Chant from here</a>
+	<a data-saved-link href="/saved/" hidden>Saved names (<span data-saved-count>0</span>)</a>
+	<span class="act-status" role="status"></span>
+</div>

@@ -31,7 +31,7 @@ colors:
     desk: "#0c0907"
 typography:
   latin: { family: "Crimson Pro", weights: [300, 400, 600], styles: [roman, italic] }
-  devanagari: { family: "Tiro Devanagari Sanskrit", weights: [400], fallback: "Noto Serif Devanagari" }
+  devanagari: { family: "Tiro Devanagari Sanskrit", weights: [400] }
   scale:
     display: "clamp(54px, 9vw, 118px)"
     section: "clamp(21px, 2.2vw, 27px)"
@@ -114,7 +114,10 @@ Running head (brand + nav + night control) · breadcrumb · kicker · `dev-title
 `num-title` · panel (with optional two-column prose + definition list) · prose with drop cap ·
 `sec` heading with a Devanagari label · folio · name pager (previous/next with Devanagari) ·
 leader-dot contents list · range tabs · dense index row · colophon footer · fore-edge thumb index ·
-night-reading control.
+night-reading control · text-size control · save/share/chant links.
+
+Reading text multiplies its size by `--ts` (1, 1.2 or 1.4, set by the text-size control).
+Labels and controls do not, so the layout holds at every size.
 
 All specified in `design-demos/pothi-system.css`; the markup patterns are in the three prototypes.
 

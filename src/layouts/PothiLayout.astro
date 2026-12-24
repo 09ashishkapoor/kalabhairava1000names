@@ -2,14 +2,10 @@
 // The Pothi — one shell for every page: running head, night control,
 // colophon, and the shared stylesheet order. Page templates only supply
 // content and the head metadata they already owned.
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
+import ReadingTools from "../components/ReadingTools.astro";
+import { siteVersion } from "../lib/siteVersion.js";
 import { getStaticNamesData } from "../lib/staticNames.js";
 
-const versionJson = JSON.parse(
-	readFileSync(join(process.cwd(), "public", "version.json"), "utf8"),
-);
-const siteVersion = versionJson.version || "1.0";
 const lastUpdatedDisplay = new Intl.DateTimeFormat("en-US", {
 	year: "numeric",
 	month: "long",
@@ -29,6 +25,7 @@ const {
 	nextUrl = null,
 	reader = false,
 	wide = false,
+	bare = false,
 	fore = null,
 	active = null,
 } = Astro.props;
@@ -40,6 +37,7 @@ const ogImage = `${siteUrl}/og-image.jpg`;
 
 const navItems = [
 	{ label: "Reader", href: "/" },
+	{ label: "Chant", href: "/chant/" },
 	{ label: "Names", href: "/names/" },
 	{ label: "Sources", href: "/sources/" },
 ];
@@ -59,6 +57,8 @@ const { ranges, totalCount } = getStaticNamesData();
 
 const footerPages = [
 	{ label: "The reader", href: "/" },
+	{ label: "Chant", href: "/chant/" },
+	{ label: "Saved names", href: "/saved/" },
 	{ label: "Names hub", href: "/names/" },
 	{ label: "Sources", href: "/sources/" },
 	{ label: "108 names", href: "/108-names-of-kalabhairava/" },
@@ -115,13 +115,17 @@ const footerPages = [
 		<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png" />
 		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Noto+Serif+Devanagari:wght@400;600&display=swap"
-			rel="stylesheet"
-		/>
+		<link rel="manifest" href="/manifest.webmanifest" />
 
+		<link
+			rel="preload"
+			href="/fonts/tiro-devanagari-sanskrit-devanagari.woff2"
+			as="font"
+			type="font/woff2"
+			crossorigin
+		/>
+		<link rel="preload" href="/fonts/crimson-pro-latin.woff2" as="font" type="font/woff2" crossorigin />
+		<link rel="stylesheet" href={`/pothi-fonts.css?v=${siteVersion}`} />
 		<link rel="stylesheet" href={`/pothi-system.css?v=${siteVersion}`} />
 		<link rel="stylesheet" href={`/theme-kalabhairava.css?v=${siteVersion}`} />
 		{reader && <link rel="stylesheet" href={`/pothi-reader.css?v=${siteVersion}`} />}
@@ -136,6 +140,8 @@ const footerPages = [
 							: "day";
 					}
 					if (t === "night") document.documentElement.dataset.theme = "night";
+					var size = localStorage.getItem("pothi-text");
+					if (size === "large" || size === "larger") document.documentElement.dataset.text = size;
 				} catch (e) {}
 			})();
 		</script>
@@ -164,7 +170,7 @@ const footerPages = [
 			)
 		}
 
-		<header class="bar">
+		{!bare && <header class="bar">
 			<a class="brand" href="/" translate="no">
 				<span class="dev" lang="sa">कालभैरव सहस्रनाम</span>
 				<span class="lat">Kalabhairava</span>
@@ -179,30 +185,14 @@ const footerPages = [
 					</a>
 				))}
 			</nav>
-			<button
-				class="theme"
-				type="button"
-				data-theme-toggle
-				aria-pressed="false"
-				aria-label="Switch to night reading"
-			>
-				<svg class="ico moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"
-					><path d="M20.5 14.2A8.8 8.8 0 0 1 9.8 3.5a8.8 8.8 0 1 0 10.7 10.7Z"></path></svg
-				>
-				<svg class="ico sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"
-					><circle cx="12" cy="12" r="4.2"></circle><path
-						d="M12 2.2v2.6M12 19.2v2.6M2.2 12h2.6M19.2 12h2.6M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M5.1 18.9l1.8-1.8M17.1 6.9l1.8-1.8"
-					></path></svg
-				>
-				<span class="lbl">Night</span>
-			</button>
-		</header>
+			<ReadingTools />
+		</header>}
 
-		<main id="main" class={wide ? "home-main" : "page"} tabindex="-1">
-			{wide ? <slot /> : <div class="narrow"><slot /></div>}
+		<main id="main" class={bare ? undefined : wide ? "home-main" : "page"} tabindex="-1">
+			{wide || bare ? <slot /> : <div class="narrow"><slot /></div>}
 		</main>
 
-		<footer class="colophon">
+		{!bare && <footer class="colophon">
 			<div class="om">ॐ</div>
 			<p class="ded">
 				Dedicated to <strong>Shri Praveen Radhakrishnan</strong> and <strong
@@ -233,9 +223,22 @@ const footerPages = [
 					>Open source on GitHub</a
 				>
 			</p>
-		</footer>
+		</footer>}
 
 		<script src={`/pothi-theme.js?v=${siteVersion}`} defer></script>
+		<script src={`/pothi-actions.js?v=${siteVersion}`} defer></script>
 		{reader && <script src={`/pothi-reader.js?v=${siteVersion}`} defer></script>}
+		{
+			import.meta.env.PROD && (
+				<script is:inline>
+					// Offline reading. Waits for the page, and respects the data saver.
+					if ("serviceWorker" in navigator && !(navigator.connection && navigator.connection.saveData)) {
+						window.addEventListener("load", function () {
+							navigator.serviceWorker.register("/sw.js").catch(function () {});
+						});
+					}
+				</script>
+			)
+		}
 	</body>
 </html>

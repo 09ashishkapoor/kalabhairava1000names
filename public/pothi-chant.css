@@ -1,0 +1,52 @@
+/* The Pothi - chanting view (/chant/). One name fills the screen. */
+.chant { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: var(--paper); }
+.sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.chant-bar { display: flex; align-items: center; justify-content: space-between; padding: 8px var(--edge); border-bottom: 1px solid var(--rule); }
+.chant-bar .tools { position: static; }
+.chant-back { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-variant: all-small-caps; letter-spacing: .1em; color: var(--ash); text-decoration: none; }
+.chant-back:hover, .chant-back:focus-visible { color: var(--cinnabar); }
+
+.chant-stage {
+  flex: 1; display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; text-align: center;
+  padding: 24px var(--edge); cursor: pointer; touch-action: pan-y;
+  -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent;
+}
+/* pothi-chant.js shrinks a long name until its longest word fits */
+.chant-dev { font-family: var(--dev); font-size: calc(clamp(68px, 10vw, 128px) * var(--ts)); line-height: 1.5; margin: 0 auto; color: var(--ink); }
+.chant-iast { font-style: italic; font-size: calc(clamp(27px, 3.4vw, 42px) * var(--ts)); line-height: 1.4; margin: 10px 0 0; color: var(--cinnabar); overflow-wrap: anywhere; }
+
+.chant-foot { padding: 0 var(--edge) 18px; }
+.chant-progress { height: 2px; background: var(--rule); }
+.chant-progress i { display: block; height: 100%; width: 0; background: var(--cinnabar); }
+.chant-turn { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; padding: 16px 0 10px; }
+.chant-turn button {
+  min-height: 52px; padding: 9px 20px; justify-self: start; background: none; cursor: pointer;
+  border: 1px solid var(--rule-dark); color: var(--ink); font-family: var(--serif); font-size: 18px; white-space: nowrap;
+}
+.chant-turn button:last-child { justify-self: end; }
+.chant-turn button:hover:not(:disabled), .chant-turn button:focus-visible { border-color: var(--cinnabar); color: var(--cinnabar); }
+.chant-turn button:disabled { opacity: .34; cursor: default; }
+.chant-count { display: flex; align-items: center; gap: 8px; font-size: 16px; color: var(--ash); white-space: nowrap; }
+.chant-count input {
+  width: 4.4em; min-height: 44px; text-align: center; background: var(--paper-3); color: var(--ink);
+  border: 1px solid var(--rule-dark); border-radius: 0; font-family: var(--serif); font-size: 18px;
+  appearance: textfield; -moz-appearance: textfield;
+}
+.chant-count input::-webkit-inner-spin-button, .chant-count input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.chant-hint { margin: 0; min-height: 44px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 8px; text-align: center; font-size: 15px; font-style: italic; color: var(--ash); }
+.chant-hint [hidden] { display: none; }
+.chant-hint .touch { display: none; }
+@media (pointer: coarse) { .chant-hint .touch { display: inline; } .chant-hint .keys { display: none; } }
+.chant-hint button { min-height: 44px; padding: 0 6px; background: none; border: 0; color: var(--ink-2); font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.chant-hint button:hover { color: var(--cinnabar); }
+.chant-status { margin: 0 0 10px; text-align: center; font-size: 17px; color: var(--ink-2); }
+.chant-status:empty { display: none; }
+
+@media (max-width: 700px) {
+  .chant-turn { gap: 8px; }
+  .chant-turn button { padding: 9px 11px; font-size: 16px; }
+  .chant-count { font-size: 15px; gap: 6px; }
+  .chant-count span:first-child { display: none; }
+  .chant-count input { width: 3.2em; }
+}
